@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#f7f8fb" />
+    <meta
+      name="description"
+      content="A structured, offline-first study companion for IITM MLP viva preparation."
+    />
+    <title>Viva Atlas — MLP Study Library</title>
+    <script>
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem("viva-atlas-theme") ||
+          (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light");
+      } catch (e) {
+        document.documentElement.dataset.theme = "light";
+      }
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app" id="app">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <div class="brandmark">v<span>.</span></div>
+          <div><strong>viva atlas</strong><small>MLP STUDY STUDIO</small></div>
+          <button class="mobile-close" id="closeSidebar" aria-label="Close menu">×</button>
+        </div>
+        <div class="side-overline">YOUR WORKSPACE</div>
+        <nav class="main-nav" id="mainNav">
+          <button class="nav-btn active" data-view="all">
+            <span class="nav-icon"
+              ><svg
+                class="icon"
+                viewBox="0 0 24 24"
+                width="19"
+                height="19"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="3" y="3" width="7" height="7" rx="1" />
+                <rect x="14" y="3" width="7" height="7" rx="1" />
+                <rect x="3" y="14" width="7" height="7" rx="1" />
+                <rect x="14" y="14" width="7" height="7" rx="1" /></svg
+            ></span>
+            All questions <span class="nav-number" id="navAll">—</span></button
+          ><button class="nav-btn" data-view="priority">
+            <span class="nav-icon"
+              ><svg
+                class="icon"
+                viewBox="0 0 24 24"
+                width="19"
+                height="19"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m13 2-3 8H5l7 12 2-8h5L13 2z" /></svg
+            ></span>
+            High priority</button
+          ><button class="nav-btn" data-view="bookmarks">
+            <span class="nav-icon"
+              ><svg
+                class="icon"
+                viewBox="0 0 24 24"
+                width="19"
+                height="19"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" /></svg
+            ></span>
+            Bookmarks <span class="nav-number" id="navBookmarks"></span></button
+          ><button class="nav-btn" data-view="unread">
+            <span class="nav-icon"
+              ><svg
+                class="icon"
+                viewBox="0 0 24 24"
+                width="19"
+                height="19"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 7v5l3 2" /></svg
+            ></span>
+            To revise
+          </button>
+        </nav>
+        <div class="side-overline practice-overline">PRACTICE</div>
+        <nav class="extra-nav" aria-label="Your study materials">
+          <a class="extra-nav-link" href="term-viva.html"
+            ><svg
+              class="icon"
+              viewBox="0 0 24 24"
+              width="19"
+              height="19"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M4 5h16v14H4zM7 9h7M7 13h10M7 16h6" /></svg
+            ><span>This-term viva questions</span></a
+          >
+        </nav>
+        <div class="side-overline topics-overline">STUDY PATH</div>
+        <nav id="chapters" class="chapters"></nav>
+        <div class="sidebar-bottom">
+          <div class="progress-hint">
+            <div><b>Keep the momentum</b><span id="progressSide">0 of 0 mastered</span></div>
+            <div class="track"><div class="track-fill" id="sideFill"></div></div>
+          </div>
+          <button id="exportBtn" class="sidebar-link">
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              width="19"
+              height="19"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4" />
+            </svg>
+            Export progress</button
+          ><label class="sidebar-link import-label"
+            ><svg
+              class="icon"
+              viewBox="0 0 24 24"
+              width="19"
+              height="19"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M12 21V9m-5 5 5-5 5 5M4 7V3h16v4" />
+            </svg>
+            Import progress<input type="file" accept="application/json" id="importInput" hidden
+          /></label>
+        </div>
+      </aside>
+      <div class="overlay" id="overlay"></div>
+      <main class="main">
+        <header class="topbar">
+          <div class="top-left">
+            <button class="menu-toggle" id="openSidebar" aria-label="Open menu">
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                width="19"
+                height="19"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M4 6h16M4 12h16M4 18h16" />
+              </svg></button
+            ><span class="breadcrumb"
+              >MLP Viva <span>/</span> <span id="currentLocation">Question library</span></span
+            >
+          </div>
+          <div class="top-right">
+            <span class="offline-dot"></span><span class="offline-text">Offline</span
+            ><button
+              class="theme-toggle"
+              id="themeToggle"
+              type="button"
+              aria-label="Switch to dark mode"
+              aria-pressed="false"
+            >
+              <span class="theme-toggle-icon" id="themeIcon"
+                ><svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  width="19"
+                  height="19"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13z" /></svg
+              ></span></button
+            ><button
+              class="ghost-btn"
+              id="shortcutsBtn"
+              title="Keyboard shortcuts"
+              aria-label="Keyboard shortcuts"
+            >
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                width="19"
+                height="19"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="2" y="5" width="20" height="14" rx="2" />
+                <path
+                  d="M6 9h.01M10 9h.01M14 9h.01M18 9h.01M6 13h.01M10 13h.01M14 13h.01M18 13h.01M8 16h8"
+                />
+              </svg>
+              <span class="shortcuts-label">Shortcuts</span>
+            </button>
+          </div>
+        </header>
+        <div class="main-inner">
+          <section class="workspace">
+            <div class="section-title">
+              <div>
+                <div class="section-eyebrow" id="sectionEyebrow">QUESTION LIBRARY</div>
+                <h2 id="pageTitle">Your study library</h2>
+                <p id="pageSubtitle">Start with a chapter or search across every question.</p>
+              </div>
+              <div class="section-actions">
+                <button class="btn-primary" id="randomBtn">
+                  <svg
+                    class="icon"
+                    viewBox="0 0 24 24"
+                    width="19"
+                    height="19"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="m18 14 4 4-4 4m0-20 4 4-4 4M2 18h2c6 0 8-12 14-12h4M2 6h2c2 0 3 1 4 3m5 6c1 2 3 3 5 3h4"
+                    />
+                  </svg>
+                  Random practice
+                </button>
+              </div>
+            </div>
+            <div class="searchbar">
+              <span class="search-icon"
+                ><svg
+                  class="icon"
+                  viewBox="0 0 24 24"
+                  width="19"
+                  height="19"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="11" cy="11" r="7" />
+                  <path d="m20 20-4-4" /></svg></span
+              ><input
+                id="searchInput"
+                type="search"
+                autocomplete="off"
+                placeholder="Search questions, topics or answers..."
+                aria-label="Search questions"
+              /><kbd>/</kbd><button id="clearSearch" hidden aria-label="Clear search">×</button>
+            </div>
+            <div class="filterbar">
+              <div class="filter-pills" id="levelFilters">
+                <button data-level="all" class="pill active">All levels</button
+                ><button data-level="1" class="pill">Level 1</button
+                ><button data-level="2" class="pill">Level 2</button>
+              </div>
+              <div class="filter-right">
+                <label class="sort-label"
+                  >Type
+                  <select id="kindSelect">
+                    <option value="all">All types</option>
+                    <option value="concept">Concept</option>
+                    <option value="code">Coding</option>
+                    <option value="project">Project</option>
+                    <option value="compare">Comparison</option>
+                    <option value="scenario">Scenario</option>
+                    <option value="admin">Checklist</option>
+                    <option value="note">Notes</option>
+                  </select></label
+                ><label class="sort-label"
+                  >Sort
+                  <select id="sortSelect">
+                    <option value="priority">Suggested</option>
+                    <option value="frequency">Most variants</option>
+                    <option value="alpha">A to Z</option>
+                    <option value="original">Original order</option>
+                  </select></label
+                >
+              </div>
+            </div>
+            <div class="results-head">
+              <span id="resultCount">Loading questions…</span>
+              <div class="display-hint"></div>
+            </div>
+            <div id="questionList" class="question-list"></div>
+            <div id="loadMoreWrap" class="loadmore-wrap">
+              <button id="loadMore" class="btn-outline loadmore-btn">
+                Load more questions <span aria-hidden="true">↓</span>
+              </button>
+            </div>
+          </section>
+        </div>
+      </main>
+      <section
+        id="detailPanel"
+        class="detail-panel"
+        aria-label="Question study notes"
+        role="dialog"
+        aria-modal="true"
+        hidden
+      >
+        <div class="detail-top">
+          <button class="back-button" id="closeDetail">← &nbsp;Back to questions</button>
+          <div class="detail-actions">
+            <button id="copyLinkBtn" title="Copy question link" aria-label="Copy question link">
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                width="19"
+                height="19"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="8" y="8" width="12" height="12" rx="2" />
+                <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2" /></svg
+              ><span class="detail-action-label">Copy link</span></button
+            ><button
+              id="bookmarkDetailBtn"
+              title="Bookmark question"
+              aria-label="Bookmark question"
+            >
+              <svg
+                class="icon"
+                viewBox="0 0 24 24"
+                width="19"
+                height="19"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div id="detailContent" class="detail-content"></div>
+        <div class="detail-footer">
+          <button id="markDoneBtn" class="done-btn">✓ &nbsp;Mark as mastered</button>
+          <div>
+            <button class="detail-next" id="prevBtn" title="Previous question">←</button
+            ><button class="detail-next" id="nextBtn" title="Next question">→</button>
+          </div>
+        </div>
+      </section>
+      <div class="toast" id="toast" role="status"></div>
+      <dialog id="shortcutsDialog">
+        <div class="dialog-header">
+          <h3>Keyboard shortcuts</h3>
+          <button id="closeShortcuts" aria-label="Close">×</button>
+        </div>
+        <p><kbd>/</kbd> Search the library</p>
+        <p><kbd>Esc</kbd> Close a question</p>
+        <p><kbd>←</kbd> / <kbd>→</kbd> Previous / next question</p>
+        <p><kbd>M</kbd> Mark current question mastered</p>
+        <button class="btn-outline" id="resetProgress">Reset saved progress</button>
+      </dialog>
+    </div>
+    <script>
+      window.MathJax = {
+        tex: { inlineMath: [["\\(", "\\)"]], displayMath: [["\\[", "\\]"]] },
+        svg: { fontCache: "local" },
+        startup: { typeset: false },
+      };
+    </script>
+    <script defer src="vendor/mathjax/tex-svg.js"></script>
+    <script src="library.js"></script>
+    <script defer src="app.js"></script>
+  </body>
+</html>

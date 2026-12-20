@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="theme-color" content="#f6f8fc" />
+    <title>This-Term Viva Questions · Viva Atlas</title>
+    <script>
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem("viva-atlas-theme") || "light";
+      } catch (e) {
+        document.documentElement.dataset.theme = "light";
+      }
+    </script>
+    <link rel="stylesheet" href="special.css" />
+  </head>
+  <body data-page="term">
+    <div class="shell">
+      <aside class="rail" id="navRail">
+        <a class="brandlink" href="index.html"
+          ><span class="brand-icon">v<span>.</span></span
+          ><span class="brandword"
+            ><strong>viva atlas</strong><small>MLP STUDY STUDIO</small></span
+          ></a
+        >
+        <div class="nav-caption">YOUR WORKSPACE</div>
+        <nav class="global-nav">
+          <a href="index.html"
+            ><svg class="icon" viewBox="0 0 24 24">
+              <rect x="3" y="3" width="7" height="7" rx="1.2" />
+              <rect x="14" y="3" width="7" height="7" rx="1.2" />
+              <rect x="3" y="14" width="7" height="7" rx="1.2" />
+              <rect x="14" y="14" width="7" height="7" rx="1.2" />
+            </svg>
+            Question library</a
+          ><a href="term-viva.html" class="selected" aria-current="page"
+            ><svg class="icon" viewBox="0 0 24 24">
+              <path d="M4 5h16v14H4zM7 9h7M7 13h10M7 16h6" />
+            </svg>
+            This-term viva</a
+          >
+        </nav>
+        <div class="nav-caption">REPORTED TOPICS</div>
+        <nav class="section-nav" id="sectionNav"></nav>
+        <div class="rail-foot">
+          <div class="rail-progress">
+            <strong id="railProgressText">0 questions mastered</strong>
+            <div class="progress-track"><span id="progressBar"></span></div>
+          </div>
+          <span>Practice material based on community experiences.</span>
+        </div>
+      </aside>
+      <div class="backdrop" id="navBackdrop"></div>
+      <div class="content-area">
+        <header class="toolbar">
+          <div class="toolbar-left">
+            <button class="icon-button mobile-menu" id="mobileMenu" aria-label="Open navigation">
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M4 6h16M4 12h16M4 18h16" />
+              </svg></button
+            ><span class="breadcrumbs">Workspace <span>/</span> This-term viva</span>
+          </div>
+          <div class="toolbar-right">
+            <span class="small-offline"><span class="online-dot"></span> Local study</span
+            ><button
+              class="icon-button theme-button"
+              data-theme-toggle
+              aria-label="Switch color theme"
+              title="Toggle light and dark theme"
+            >
+              <svg class="icon" viewBox="0 0 24 24">
+                <path d="M20.9 13A9 9 0 0 1 11 3.1 9 9 0 1 0 20.9 13z" />
+              </svg>
+            </button>
+          </div>
+        </header>
+        <div class="body-wrap">
+          <div class="introline">
+            <div>
+              <div class="eyebrow">SEPTEMBER 2026 TERM · STUDENT REPORTS</div>
+              <h1>This-term viva practice.</h1>
+              <p>Theory questions and hands-on tasks for MLP revision.</p>
+            </div>
+          </div>
+          <div class="term-summary">
+            <span><strong id="termTotal">—</strong> prepared questions</span
+            ><span><strong id="termCoding">—</strong> coding exercises</span
+            ><span><strong>Level 1 &amp; 2</strong> reported experience</span>
+          </div>
+          <div class="term-caution">
+            These are study prompts, not official exam requirements. Use evidence from your own work
+            when answering project questions.
+          </div>
+          <div class="study-grid">
+            <section class="cell-explorer">
+              <div class="explorer-top">
+                <h2>Question navigator <span id="cellCount"></span></h2>
+                <div class="search-wrap">
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="m20 20-4-4" /></svg
+                  ><input
+                    id="cellSearch"
+                    type="search"
+                    placeholder="Search questions, topics or code"
+                    aria-label="Search term viva questions"
+                  />
+                </div>
+                <div class="chip-row" id="cellFilters">
+                  <button class="chip active" data-filter="all">All</button
+                  ><button class="chip" data-filter="theory">Theory</button
+                  ><button class="chip" data-filter="coding">Coding</button
+                  ><button class="chip" data-filter="unread">To revise</button>
+                </div>
+              </div>
+              <div class="cell-list" id="cellList"></div>
+            </section>
+            <section class="study-detail" id="termDetail">
+              <div class="loading">Select a question to open its focused answer.</div>
+            </section>
+          </div>
+          <div class="source-note">
+            Exercises use illustrative data. For the CSV exercise, provide your own practice file.
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      window.MathJax = {
+        tex: { inlineMath: [["\\(", "\\)"]], displayMath: [["\\[", "\\]"]] },
+        svg: { fontCache: "local" },
+        startup: { typeset: false },
+      };
+    </script>
+    <script defer src="vendor/mathjax/tex-svg.js"></script>
+    <script src="practice.js"></script>
+    <script defer src="special.js"></script>
+  </body>
+</html>
