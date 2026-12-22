@@ -5,6 +5,7 @@
 3. Every local file that a page or a Markdown file links to exists.
 4. Every script has valid syntax (needs Node.js).
 5. No examiner, report or personal data is in the files.
+6. Every page has a picture and a title for shared links.
 """
 import json, re, shutil, subprocess, sys
 from pathlib import Path
@@ -51,6 +52,17 @@ def check_links():
                 problems.append(f"{file.relative_to(ROOT).as_posix()}: {link} does not exist")
 
 
+def check_previews():
+    """The picture and the title that WhatsApp and others show for a shared link."""
+    site = "https://viva-atlas.vercel.app/"
+    for folder in ["", *PROJECTS.values()]:
+        page = read(ROOT / folder / "index.html")
+        tag = dict(re.findall(r'<meta property="(og:[\w:]+)" content="([^"]*)">', page))
+        picture = tag.get("og:image", "").removeprefix(site)
+        if not picture or not (ROOT / picture).is_file() or tag.get("og:url") != site + (folder and folder + "/") or not tag.get("og:title") or not tag.get("og:description"):
+            problems.append(f"{folder or 'home page'}: the preview for shared links is not complete")
+
+
 def check_scripts():
     node = shutil.which("node")
     if not node:
@@ -78,6 +90,7 @@ for project in PROJECTS.items():
 check_links()
 check_scripts()
 check_private()
+check_previews()
 if problems:
     print("\nProblems:", *problems, sep="\n- ")
     sys.exit(1)
