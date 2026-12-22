@@ -374,11 +374,10 @@ html[data-theme=dark] .plan-revise [aria-pressed=true]{background:#476fec}
 
 /* Practise viva */
 .viva p{line-height:1.6}
-.viva-setup>section>p{margin-top:8px;font-size:15px;color:var(--secondary)}
+.viva-setup>section>p,.viva-bank>section>p,.viva-marks>p{margin-top:8px;font-size:15px;color:var(--secondary)}
 .viva-setup .plan-hours{grid-template-columns:repeat(3,1fr)}
-.viva-setup .plan-hours+.plan-hours{margin-top:8px}
 .viva-setup .btn-primary{flex:none;max-width:none;padding-inline:22px}
-.viva-setup>section>.btn-primary{margin-top:16px}
+.viva-setup>section>.btn-primary,.viva-bank .btn-primary{margin-top:20px}
 .viva .viva-note{font-size:13.5px;color:var(--secondary)}
 .viva-setup .viva-note{margin-top:auto;padding-top:16px}
 .viva-setup details{margin-top:14px;font-size:14px}
@@ -387,14 +386,14 @@ html[data-theme=dark] .plan-revise [aria-pressed=true]{background:#476fec}
 .viva textarea{display:block;width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:13px;background:var(--bg);color:var(--text);font:16px/1.6 var(--font-text);resize:vertical}
 .viva textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
 .viva-setup textarea{flex:1;min-height:210px;margin-top:16px;font:13.5px/1.6 var(--font-code,monospace)}
-.viva-setup .viva-error{color:#c63a3a;font-weight:600}
-html[data-theme=dark] .viva-setup .viva-error{color:#ff9d9d}
+.viva .viva-error{color:#c63a3a;font-weight:600}
+html[data-theme=dark] .viva .viva-error{color:#ff9d9d}
 .viva-error:empty{display:none}
 .viva-setup .plan-row{margin-top:16px;gap:10px}
 .viva-file{position:relative;min-height:48px;padding:0 18px;border-radius:11px;font-size:13px;font-weight:700;cursor:pointer}
 .viva-file input{position:absolute;inset:0;opacity:0;cursor:pointer}
 .viva-file:focus-within{border-color:var(--accent)}
-.viva-setup>section>.ready-clear{align-self:flex-start;margin-top:12px}
+.viva-setup>section>.ready-clear,.viva-bank>section>.ready-clear{align-self:flex-start;margin-top:12px}
 .viva-room{max-width:760px;margin:0 auto}
 .viva-room>header{display:flex;align-items:center;gap:18px}
 .viva-room>header strong{font-size:15px;color:var(--strong);white-space:nowrap}
@@ -408,7 +407,7 @@ html[data-theme=dark] .viva-setup .viva-error{color:#ff9d9d}
 .viva-talk p{position:relative}
 .viva-answer .plan-row{gap:20px}
 .viva-answer .btn-primary{min-width:130px}
-.viva-check,.viva-score,.viva-item{border:1px solid var(--line);border-radius:16px;background:var(--paper);padding:20px 22px}
+.viva-check,.viva-score,.viva-marks,.viva-item{border:1px solid var(--line);border-radius:16px;background:var(--paper);padding:20px 22px}
 .viva-check header,.viva-item header{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
 .viva-check h3{font-size:19px;color:var(--strong)}
 .viva-check header span,.viva-item header span{font-size:14px;font-weight:700;color:var(--secondary);white-space:nowrap}
@@ -436,4 +435,48 @@ html[data-theme=dark] .viva-setup .viva-error{color:#ff9d9d}
 .viva-link{margin-top:12px;padding:4px 0;border:0;background:none;color:var(--accent);font-size:14.5px;font-weight:700;text-align:left}
 .viva-link:hover{text-decoration:underline}
 .viva-middle{justify-content:center}
-@media(max-width:650px){.viva-room>header{flex-wrap:wrap;gap:10px 16px}.viva-room>header .ready-bar{order:3;flex-basis:100%}.viva-room>header strong{flex:1}.viva-check,.viva-score,.viva-item{padding:18px 16px}.viva-talk p{max-width:94%}.viva .btn-primary,.viva .btn-outline{min-height:48px}.viva-score .plan-row>*{width:100%}.viva-item header{flex-direction:column;gap:4px}}
+@media(max-width:650px){.viva-room>header{flex-wrap:wrap;gap:10px 16px}.viva-room>header .ready-bar{order:3;flex-basis:100%}.viva-room>header strong{flex:1}.viva-check,.viva-score,.viva-marks,.viva-item{padding:18px 16px}.viva-talk p{max-width:94%}.viva .btn-primary,.viva .btn-outline{min-height:48px}.viva-score .plan-row>*{width:100%}.viva-item header{flex-direction:column;gap:4px}}
+
+.viva-count{display:block;margin-top:18px;font-size:14.5px;font-weight:600;color:var(--secondary)}
+.viva-count output{color:var(--strong);font:700 17px/1 var(--font-head);margin-left:4px}
+.viva-count input{display:block;width:100%;height:28px;margin:6px 0 0;accent-color:#315fe3;cursor:pointer}
+html[data-theme=dark] .viva-count input{accent-color:#6d8ffa}
+.viva-bank .plan-hours{grid-template-columns:repeat(6,1fr)}
+.viva-bank .plan-hours label{grid-column:span 2}
+.viva-bank .plan-hours label:nth-child(n+4){grid-column:span 3}
+.viva-bank .plan-hours span{display:flex;align-items:center;justify-content:center;gap:7px}
+.viva-bank .plan-hours small{font-size:12.5px;font-weight:600;opacity:.75}
+.viva-bank :disabled+span{opacity:.4;cursor:default}
+.viva-bank>section>.btn-primary{flex:none;max-width:none}
+.viva-review{display:grid;gap:8px;margin-top:16px}
+.viva-review details{border:1px solid var(--line);border-radius:12px;background:var(--bg)}
+.viva-review summary{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;padding:13px 15px;list-style:none;color:var(--strong);font-size:15px;font-weight:600;line-height:1.45}
+.viva-review summary::-webkit-details-marker{display:none}
+.viva-review summary:hover span{color:var(--accent)}
+.viva-review b,.viva-tags .tag{flex:none;padding:3px 9px;border-radius:7px;font-size:12px;font-weight:700;line-height:1.5}
+.viva-review dl{margin:0;padding:0 15px 14px;display:grid;gap:10px;font-size:14.5px;line-height:1.55}
+.viva-review dt{font-weight:700;color:var(--secondary);font-size:13px}
+.viva-review dd{margin:1px 0 0;color:var(--text);overflow-wrap:anywhere}
+.viva-tags{display:flex;gap:8px;margin-top:22px}
+.viva-tags+.viva-talk{margin-top:12px}
+.viva .viva-easy,.viva .viva-low{background:color-mix(in srgb,var(--green) 16%,transparent);color:var(--green)}
+.viva .viva-medium{background:color-mix(in srgb,#d9982b 18%,transparent);color:#8f5e08}
+.viva .viva-hard,.viva .viva-high,.viva .viva-spot{background:color-mix(in srgb,#d9534f 16%,transparent);color:#b23a36}
+html[data-theme=dark] .viva .viva-medium{color:#f0bd62}
+html[data-theme=dark] .viva :is(.viva-hard,.viva-high,.viva-spot){color:#ff9d99}
+.viva .viva-percent{font-size:15px;color:#8f5e08}
+.viva .viva-percent.strong{color:var(--green)}
+.viva .viva-percent.weak{color:#b23a36}
+html[data-theme=dark] .viva .viva-percent.partly{color:#f0bd62}
+html[data-theme=dark] .viva .viva-percent.weak{color:#ff9d99}
+.viva-check .half{color:var(--strong)}
+.viva-check .half svg{background:#d9982b;border-color:#d9982b;color:var(--paper)}
+.viva-score b small{font-size:17px;font-weight:600;color:var(--secondary);letter-spacing:0}
+.viva-marks{margin-top:12px}
+.viva-marks h3{font-size:17px;color:var(--strong)}
+.viva-paste{margin-top:14px}
+.viva-paste textarea{font:13.5px/1.6 var(--font-code)}
+.viva-marks .viva-error{margin-top:12px}
+.viva-item p{margin-top:8px;font-size:15px;color:var(--secondary)}
+.viva-item p strong{color:var(--strong)}
+@media(max-width:650px){.viva-item header{flex-direction:row}.viva-marks .plan-row>*{flex:1}}

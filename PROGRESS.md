@@ -4,6 +4,7 @@ What changed, in simple words. The newest change is at the top. Add a line here 
 
 ## 23 December 2026
 
+- **Practise viva is fairer and does more.** Answers get a percentage, also for parts of an idea, and your AI can give real marks. It also reviews your notebook: what is weak, why, and how to fix it, with questions about it. You choose easy, medium, hard or weak spots, and how many questions.
 - **New in MLP: practise the viva with questions about your own notebook.** Your own AI writes them with our prompt, you paste them here, and the page asks, digs into what you left out and shows what to learn. Your notebook never reaches this website.
 - Fixed: the Back button no longer lights up when you move to the next question with the arrow keys.
 - **The viva day in the study plan is for revision.** Tap it to go through the questions of your plan again, with the answers hidden first.
