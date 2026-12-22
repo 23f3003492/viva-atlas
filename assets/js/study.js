@@ -135,6 +135,7 @@ function markdown(source) {
 /* ---------- library ---------- */
 const VIEWS = {
   all: { title: `${meta.subject} viva questions` },
+  plan: { title: 'Study plan', page: true },
   priority: { title: 'Most important', keep: q => q.rank },
   bookmarks: { title: 'Bookmarks', keep: q => saved.bookmarks[q.id] },
   checklist: { title: 'Before the viva', page: true },
@@ -158,6 +159,8 @@ function cardHtml(q, i) {
 function lessonCard(s) {
   return `<article class="question-card lesson-card" data-lesson="${s.key}" tabindex="0" role="button" aria-label="Open the lesson: ${esc(s.name)}"><div class="card-number">${ICON.book}</div><div class="card-main"><div class="card-title">Start with the lesson</div></div><div class="card-end"><span class="card-chevron">${ICON.arrow}</span></div></article>`;
 }
+// The plan draws itself again after a change. An open question stays open.
+const plan = studyPlan({ meta, questions, esc, isDone: id => !!saved.done[id], card: cardHtml, changed: top => { if (state.open != null || !(state.view === 'plan' || isHome())) return; render(); if (top) window.scrollTo(0, 0); } });
 function getResults() {
   if (VIEWS[state.view]?.page) return [];
   const s = section(state.view), keep = s ? q => q.cat === s.key : VIEWS[state.view].keep || (() => true), words = searchWords(state.search);
@@ -195,7 +198,8 @@ function render() {
   const bare = state.view === 'bookmarks' && !Object.keys(saved.bookmarks).length;
   $('libraryTools').hidden = $('randomBtn').hidden = !library || bare;
   $('pageBody').hidden = library;
-  if (!library) renderAdvice($('pageBody'), meta.subject, state.view);
+  const planned = state.view === 'plan' ? plan.render($('pageBody')) : [];
+  if (!library && state.view !== 'plan') renderAdvice($('pageBody'), meta.subject, state.view);
   const next = meta.sections.find(x => doneIn(cardsOf(x.key)) < x.count);
   $('continueBtn').hidden = state.view !== 'all' || !next;
   if (next) { $('continueBtn').textContent = `${doneIn(questions) ? 'Continue' : 'Start with'} chapter ${+next.id}`; $('continueBtn').title = next.name; $('continueBtn').dataset.view = next.key; }
@@ -203,11 +207,11 @@ function render() {
   $('typeSelect').value = state.type; $('sortSelect').value = state.sort;
   window.syncMenus?.();
   $('clearSearch').hidden = !state.search;
-  const list = state.visible = getResults(), shown = library ? list.slice(0, state.limit) : [], grouped = state.sort === 'path';
+  const list = state.visible = library ? getResults() : planned, shown = library ? list.slice(0, state.limit) : [], grouped = state.sort === 'path';
   const group = q => state.search ? (q.named ? 'In the question' : 'Mentioned in the answer') : s ? q.subtopic : `${section(q.cat).id}. ${section(q.cat).name}`;
   $('resultCount').textContent = `${list.length.toLocaleString()} question${list.length === 1 ? '' : 's'}`;
   document.querySelector('.results-head').hidden = isHome();
-  if (isHome()) { $('questionList').innerHTML = dashboard(meta.sections, key => doneIn(cardsOf(key))); $('loadMoreWrap').hidden = true; return; }
+  if (isHome()) { $('questionList').innerHTML = plan.strip() + dashboard(meta.sections, key => doneIn(cardsOf(key))); $('loadMoreWrap').hidden = true; return; }
   if (bare) { $('questionList').innerHTML = `<div class="empty"><h3>No bookmarks yet</h3></div>`; $('loadMoreWrap').hidden = true; return; }
   $('questionList').innerHTML = (plainChapter() ? lessonCard(s) : '') + shown.map((q, i) => `${grouped && (!i || group(shown[i - 1]) !== group(q)) ? `<div class="topic-divider"><span>${esc(group(q))}</span></div>` : ''}${cardHtml(q, i)}`).join('')
     || (library ? '<div class="empty"><h3>No matching cards</h3><p>Try fewer words, or set the filters back to all.</p></div>' : '');
@@ -217,6 +221,7 @@ function render() {
   $('loadMore').dataset.next = more ? '' : after?.key || '';
 }
 function go(view) {
+  plan.leave();
   if (view !== 'all') window.countView?.(section(view)?.name ?? VIEWS[view].title);
   state.phase = view === 'all' ? null : section(view)?.phase ?? state.phase;
   Object.assign(state, { view, level: 'all', type: 'all', search: '', limit: 35, sort: view === 'priority' ? 'important' : 'path' });
@@ -242,7 +247,7 @@ function openDetail(id, hide = false) {
   if (isLesson(id) ? !section(id) : !byId.has(id)) return;
   if (state.open == null) { returnTo = id; pushLayer(); }
   // Freeze the order now, so marking a card mastered cannot change what "next" means.
-  if (!state.nav.includes(id)) state.nav = [...(plainChapter() ? [state.view] : []), ...state.visible.map(q => q.id)];
+  if (!state.nav.includes(id)) state.nav = [...(plainChapter() ? [state.view] : []), ...(state.view === 'plan' ? plan.dayOf(id) : state.visible).map(q => q.id)];
   if (!state.nav.includes(id)) state.nav = isLesson(id) ? [id, ...cardsOf(id).map(q => q.id)] : cardsOf(byId.get(id).cat).map(q => q.id);
   state.open = id;
   state.random = hide;
@@ -355,7 +360,7 @@ $('loadMore').onclick = e => { const next = e.currentTarget.dataset.next; if (ne
 
 document.addEventListener('click', e => {
   const hit = selector => e.target.closest(selector);
-  const copy = hit('.copy-code'), phase = hit('[data-phase]'), mark = hit('[data-bookmark]'), level = hit('[data-level]'), view = hit('[data-view]'), card = hit('.question-card');
+  const copy = hit('.copy-code'), phase = hit('[data-phase]'), mark = hit('[data-bookmark]'), level = hit('[data-level]'), view = hit('[data-view]'), card = hit('.question-card,.plan-item,.plan-start');
   if (copy) copyText([...copy.closest('.editor').querySelectorAll('.line-text')].map(l => l.textContent.replace(/^ $/, '')).join('\n'), () => { copy.innerHTML = `${ICON.check} Copied`; setTimeout(() => { copy.innerHTML = `${ICON.copy} Copy code`; }, 1500); });
   else if (phase) { state.phase = state.phase === phase.dataset.phase ? '' : phase.dataset.phase; updateStats(); document.querySelector(`[data-phase="${phase.dataset.phase}"]`).focus({ preventScroll: true }); }
   else if (mark) toggle('bookmarks', +mark.dataset.bookmark);

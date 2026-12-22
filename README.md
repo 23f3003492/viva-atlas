@@ -28,6 +28,7 @@ Every question they ask. Every answer you need.
 - **One path per project.** Chapters go from the basics to the viva day, and each one starts with a short lesson.
 - **Made for understanding.** Each answer explains the idea first, then shows it with examples, drawings and code. At the end you can check yourself.
 - **Concepts first.** You learn the ideas behind the questions, so that you can explain your own project. **Most important** shows where to start.
+- **A study plan.** Choose the day of your viva, and get a list for every day until then, the most important questions first.
 - **Everything around the viva.** A checklist, advice from seniors, and the dates, mails and rules of the term.
 - **Works on a phone and offline.** Progress and bookmarks stay in your browser. There is no account. The website only counts page views, anonymously and without cookies.
 

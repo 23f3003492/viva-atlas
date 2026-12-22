@@ -7,9 +7,9 @@
   bar.setAttribute('aria-label', 'Main pages');
   bar.innerHTML = [
     ['all', 'Questions', '<rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/>'],
+    ['plan', 'Plan', '<rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 2.8V7M16 2.8V7"/>'],
     ['priority', 'Important', '<path d="M5 20v-6M12 20V4M19 20v-9"/>'],
     ['bookmarks', 'Bookmarks', '<path d="M18 20l-6-4.5L6 20V5.5A1.5 1.5 0 0 1 7.5 4h9A1.5 1.5 0 0 1 18 5.5z"/>'],
-    ['checklist', 'Checklist', '<path d="M4 6.5 5.5 8 8.5 5M4 13l1.5 1.5 3-3M4 19.5 5.5 21l3-3M12 6.5h8M12 13h8M12 19.5h8"/>'],
     ['', 'Menu', '<path d="M4 7h16M4 12h16M4 17h16"/>'],
   ].map(([view, name, d]) => `<button type="button" ${view ? `data-view="${view}"` : 'id="tabMenu"'}>${icon(d)}<span>${name}</span></button>`).join('');
   document.body.append(bar);
