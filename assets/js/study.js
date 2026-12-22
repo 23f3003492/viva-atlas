@@ -323,8 +323,11 @@ function toggle(field, id = state.open) {
   const on = !saved[field][id];
   if (on) saved[field][id] = true; else delete saved[field][id];
   if (!persist()) toast('Progress could not be saved in this browser');
-  if (state.open == null) { const y = window.scrollY; render(); window.scrollTo(0, y); return; }
-  updateStats();
+  // The page behind an open question changes at once, too.
+  const y = window.scrollY;
+  render();
+  window.scrollTo({ top: y, behavior: 'instant' });
+  if (state.open == null) return;
   const top = $('detailContent').scrollTop;
   renderDetail();
   $('detailContent').scrollTop = top;

@@ -4,6 +4,7 @@ What changed, in simple words. The newest change is at the top. Add a line here 
 
 ## 23 December 2026
 
+- Fixed: marking a question as mastered now updates the page behind the open answer at once.
 - **Today's list is a checklist now.** Tick off questions directly, switch between the days, and always see your progress and the next question.
 - **Making a study plan is easier.** You choose the day in a calendar, and see at once how many questions you will manage.
 - **A shared link now shows a picture.** The home page and every project have their own, for example in WhatsApp.
