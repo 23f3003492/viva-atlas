@@ -160,7 +160,7 @@ function lessonCard(s) {
   return `<article class="question-card lesson-card" data-lesson="${s.key}" tabindex="0" role="button" aria-label="Open the lesson: ${esc(s.name)}"><div class="card-number">${ICON.book}</div><div class="card-main"><div class="card-title">Start with the lesson</div></div><div class="card-end"><span class="card-chevron">${ICON.arrow}</span></div></article>`;
 }
 // The plan draws itself again after a change. An open question stays open.
-const plan = studyPlan({ meta, questions, esc, isDone: id => !!saved.done[id], card: cardHtml, changed: top => { if (state.open != null || !(state.view === 'plan' || isHome())) return; render(); if (top) window.scrollTo(0, 0); } });
+const plan = studyPlan({ meta, questions, esc, isDone: id => !!saved.done[id], toggle: id => toggle('done', id), changed: top => { if (state.open != null || !(state.view === 'plan' || isHome())) return; render(); if (top) window.scrollTo(0, 0); } });
 function getResults() {
   if (VIEWS[state.view]?.page) return [];
   const s = section(state.view), keep = s ? q => q.cat === s.key : VIEWS[state.view].keep || (() => true), words = searchWords(state.search);
@@ -271,7 +271,7 @@ function closeDetail() {
   const y = window.scrollY;
   render();
   window.scrollTo(0, y);
-  document.querySelector(isLesson(returnTo) ? '.lesson-card' : `.question-card[data-id="${returnTo}"]`)?.focus({ preventScroll: true });
+  document.querySelector(isLesson(returnTo) ? '.lesson-card' : `[data-id="${returnTo}"]:is(.question-card,.plan-item)`)?.focus({ preventScroll: true });
 }
 const block = (title, html) => `<section class="direct-section"><h3>${title}</h3>${html}</section>`;
 function renderDetail() {
