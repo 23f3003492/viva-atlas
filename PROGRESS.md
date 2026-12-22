@@ -4,6 +4,7 @@ What changed, in simple words. The newest change is at the top. Add a line here 
 
 ## 23 December 2026
 
+- **Making a study plan is easier.** You choose the day in a calendar, and see at once how many questions you will manage.
 - **A shared link now shows a picture.** The home page and every project have their own, for example in WhatsApp.
 - **New: a study plan in every project.** Choose the day of your viva and how long you can learn each day. You get a list for today and for every day after, with the most important questions first. What you don't finish is planned again.
 - **Viva Atlas is now a learning app for concepts.** Everything about examiners is gone: their numbers, the filter and the "asked by" lists.

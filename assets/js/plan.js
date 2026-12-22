@@ -5,12 +5,13 @@ window.studyPlan = options => {
   const { meta, questions, isDone, card, esc, changed } = options;
   const KEY = `viva-atlas-${meta.subject}-plan`, HOURS = [1, 2, 3, 4], byId = new Map(questions.map(q => [q.id, q]));
   const place = new Map(questions.map((q, i) => [q.id, i])), opened = new Set();
-  let editing = false;
+  let editing = false, draft = null;
 
   /* ---------- days, counted in local time ---------- */
   const stamp = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
   const today = () => stamp(new Date());
   const later = n => { const d = new Date(); d.setHours(12, 0, 0, 0); d.setDate(d.getDate() + n); return d; };
+  const dateOf = day => new Date(`${day}T12:00`);
   const daysTo = day => Math.round((Date.parse(day) - Date.parse(today())) / 864e5);
   const dayName = d => d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
 
@@ -36,9 +37,9 @@ window.studyPlan = options => {
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(plan)); } catch {} };
   const active = () => plan && daysTo(plan.viva) >= 0;
 
-  function divide(list, days) {
+  function divide(list, days, hours = plan.hours) {
     // With much time, the days get shorter instead of the plan ending early, but never shorter than 20 minutes.
-    const size = Math.max(20, Math.min(plan.hours * 60, time(list) / days)), fits = time(list) <= plan.hours * 60 * days, out = [];
+    const size = Math.max(20, Math.min(hours * 60, time(list) / days)), fits = time(list) <= hours * 60 * days, out = [];
     let at = 0;
     for (let d = 0; d < days && at < list.length; d++) {
       const day = [];
@@ -66,13 +67,39 @@ window.studyPlan = options => {
   const doneIn = list => list.filter(q => isDone(q.id)).length;
   const calendar = '<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 2.8V7M16 2.8V7"/></svg>';
 
+  /* ---------- choosing the day and the time ---------- */
+  const LAST = 365, arrow = d => `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
   function form() {
-    const day = active() ? plan.viva : '', hours = plan?.hours || 2;
-    return `<form class="plan-form"><h3>When is your viva?</h3>
-      <div class="plan-row">${[['Tomorrow', 1], ['In 3 days', 3], ['In 1 week', 7], ['In 2 weeks', 14]].map(([name, n]) => `<button type="button" class="pill" data-day="${stamp(later(n))}">${name}</button>`).join('')}<input type="date" name="viva" required min="${today()}" max="${stamp(later(365))}" value="${day}" aria-label="Date of your viva"></div>
-      <h3>How long can you learn each day?</h3>
-      <div class="plan-row">${HOURS.map(h => `<label class="plan-hours"><input type="radio" name="hours" value="${h}" ${h === hours ? 'checked' : ''}><span class="pill">${h} hour${h > 1 ? 's' : ''}</span></label>`).join('')}</div>
-      <div class="plan-row"><button class="btn-primary">${active() ? 'Change my plan' : 'Make my plan'}</button>${active() ? '<button type="button" class="ready-clear" data-plan="cancel">Cancel</button>' : ''}</div></form>`;
+    if (draft && draft.viva < today()) draft = null;
+    draft ||= { viva: active() ? plan.viva : stamp(later(7)), hours: plan?.hours || 2 };
+    draft.month ||= draft.viva.slice(0, 7);
+    return `<form class="plan-form"><section><h3>When is your viva?</h3><div class="plan-calendar"></div></section>
+      <section><h3>How long can you learn each day?</h3>
+      <div class="plan-hours">${HOURS.map(h => `<label><input type="radio" name="hours" value="${h}" ${h === draft.hours ? 'checked' : ''}><span>${h} hour${h > 1 ? 's' : ''}</span></label>`).join('')}</div>
+      <div class="plan-result" role="status"></div>
+      <div class="plan-row"><button class="btn-primary">${active() ? 'Update my plan' : 'Make my plan'}</button>${active() ? '<button type="button" class="ready-clear" data-plan="cancel">Cancel</button>' : ''}</div></section></form>`;
+  }
+  function calendarHtml() {
+    const [year, month] = draft.month.split('-').map(Number), first = new Date(year, month - 1, 1, 12), blanks = (first.getDay() + 6) % 7;
+    const now = today(), last = stamp(later(LAST)), length = new Date(year, month, 0).getDate();
+    const cells = Array.from({ length }, (_, i) => {
+      const day = `${draft.month}-${String(i + 1).padStart(2, '0')}`, on = day === draft.viva;
+      return `<button type="button" data-day="${day}" class="${on ? 'on' : day >= now && day < draft.viva ? 'way' : ''}${day === now ? ' now' : ''}" ${i ? '' : `style="grid-column:${blanks + 1}"`} ${day < now || day > last ? 'disabled' : ''} tabindex="${on ? 0 : -1}" aria-pressed="${on}" aria-label="${dateOf(day).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' })}${day === now ? ', today' : ''}">${i + 1}</button>`;
+    });
+    // Without a chosen day in this month, the first free one can be reached with the Tab key.
+    if (draft.month !== draft.viva.slice(0, 7)) { const at = cells.findIndex(c => !c.includes(' disabled ')); if (at >= 0) cells[at] = cells[at].replace('tabindex="-1"', 'tabindex="0"'); }
+    return `<header><strong aria-live="polite">${first.toLocaleDateString('en-GB', { month: 'long', year: 'numeric' })}</strong><button type="button" data-month="-1" aria-label="Previous month" ${draft.month <= now.slice(0, 7) ? 'disabled' : ''}>${arrow('m15 5-7 7 7 7')}</button><button type="button" data-month="1" aria-label="Next month" ${draft.month >= last.slice(0, 7) ? 'disabled' : ''}>${arrow('m9 5 7 7-7 7')}</button></header>
+      <div class="plan-week" aria-hidden="true">${['Mo', 'Tu', 'We', 'Th', 'Fr', 'Sa', 'Su'].map(d => `<span>${d}</span>`).join('')}</div><div class="plan-days">${cells.join('')}</div>`;
+  }
+  function resultHtml() {
+    const open = order.filter(q => !isDone(q.id)), days = Math.max(1, daysTo(draft.viva)), split = divide(open, days, draft.hours);
+    const count = open.length - split.left.length, left = new Set(split.left.map(q => q.id)), top = open.filter(q => q.rank), topIn = top.filter(q => !left.has(q.id)).length;
+    const n = daysTo(draft.viva), when = n === 0 ? 'today' : n === 1 ? 'tomorrow' : `in ${n} days`;
+    if (!open.length) return '<strong>You have mastered everything</strong>';
+    return `<p>Your viva is <b>${when}</b>, on ${dateOf(draft.viva).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' })}.</p>
+      <strong><b>${count}</b> ${count === open.length && count > 1 ? `questions: all of them` : `of ${plural(open.length)}`}</strong>
+      <span class="ready-bar"><i style="width:${count / open.length * 100}%"></i></span>
+      <ul><li>${split.days.length > 1 ? `${plural(Math.max(1, Math.round(count / split.days.length)))} a day, ${spell(time(split.days[0]))}` : `${plural(count)} today, ${spell(time(split.days[0]))}`}</li>${top.length ? `<li>${topIn === top.length ? `All ${top.length} most important ones` : `${topIn} of the ${top.length} most important ones`}</li>` : ''}</ul>`;
   }
   // Returns today's questions, so that "next" stays within them.
   function render(box) {
@@ -93,11 +120,24 @@ window.studyPlan = options => {
   function bind(box) {
     const fields = box.querySelector('.plan-form');
     if (fields) {
-      const mark = () => fields.querySelectorAll('[data-day]').forEach(b => { b.classList.toggle('active', b.dataset.day === fields.viva.value); b.setAttribute('aria-pressed', b.dataset.day === fields.viva.value); });
-      fields.querySelectorAll('[data-day]').forEach(b => { b.onclick = () => { fields.viva.value = b.dataset.day; mark(); }; });
-      fields.viva.oninput = mark;
-      fields.onsubmit = e => { e.preventDefault(); plan = { viva: fields.viva.value, hours: +fields.hours.value }; editing = false; opened.clear(); save(); changed(true); };
-      mark();
+      const month = fields.querySelector('.plan-calendar'), result = fields.querySelector('.plan-result');
+      const draw = focus => { month.innerHTML = calendarHtml(); result.innerHTML = resultHtml(); if (focus) month.querySelector(focus)?.focus({ preventScroll: true }); };
+      const choose = day => { if (day < today() || day > stamp(later(LAST))) return; draft.viva = day; draft.month = day.slice(0, 7); draw(`[data-day="${day}"]`); };
+      month.onclick = e => {
+        const day = e.target.closest('[data-day]'), turn = e.target.closest('[data-month]');
+        if (day) choose(day.dataset.day);
+        else if (turn) { const [y, m] = draft.month.split('-').map(Number); draft.month = stamp(new Date(y, m - 1 + +turn.dataset.month, 1, 12)).slice(0, 7); draw(`[data-month="${turn.dataset.month}"]`); }
+      };
+      month.onkeydown = e => {
+        const by = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -7, ArrowDown: 7 }[e.key], from = e.target.dataset?.day;
+        if (!by || !from) return;
+        e.preventDefault();
+        const d = dateOf(from); d.setDate(d.getDate() + by);
+        choose(stamp(d));
+      };
+      fields.onchange = () => { draft.hours = +fields.hours.value; draw(); };
+      fields.onsubmit = e => { e.preventDefault(); plan = { viva: draft.viva, hours: draft.hours }; editing = false; draft = null; opened.clear(); save(); changed(true); };
+      draw();
     }
     box.querySelectorAll('[data-plan]').forEach(b => {
       b.onclick = () => {
@@ -105,7 +145,7 @@ window.studyPlan = options => {
           const { next, extra } = current(), more = next[0] || divide(extra, 1).days[0] || [];
           plan.today.ids.push(...more.map(q => q.id));
           save();
-        } else editing = b.dataset.plan === 'edit';
+        } else { editing = b.dataset.plan === 'edit'; draft = null; }
         changed(b.dataset.plan !== 'more');
       };
     });
@@ -121,5 +161,5 @@ window.studyPlan = options => {
   // Leaving the page closes the form. A tab that stays open overnight gets the new day.
   let drawn = today();
   document.addEventListener('visibilitychange', () => { if (!document.hidden && drawn !== today()) { drawn = today(); changed(false); } });
-  return { render, strip, dayOf, leave: () => { editing = false; } };
+  return { render, strip, dayOf, leave: () => { editing = false; draft = null; } };
 };
