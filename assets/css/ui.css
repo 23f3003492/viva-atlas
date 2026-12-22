@@ -311,8 +311,18 @@ html[data-theme=dark] .plan-hours :checked+span{background:#476fec}
 .plan-daybar button:focus-visible{outline:3px solid var(--accent);outline-offset:-1px}
 .plan-daybar [aria-pressed=true],.plan-daybar [aria-pressed=true] b{background:#315fe3;border-color:#315fe3;color:#fff}
 html[data-theme=dark] .plan-daybar [aria-pressed=true],html[data-theme=dark] .plan-daybar [aria-pressed=true] b{background:#476fec;border-color:#476fec}
-.plan-viva{border-style:dashed!important;border-color:var(--accent)!important;background:none!important;color:var(--accent)!important}
+.plan-daybar .plan-viva:not([aria-pressed=true]){border:1px dashed var(--accent);background:var(--accent-soft);color:var(--accent)}
+.plan-daybar .plan-viva:not([aria-pressed=true]):hover{border-style:solid}
 .plan-viva small{font-weight:700}
+.plan-revise{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;margin:10px 0 16px}
+.plan-revise h3{font-size:18px;line-height:1.35;color:var(--strong)}
+.plan-revise p{font-size:14.5px;color:var(--secondary)}
+.plan-revise .plan-hours{display:flex;margin:0}
+.plan-revise button{flex:1;min-height:40px;padding:6px 14px;border:0;border-radius:10px;background:none;color:var(--secondary);font-size:13.5px;font-weight:700;white-space:nowrap}
+.plan-revise button:hover{color:var(--accent)}
+.plan-revise [aria-pressed=true]{background:#315fe3;color:#fff!important}
+html[data-theme=dark] .plan-revise [aria-pressed=true]{background:#476fec}
+.plan-revise button:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
 .plan-chapter{margin-top:12px;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
 .plan-chapter header{display:flex;align-items:baseline;justify-content:space-between;gap:14px;padding:15px 20px 6px}
 .plan-chapter h3{font-size:16px;line-height:1.4;color:var(--strong)}
@@ -346,6 +356,7 @@ html[data-theme=dark] .plan-daybar [aria-pressed=true],html[data-theme=dark] .pl
 .plan-daybar{margin-inline:-16px;padding-inline:16px}
 .plan-daybar>*{flex-basis:66px}
 .plan-chapter header{padding:14px 16px 4px}
+.plan-revise .plan-hours{width:100%}
 .plan-chapter ul{padding:0 4px 6px}
 .plan-item{gap:10px;padding-right:12px}
 }

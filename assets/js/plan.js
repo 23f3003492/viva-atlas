@@ -5,7 +5,7 @@ window.studyPlan = options => {
   const { meta, questions, isDone, toggle, esc, changed } = options;
   const KEY = `viva-atlas-${meta.subject}-plan`, HOURS = [1, 2, 3, 4], byId = new Map(questions.map(q => [q.id, q]));
   const place = new Map(questions.map((q, i) => [q.id, i]));
-  let editing = false, draft = null, shown = null;
+  let editing = false, draft = null, shown = null, everything = false;
 
   /* ---------- days, counted in local time ---------- */
   const stamp = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -60,6 +60,22 @@ window.studyPlan = options => {
     return { now: learningOrder(plan.today.ids.map(id => byId.get(id)).filter(Boolean)), next: next.days.map(learningOrder), extra: next.left };
   }
 
+  /* ---------- revision, on the viva day or before it ---------- */
+  // All questions that are mastered or planned, or only the important ones of them. They have ticks of their own.
+  const isRevised = id => !!plan?.revised?.includes(id);
+  function pool() {
+    const { now, next } = current(), planned = new Set([now, ...next].flat().map(q => q.id));
+    const all = questions.filter(q => planned.has(q.id) || isDone(q.id)), top = all.filter(q => q.rank);
+    return { all, top, list: everything || !top.length ? all : top };
+  }
+  // On the viva day itself, the revision comes first.
+  const revising = () => !!active() && !editing && (shown === 'viva' || (!shown && daysTo(plan.viva) === 0 && questions.some(q => isDone(q.id))));
+  function revise(id) {
+    plan.revised = isRevised(id) ? plan.revised.filter(x => x !== id) : [...plan.revised || [], id];
+    save();
+    changed(false);
+  }
+
   /* ---------- drawing ---------- */
   const plural = n => `${n} question${n === 1 ? '' : 's'}`;
   const countdown = () => { const n = daysTo(plan.viva); return n === 0 ? 'Your viva is today' : n === 1 ? 'Your viva is tomorrow' : `${n} days left`; };
@@ -100,14 +116,15 @@ window.studyPlan = options => {
       <span class="ready-bar"><i style="width:${count / open.length * 100}%"></i></span>
       <ul><li>${split.days.length > 1 ? `${plural(Math.max(1, Math.round(count / split.days.length)))} a day, ${spell(time(split.days[0]))}` : `${plural(count)} today, ${spell(time(split.days[0]))}`}</li>${top.length ? `<li>${topIn === top.length ? `All ${top.length} most important ones` : `${topIn} of the ${top.length} most important ones`}</li>` : ''}</ul>`;
   }
-  // One card for each chapter. Only today's questions can be ticked, the ones of later days can be opened.
-  function chapters(list, ahead) {
+  // One card for each chapter. The questions of later days can be opened, but not ticked.
+  function chapters(list, ahead, again) {
+    const ticked = again ? isRevised : isDone;
     return meta.sections.map(s => {
-      const own = list.filter(q => q.cat === s.key), done = doneIn(own);
+      const own = list.filter(q => q.cat === s.key), done = own.filter(q => ticked(q.id)).length;
       if (!own.length) return '';
       return `<section class="plan-chapter ${done === own.length ? 'complete' : ''}"><header><h3>${esc(s.name)}</h3><span>${ahead ? own.length : `${done} of ${own.length}`}</span></header><ul>${own.map(q => {
-        const on = isDone(q.id);
-        return `<li class="${on ? 'done' : ''}">${ahead ? '' : `<button type="button" class="plan-tick" data-tick="${q.id}" aria-pressed="${on}" aria-label="Mastered: ${esc(q.title)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>`}<button type="button" class="plan-item" data-id="${q.id}"><span>${esc(q.title)}</span><small>${Math.round(minutes.get(q.id))} min</small></button></li>`;
+        const on = ticked(q.id);
+        return `<li class="${on ? 'done' : ''}">${ahead ? '' : `<button type="button" class="plan-tick" data-tick="${q.id}" aria-pressed="${on}" aria-label="${again ? 'Revised' : 'Mastered'}: ${esc(q.title)}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></button>`}<button type="button" class="plan-item" data-id="${q.id}"><span>${esc(q.title)}</span>${again ? '' : `<small>${Math.round(minutes.get(q.id))} min</small>`}</button></li>`;
       }).join('')}</ul></section>`;
     }).join('');
   }
@@ -116,20 +133,28 @@ window.studyPlan = options => {
     if (!active() || editing) { box.innerHTML = `<div class="plan">${form()}</div>`; bind(box); return []; }
     const { now, next, extra } = current(), done = doneIn(now), finished = done === now.length, left = daysTo(plan.viva), from = box.querySelector('.plan-daybar')?.scrollLeft || 0;
     const days = [now, ...next].map((list, i) => ({ list, day: later(i), key: stamp(later(i)) }));
-    const at = Math.max(0, days.findIndex(d => d.key === shown)), list = days[at].list, ahead = at > 0, upcoming = now.find(q => !isDone(q.id));
+    const again = revising(), at = again ? -1 : Math.max(0, days.findIndex(d => d.key === shown)), upcoming = now.find(q => !isDone(q.id));
     const all = finished && !next.length && !extra.length, more = finished && !all;
     const button = upcoming ? `<button type="button" class="btn-primary plan-start" data-id="${upcoming.id}">${done ? 'Continue' : 'Start'}</button>` : more ? '<button type="button" class="btn-primary" data-plan="more">Learn more today</button>' : '';
     const ready = left < 2 || all ? '<button type="button" class="btn-outline" data-view="checklist">Before the viva</button>' : '';
     const share = now.length ? done / now.length : 1;
     const status = all ? 'You have mastered everything' : finished ? 'Done for today' : `${spell(time(now.filter(q => !isDone(q.id)))).replace('a', 'A')} left today`;
+    let card = { done, of: now.length, share, status, upcoming, buttons: button + ready }, body = '';
+    if (again) {
+      const { all: every, top, list } = pool(), known = list.filter(q => isRevised(q.id)).length, first = list.find(q => !isRevised(q.id));
+      // Repeating takes about a third of the time of learning.
+      card = { done: known, of: list.length, share: known / list.length, upcoming: first, status: first ? `${spell(time(list.filter(q => !isRevised(q.id))) / 3).replace('a', 'A')} to revise` : 'All revised',
+        buttons: `${first ? `<button type="button" class="btn-primary plan-start" data-id="${first.id}">${known ? 'Continue' : 'Start revising'}</button>` : '<button type="button" class="btn-primary" data-plan="again">Revise again</button>'}<button type="button" class="btn-outline" data-view="checklist">Before the viva</button>` };
+      body = `<div class="plan-revise"><div><h3>Revision</h3><p>Say each answer aloud, then check it.</p></div>${top.length && top.length < every.length ? `<div class="plan-hours">${[[false, 'Most important', top], [true, 'All', every]].map(([on, name, l]) => `<button type="button" data-all="${on}" aria-pressed="${on === everything}">${name} (${l.length})</button>`).join('')}</div>` : ''}</div>${chapters(list, false, true)}`;
+    } else body = chapters(days[at].list, at > 0);
     box.innerHTML = `<div class="plan plan-page">
       <aside class="plan-side"><header><strong>${countdown()}</strong><button type="button" class="ready-clear" data-plan="edit">Change</button></header>
-        <div class="plan-ring ${finished ? 'full' : ''}"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle cx="60" cy="60" r="52" pathLength="100" stroke-dasharray="${share * 100} 100" ${share ? '' : 'hidden'}/></svg><p><b>${done}</b> of ${now.length}</p></div>
-        <div class="plan-now"><p role="status">${status}</p>${upcoming ? `<small>Next: ${esc(upcoming.title)}</small>` : ''}</div>
-        ${button || ready ? `<div class="plan-go">${button}${ready}</div>` : ''}</aside>
-      <section class="plan-main"><div class="plan-daybar" role="group" aria-label="Days">${days.map((d, i) => `<button type="button" data-show="${d.key}" aria-pressed="${i === at}"><span>${i ? d.day.toLocaleDateString('en-GB', { weekday: 'short' }) : 'Today'}</span><b>${d.day.getDate()}</b><small>${!i && finished ? 'Done' : `${i ? d.list.length : now.length - done} to do`}</small></button>`).join('')}${left > 0 ? `<div class="plan-viva"><span>${dateOf(plan.viva).toLocaleDateString('en-GB', { weekday: 'short' })}</span><b>${dateOf(plan.viva).getDate()}</b><small>Viva</small></div>` : ''}</div>
-      ${chapters(list, ahead)}
-      ${extra.length ? `<p class="plan-extra">${plural(extra.length)} ${extra.length === 1 ? "doesn't" : "don't"} fit into your time. The plan leaves out what matters least.</p>` : ''}</section></div>`;
+        <div class="plan-ring ${card.share === 1 ? 'full' : ''}"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle cx="60" cy="60" r="52" pathLength="100" stroke-dasharray="${card.share * 100} 100" ${card.share ? '' : 'hidden'}/></svg><p><b>${card.done}</b> of ${card.of}</p></div>
+        <div class="plan-now"><p role="status">${card.status}</p>${card.upcoming ? `<small>Next: ${esc(card.upcoming.title)}</small>` : ''}</div>
+        ${card.buttons ? `<div class="plan-go">${card.buttons}</div>` : ''}</aside>
+      <section class="plan-main"><div class="plan-daybar" role="group" aria-label="Days">${days.map((d, i) => `<button type="button" data-show="${d.key}" aria-pressed="${i === at}"><span>${i ? d.day.toLocaleDateString('en-GB', { weekday: 'short' }) : 'Today'}</span><b>${d.day.getDate()}</b><small>${!i && finished ? 'Done' : `${i ? d.list.length : now.length - done} to do`}</small></button>`).join('')}<button type="button" class="plan-viva" data-show="viva" aria-pressed="${again}"><span>${dateOf(plan.viva).toLocaleDateString('en-GB', { weekday: 'short' })}</span><b>${dateOf(plan.viva).getDate()}</b><small>Viva</small></button></div>
+      ${body}
+      ${extra.length && !again ? `<p class="plan-extra">${plural(extra.length)} ${extra.length === 1 ? "doesn't" : "don't"} fit into your time. The plan leaves out what matters least.</p>` : ''}</section></div>`;
     box.querySelector('.plan-daybar').scrollLeft = from;
     bind(box);
     return now;
@@ -153,7 +178,7 @@ window.studyPlan = options => {
         choose(stamp(d));
       };
       fields.onchange = () => { draft.hours = +fields.hours.value; draw(); };
-      fields.onsubmit = e => { e.preventDefault(); plan = { viva: draft.viva, hours: draft.hours }; editing = false; draft = null; shown = null; save(); changed(true); };
+      fields.onsubmit = e => { e.preventDefault(); plan = { viva: draft.viva, hours: draft.hours, revised: active() ? plan.revised : [] }; editing = false; draft = null; shown = null; save(); changed(true); };
       draw();
     }
     box.querySelectorAll('[data-plan]').forEach(b => {
@@ -163,13 +188,15 @@ window.studyPlan = options => {
           plan.today.ids.push(...more.map(q => q.id));
           shown = null;
           save();
-        } else { editing = b.dataset.plan === 'edit'; draft = null; }
-        changed(b.dataset.plan !== 'more');
+        } else if (b.dataset.plan === 'again') { plan.revised = []; save(); }
+        else { editing = b.dataset.plan === 'edit'; draft = null; }
+        changed(!['more', 'again'].includes(b.dataset.plan));
       };
     });
     const again = focus => { changed(false); box.querySelector(focus)?.focus({ preventScroll: true }); };
     box.querySelectorAll('[data-show]').forEach(b => { b.onclick = () => { shown = b.dataset.show; again(`[data-show="${shown}"]`); }; });
-    box.querySelectorAll('[data-tick]').forEach(b => { b.onclick = () => { toggle(+b.dataset.tick); box.querySelector(`[data-tick="${b.dataset.tick}"]`)?.focus({ preventScroll: true }); }; });
+    box.querySelectorAll('[data-all]').forEach(b => { b.onclick = () => { everything = b.dataset.all === 'true'; again(`[data-all="${everything}"]`); }; });
+    box.querySelectorAll('[data-tick]').forEach(b => { b.onclick = () => { (revising() ? revise : toggle)(+b.dataset.tick); box.querySelector(`[data-tick="${b.dataset.tick}"]`)?.focus({ preventScroll: true }); }; });
   }
   // The line above the chapters on the start page of a project.
   function strip() {
@@ -177,9 +204,9 @@ window.studyPlan = options => {
     if (active()) { const { now } = current(), done = doneIn(now); title = countdown(); text = done === now.length ? 'Done for today' : `Today: ${done} of ${now.length} mastered`; }
     return `<button type="button" class="plan-strip" data-view="plan">${calendar}<span><strong>${title}</strong><small>${text}</small></span><span aria-hidden="true">→</span></button>`;
   }
-  const dayOf = id => { if (!active()) return []; const { now, next } = current(); return [now, ...next].find(list => list.some(q => q.id === id)) || []; };
+  const dayOf = id => { if (!active()) return []; if (revising()) return pool().list; const { now, next } = current(); return [now, ...next].find(list => list.some(q => q.id === id)) || []; };
   // Leaving the page closes the form. A tab that stays open overnight gets the new day.
   let drawn = today();
   document.addEventListener('visibilitychange', () => { if (!document.hidden && drawn !== today()) { drawn = today(); changed(false); } });
-  return { render, strip, dayOf, leave: () => { editing = false; draft = shown = null; } };
+  return { render, strip, dayOf, revising, revise, isRevised, leave: () => { editing = false; draft = shown = null; } };
 };

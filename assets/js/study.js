@@ -251,7 +251,7 @@ function openDetail(id, hide = false) {
   if (!state.nav.includes(id)) state.nav = isLesson(id) ? [id, ...cardsOf(id).map(q => q.id)] : cardsOf(byId.get(id).cat).map(q => q.id);
   state.open = id;
   state.random = hide;
-  state.revealed = !(recall || hide);
+  state.revealed = !(recall || hide || revising());
   $('detailPanel').hidden = false;
   $('overlay').classList.add('visible');
   renderDetail();
@@ -298,8 +298,9 @@ function renderDetail() {
   $('detailContent').innerHTML = `<header class="lesson-title"><h2>${esc(q.title)}</h2><div class="detail-badges">${tags(q)}</div></header>${answer}`;
   $('bookmarkDetailBtn').classList.toggle('bookmarked', !!saved.bookmarks[id]);
   $('bookmarkDetailBtn').setAttribute('aria-pressed', !!saved.bookmarks[id]);
-  $('markDoneBtn').classList.toggle('completed', !!saved.done[id]);
-  $('markDoneBtn').innerHTML = `${ICON.check} ${saved.done[id] ? 'Mastered' : 'Mark as mastered'}`;
+  const marked = revising() ? plan.isRevised(id) : !!saved.done[id], name = revising() ? 'revised' : 'mastered';
+  $('markDoneBtn').classList.toggle('completed', marked);
+  $('markDoneBtn').innerHTML = `${ICON.check} ${marked ? name[0].toUpperCase() + name.slice(1) : `Mark as ${name}`}`;
 }
 function nextChapter() {
   const last = state.nav[state.nav.length - 1];
@@ -319,10 +320,16 @@ function step(by) {
   const s = nextChapter();
   if (s) { state.nav = []; go(s.key); openDetail(s.key); returnTo = s.key; }
 }
+// In the revision of the study plan, a question gets a tick of its own and stays mastered.
+const revising = () => state.view === 'plan' && plan.revising();
+const mark = () => { if (!revising()) return toggle('done'); plan.revise(state.open); refresh(); };
 function toggle(field, id = state.open) {
   const on = !saved[field][id];
   if (on) saved[field][id] = true; else delete saved[field][id];
   if (!persist()) toast('Progress could not be saved in this browser');
+  refresh();
+}
+function refresh() {
   // The page behind an open question changes at once, too.
   const y = window.scrollY;
   render();
@@ -363,10 +370,10 @@ $('loadMore').onclick = e => { const next = e.currentTarget.dataset.next; if (ne
 
 document.addEventListener('click', e => {
   const hit = selector => e.target.closest(selector);
-  const copy = hit('.copy-code'), phase = hit('[data-phase]'), mark = hit('[data-bookmark]'), level = hit('[data-level]'), view = hit('[data-view]'), card = hit('.question-card,.plan-item,.plan-start');
+  const copy = hit('.copy-code'), phase = hit('[data-phase]'), saves = hit('[data-bookmark]'), level = hit('[data-level]'), view = hit('[data-view]'), card = hit('.question-card,.plan-item,.plan-start');
   if (copy) copyText([...copy.closest('.editor').querySelectorAll('.line-text')].map(l => l.textContent.replace(/^ $/, '')).join('\n'), () => { copy.innerHTML = `${ICON.check} Copied`; setTimeout(() => { copy.innerHTML = `${ICON.copy} Copy code`; }, 1500); });
   else if (phase) { state.phase = state.phase === phase.dataset.phase ? '' : phase.dataset.phase; updateStats(); document.querySelector(`[data-phase="${phase.dataset.phase}"]`).focus({ preventScroll: true }); }
-  else if (mark) toggle('bookmarks', +mark.dataset.bookmark);
+  else if (saves) toggle('bookmarks', +saves.dataset.bookmark);
   else if (level) filter({ level: level.dataset.level });
   else if (view) go(view.dataset.view);
   else if (card) openDetail(card.dataset.lesson || +card.dataset.id);
@@ -382,10 +389,10 @@ document.addEventListener('keydown', e => {
   if (state.open == null) return;
   if (e.key === 'ArrowRight') step(1);
   if (e.key === 'ArrowLeft') step(-1);
-  if (e.key.toLowerCase() === 'm' && !isLesson(state.open)) toggle('done');
+  if (e.key.toLowerCase() === 'm' && !isLesson(state.open)) mark();
 });
 $('closeDetail').onclick = closeDetail;
-$('markDoneBtn').onclick = () => isLesson(state.open) ? step(1) : toggle('done');
+$('markDoneBtn').onclick = () => isLesson(state.open) ? step(1) : mark();
 $('bookmarkDetailBtn').onclick = () => toggle('bookmarks');
 $('copyLinkBtn').onclick = () => copyText(`${location.href.split('#')[0]}#${placeOf(state.open)}`, () => toast('Question link copied'));
 $('prevBtn').onclick = () => step(-1);
