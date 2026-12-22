@@ -54,6 +54,7 @@ html[data-theme=dark] .next-random{color:#0b1220}
 .detail-footer.random .done-btn:not(.completed){background:transparent;color:var(--text);border:1px solid var(--line);box-shadow:none}
 .reveal{border:1px dashed var(--line);border-radius:12px;padding:34px 20px;text-align:center;margin:26px 0 29px}
 .answer-direct{margin-top:22px}
+.detail-content:focus,.detail-content:focus-visible{outline:none}
 
 @media(max-width:850px){.topbar .searchbar{height:46px}}
 @media(max-width:650px){

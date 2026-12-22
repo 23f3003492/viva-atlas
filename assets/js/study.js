@@ -256,7 +256,8 @@ function openDetail(id, hide = false) {
   $('overlay').classList.add('visible');
   renderDetail();
   $('detailContent').scrollTop = 0;
-  $('closeDetail').focus({ preventScroll: true });
+  // The answer gets the focus, so that no button lights up and the arrow keys scroll it. A pressed button keeps it.
+  if (!$('detailPanel').contains(document.activeElement)) $('detailContent').focus({ preventScroll: true });
   setPlace(placeOf(id));
 }
 function closeDetail() {
@@ -387,10 +388,10 @@ document.addEventListener('keydown', e => {
   if (typing || e.ctrlKey || e.metaKey || e.altKey) return;
   if (e.key === '/' && state.open == null) { e.preventDefault(); $('searchInput').focus(); }
   if (state.open == null) return;
-  if (e.key === 'ArrowRight') step(1);
-  if (e.key === 'ArrowLeft') step(-1);
+  if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { $('detailContent').focus({ preventScroll: true }); step(e.key === 'ArrowRight' ? 1 : -1); }
   if (e.key.toLowerCase() === 'm' && !isLesson(state.open)) mark();
 });
+$('detailContent').tabIndex = -1;
 $('closeDetail').onclick = closeDetail;
 $('markDoneBtn').onclick = () => isLesson(state.open) ? step(1) : mark();
 $('bookmarkDetailBtn').onclick = () => toggle('bookmarks');
