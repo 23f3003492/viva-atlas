@@ -136,6 +136,7 @@ function markdown(source) {
 const VIEWS = {
   all: { title: `${meta.subject} viva questions` },
   plan: { title: 'Study plan', page: true },
+  ...(window.VIVA_PRACTICE ? { viva: { title: 'Practise viva', page: true } } : {}),
   priority: { title: 'Most important', keep: q => q.rank },
   bookmarks: { title: 'Bookmarks', keep: q => saved.bookmarks[q.id] },
   checklist: { title: 'Before the viva', page: true },
@@ -161,6 +162,15 @@ function lessonCard(s) {
 }
 // The plan draws itself again after a change. An open question stays open.
 const plan = studyPlan({ meta, questions, esc, isDone: id => !!saved.done[id], toggle: id => toggle('done', id), changed: top => { if (state.open != null || !(state.view === 'plan' || isHome())) return; render(); if (top) window.scrollTo(0, 0); } });
+// The card that explains a topic best. Its words must be in the title. Then the words of the question decide: rare ones count more, and in the title more than in the answer.
+function findQuestion(topic, asked = '') {
+  const words = searchWords(topic), share = w => questions.filter(q => has(q.search, w)).length / questions.length;
+  const more = [...new Set(searchWords(asked))].filter(w => w.length > 2 && !words.includes(w)).map(w => [w, -Math.log(share(w) || 1)]);
+  const fit = q => more.reduce((n, [w, weight]) => n + (has(q.names, w) ? 2 : has(q.search, w) ? 1 : 0) * weight, 0);
+  const list = words.length ? questions.filter(q => q.type === 'theory' && words.every(w => has(q.names, w))) : [];
+  return list.map(q => [fit(q), q]).sort((a, b) => b[0] - a[0] || a[1].title.length - b[1].title.length)[0]?.[1];
+}
+const practice = window.VIVA_PRACTICE && practiseViva({ meta, esc, find: findQuestion, toast: text => toast(text), copy: (text, done) => copyText(text, done) });
 function getResults() {
   if (VIEWS[state.view]?.page) return [];
   const s = section(state.view), keep = s ? q => q.cat === s.key : VIEWS[state.view].keep || (() => true), words = searchWords(state.search);
@@ -199,7 +209,8 @@ function render() {
   $('libraryTools').hidden = $('randomBtn').hidden = !library || bare;
   $('pageBody').hidden = library;
   const planned = state.view === 'plan' ? plan.render($('pageBody')) : [];
-  if (!library && state.view !== 'plan') renderAdvice($('pageBody'), meta.subject, state.view);
+  if (state.view === 'viva') practice.render($('pageBody'));
+  if (!library && !['plan', 'viva'].includes(state.view)) renderAdvice($('pageBody'), meta.subject, state.view);
   const next = meta.sections.find(x => doneIn(cardsOf(x.key)) < x.count);
   $('continueBtn').hidden = state.view !== 'all' || !next;
   if (next) { $('continueBtn').textContent = `${doneIn(questions) ? 'Continue' : 'Start with'} chapter ${+next.id}`; $('continueBtn').title = next.name; $('continueBtn').dataset.view = next.key; }
@@ -222,6 +233,7 @@ function render() {
 }
 function go(view) {
   plan.leave();
+  practice?.leave();
   if (view !== 'all') window.countView?.(section(view)?.name ?? VIEWS[view].title);
   state.phase = view === 'all' ? null : section(view)?.phase ?? state.phase;
   Object.assign(state, { view, level: 'all', type: 'all', search: '', limit: 35, sort: view === 'priority' ? 'important' : 'path' });

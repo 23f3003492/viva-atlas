@@ -371,3 +371,69 @@ html[data-theme=dark] .plan-revise [aria-pressed=true]{background:#476fec}
 .plan-ring p{font-size:12.5px}
 .plan-now{text-align:left}
 }
+
+/* Practise viva */
+.viva p{line-height:1.6}
+.viva-setup>section>p{margin-top:8px;font-size:15px;color:var(--secondary)}
+.viva-setup .plan-hours{grid-template-columns:repeat(3,1fr)}
+.viva-setup .plan-hours+.plan-hours{margin-top:8px}
+.viva-setup .btn-primary{flex:none;max-width:none;padding-inline:22px}
+.viva-setup>section>.btn-primary{margin-top:16px}
+.viva .viva-note{font-size:13.5px;color:var(--secondary)}
+.viva-setup .viva-note{margin-top:auto;padding-top:16px}
+.viva-setup details{margin-top:14px;font-size:14px}
+.viva summary{color:var(--accent);font-weight:700;cursor:pointer}
+.viva-setup pre{max-height:260px;overflow:auto;margin:10px 0 0;padding:14px;border-radius:11px;background:var(--bg);color:var(--secondary);font:12.5px/1.6 var(--font-code,monospace);white-space:pre-wrap;overflow-wrap:anywhere}
+.viva textarea{display:block;width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:13px;background:var(--bg);color:var(--text);font:16px/1.6 var(--font-text);resize:vertical}
+.viva textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.viva-setup textarea{flex:1;min-height:210px;margin-top:16px;font:13.5px/1.6 var(--font-code,monospace)}
+.viva-setup .viva-error{color:#c63a3a;font-weight:600}
+html[data-theme=dark] .viva-setup .viva-error{color:#ff9d9d}
+.viva-error:empty{display:none}
+.viva-setup .plan-row{margin-top:16px;gap:10px}
+.viva-file{position:relative;min-height:48px;padding:0 18px;border-radius:11px;font-size:13px;font-weight:700;cursor:pointer}
+.viva-file input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.viva-file:focus-within{border-color:var(--accent)}
+.viva-setup>section>.ready-clear{align-self:flex-start;margin-top:12px}
+.viva-room{max-width:760px;margin:0 auto}
+.viva-room>header{display:flex;align-items:center;gap:18px}
+.viva-room>header strong{font-size:15px;color:var(--strong);white-space:nowrap}
+.viva .ready-bar{display:block;order:0;flex:1}
+.viva-room>header .ready-clear{white-space:nowrap}
+.viva-talk{display:flex;flex-direction:column;gap:12px;margin:26px 0 20px}
+.viva-talk p{max-width:88%;padding:13px 17px;border-radius:16px;font-size:16px;white-space:pre-wrap;overflow-wrap:anywhere}
+.viva-talk .examiner{align-self:flex-start;border:1px solid var(--line);border-bottom-left-radius:4px;background:var(--paper);color:var(--strong);font-weight:600}
+.viva-talk .you{align-self:flex-end;border-bottom-right-radius:4px;background:var(--accent-soft);color:var(--text)}
+.viva-who{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.viva-talk p{position:relative}
+.viva-answer .plan-row{gap:20px}
+.viva-answer .btn-primary{min-width:130px}
+.viva-check,.viva-score,.viva-item{border:1px solid var(--line);border-radius:16px;background:var(--paper);padding:20px 22px}
+.viva-check header,.viva-item header{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+.viva-check h3{font-size:19px;color:var(--strong)}
+.viva-check header span,.viva-item header span{font-size:14px;font-weight:700;color:var(--secondary);white-space:nowrap}
+.viva-check ul{list-style:none;display:grid;gap:4px;margin:12px 0 16px}
+.viva-check li{display:flex;align-items:flex-start;gap:11px;padding:6px 0;font-size:15px;line-height:1.5;color:var(--secondary)}
+.viva-check li span{flex:1}
+.viva-check li svg{flex:none;box-sizing:content-box;width:12px;height:12px;margin-top:1px;padding:3.5px;border:2px solid var(--muted);border-radius:50%;color:transparent}
+.viva-check .on{color:var(--strong)}
+.viva-check .on svg{background:var(--green);border-color:var(--green);color:var(--paper)}
+.viva-check li button{flex:none;padding:2px 0;border:0;background:none;color:var(--accent);font-size:13.5px;font-weight:700}
+.viva-check li button:hover{text-decoration:underline}
+.viva-check details{margin-bottom:18px;font-size:15px}
+.viva-check details p{margin-top:8px;color:var(--text)}
+.viva-score>p:first-child{font-size:16px;color:var(--secondary)}
+.viva-score b{margin-right:4px;font:700 42px/1 var(--font-head);color:var(--strong)}
+.viva-score .ready-bar{margin:14px 0 20px}
+.viva-score .plan-row{margin:0}
+.viva-score .viva-note{margin-top:14px}
+.viva-item{margin-top:12px;border-left-width:4px}
+.viva-item.weak{border-left-color:#d9534f}
+.viva-item.partly{border-left-color:#d9982b}
+.viva-item.strong{border-left-color:var(--green)}
+.viva-item h3{font-size:16px;line-height:1.45;color:var(--strong)}
+.viva-item ul{margin:10px 0 0 18px;font-size:15px;line-height:1.55;color:var(--secondary)}
+.viva-link{margin-top:12px;padding:4px 0;border:0;background:none;color:var(--accent);font-size:14.5px;font-weight:700;text-align:left}
+.viva-link:hover{text-decoration:underline}
+.viva-middle{justify-content:center}
+@media(max-width:650px){.viva-room>header{flex-wrap:wrap;gap:10px 16px}.viva-room>header .ready-bar{order:3;flex-basis:100%}.viva-room>header strong{flex:1}.viva-check,.viva-score,.viva-item{padding:18px 16px}.viva-talk p{max-width:94%}.viva .btn-primary,.viva .btn-outline{min-height:48px}.viva-score .plan-row>*{width:100%}.viva-item header{flex-direction:column;gap:4px}}
