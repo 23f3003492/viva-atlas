@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 208" role="img" aria-label="fetch asks the server in the background and changes only one part of the page">
+<defs><marker id="fetch-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<rect class="group " x="4" y="6" width="160" height="194" rx="14"/>
+<text x="16" y="26" class="note">The page</text>
+<g class="plain"><rect x="16" y="36" width="136" height="30" rx="10"/><text class="name" x="84" y="56">menu</text></g>
+<g class="blue"><rect x="16" y="74" width="136" height="56" rx="10"/><text class="name" x="84" y="99">list</text><text class="sub" x="84" y="118">only this changes</text></g>
+<g class="plain"><rect x="16" y="138" width="136" height="30" rx="10"/><text class="name" x="84" y="158">footer</text></g>
+<g class="green"><rect x="246" y="74" width="110" height="56" rx="10"/><text class="name" x="301" y="107">Server</text></g>
+<g class="arrows " marker-end="url(#fetch-head)"><path d="M168 88L242 88"/></g>
+<text x="205" y="78" text-anchor="middle" class="label">fetch</text>
+<g class="arrows " marker-end="url(#fetch-head)"><path d="M242 116L168 116"/></g>
+<text x="205" y="136" text-anchor="middle" class="label">JSON</text>
+<text x="84" y="190" text-anchor="middle" class="label">no reload</text>
+</svg>

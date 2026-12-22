@@ -1,0 +1,34 @@
+<svg viewBox="0 0 360 160" role="img" aria-label="The empty cell gets the median of the training data">
+<defs><marker id="gap-filling-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="22" class="head-text red">With gaps</text>
+<g class="red"><rect x="4" y="30" width="146" height="25" rx="5"/></g>
+<text x="12" y="47" class="cell-head">age</text>
+<text x="78" y="47" class="cell-head">city</text>
+<text x="12" y="72" class="cell">22</text>
+<text x="78" y="72" class="cell">Pune</text>
+<g class="red"><rect class="mark" x="4" y="80" width="146" height="25" rx="5"/></g>
+<text x="12" y="97" class="cell"></text>
+<text x="78" y="97" class="cell">Delhi</text>
+<g class="red"><rect class="mark" x="4" y="105" width="146" height="25" rx="5"/></g>
+<text x="12" y="122" class="cell">41</text>
+<text x="78" y="122" class="cell"></text>
+<text x="12" y="147" class="cell">25</text>
+<text x="78" y="147" class="cell">Pune</text>
+<rect class="outline" x="4" y="30" width="146" height="125" rx="5"/>
+<g class="arrows " marker-end="url(#gap-filling-head)"><path d="M156 92L200 92"/></g>
+<text x="208" y="22" class="head-text green">Filled</text>
+<g class="green"><rect x="208" y="30" width="146" height="25" rx="5"/></g>
+<text x="216" y="47" class="cell-head">age</text>
+<text x="282" y="47" class="cell-head">city</text>
+<text x="216" y="72" class="cell">22</text>
+<text x="282" y="72" class="cell">Pune</text>
+<g class="green"><rect class="mark" x="208" y="80" width="146" height="25" rx="5"/></g>
+<text x="216" y="97" class="cell">25</text>
+<text x="282" y="97" class="cell">Delhi</text>
+<g class="green"><rect class="mark" x="208" y="105" width="146" height="25" rx="5"/></g>
+<text x="216" y="122" class="cell">41</text>
+<text x="282" y="122" class="cell">Pune</text>
+<text x="216" y="147" class="cell">25</text>
+<text x="282" y="147" class="cell">Pune</text>
+<rect class="outline" x="208" y="30" width="146" height="125" rx="5"/>
+</svg>

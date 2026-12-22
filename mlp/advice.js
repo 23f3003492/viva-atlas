@@ -1,0 +1,81 @@
+// Checklist and advice. Edit freely: `text` shows as code; links are [name, chapter key].
+window.VIVA_ADVICE = {
+  lead: {
+    title: 'Be able to explain any cell in your notebook',
+    text: 'A walk through the notebook usually comes first. Then examiners stop at a cell and ask "why this and not something else?"',
+    test: 'Scroll to a random cell. Say what goes in, what comes out, and what breaks without it. You have 30 seconds.',
+  },
+  checklist: [
+    { title: 'The day before', items: [
+      ['Run your notebook from top to bottom', 'Restart it first. Cells that were run in another order can fail now.'],
+      ['Save the version with its outputs', 'Tuning can run for hours, and it may not finish before the viva.'],
+      ['Write one line under each plot', 'Say what you see and what you did with it. Examiners ask for exactly this.'],
+      ['Go through every parameter', 'Know what each one in your final model does, or remove it.'],
+      ['Learn your numbers', 'Rows, columns, class sizes, best settings, and the training and validation scores.'],
+      ['Count the fits of your search', 'Combinations times folds, plus one. It is a favourite question.'],
+      ['Prepare one sentence for each plot', 'What it shows, and what you changed because of it.'],
+      ['Write the pipeline from memory', 'Two imputers, a scaler, an encoder and a ColumnTransformer.'],
+      ['Load each built-in dataset once', 'Iris, Wine, Digits, Breast Cancer, Diabetes and California Housing.'],
+      ['Calculate precision, recall and F1 on paper', 'Use a small confusion matrix that you make up.'],
+    ], links: [['Explain your notebook', 'c29'], ['Built-in datasets', 'c31'], ['Classification metrics', 'c24']] },
+    { title: 'Just before you join', items: [
+      ['Keep your ID card ready', 'Have a soft copy too.'],
+      ['Open the notebook with its outputs', 'Running everything again can take too long.'],
+      ['Open an empty notebook', 'Run one cell with your usual imports, so you know that it works.'],
+      ['Log in to Kaggle', 'Open your submissions page.'],
+      ['Test your mic and internet', 'Loading California Housing also needs the internet.'],
+      ['Switch off AI in the editor', 'Documentation is usually allowed, AI help never.'],
+      ['Turn off notifications', 'Your whole screen may be shared.'],
+    ], links: [['Viva day', 'c35']] },
+  ],
+  sections: [
+    { title: 'What to expect', type: 'table', items: [
+      ['Level 1', 'Usually 20 to 45 minutes. Ten minutes for the notebook, some theory, and one small coding task.'],
+      ['Level 2', 'From 25 minutes to over an hour. Many examiners let you explain for 20 to 40 minutes and then ask why.'],
+      ['Scrolling', 'Some don\'t want a talk. They ask you to scroll slowly and stop you at a plot or a cell.'],
+      ['Code at Level 1', 'Nearly always: load data, split it, select number columns, scale one column, or build a small DataFrame.'],
+      ['Code at Level 2', 'Rare. When it comes, it is often a small table in the chat to clean and train on.'],
+      ['A good explanation', 'If you give the reason for each step, fewer questions are left.'],
+    ], links: [['Explain your notebook', 'c29'], ['Pandas', 'c30'], ['Dates, mails and rules', 'info']] },
+    { title: 'Know these best', type: 'list', items: [
+      ['Your tuning', 'Which parameters, which values, why these, and what it brought.'],
+      ['Your EDA and its insights', '"What did you learn from this plot, and where did you use it?"'],
+      ['The train-test split', 'Where it is, why there, and why stratified. Be able to write one.'],
+      ['Logistic regression and the sigmoid', 'Know it even if you haven\'t used it.'],
+      ['Bagging and boosting', 'Then: how does XGBoost, LightGBM or CatBoost work inside?'],
+      ['Missing values', 'What you filled in, and why the median and not the mean.'],
+      ['Your new features', 'What inspired them, and which ones helped.'],
+      ['F1, macro F1, precision and recall', 'Often with a scenario such as fraud or cancer.'],
+      ['Overfitting, bias and variance', 'How you see it, and what you do about it.'],
+      ['Grid and random search', 'How they differ, and how many fits yours needed.'],
+      ['Did you use AI?', 'An honest answer with one example is best.'],
+    ], links: [['Tuning', 'c27'], ['Boosting', 'c20'], ['Logistic regression', 'c16'], ['Classification metrics', 'c24']] },
+    { title: 'While you explain your notebook', type: 'list', items: [
+      ['Tell a story, not the code', 'Problem, data, findings, preparation, models, result. Two or three minutes are enough.'],
+      ['Give a reason for every step', '"Why this and not another one?" is asked about imputation, encoding, scaling, models and metrics.'],
+      ['Connect each plot to a decision', 'A plot without a result invites the question "So what?"'],
+      ['Compare with a baseline', 'A score alone says little. Say how much better it is than a simple model.'],
+    ] },
+    { title: 'Practise writing these without help', type: 'chips', note: 'A Level 1 task is usually one of these. You may usually open the documentation, but AI is forbidden.', items: [
+      'Load a CSV and show its shape', 'A DataFrame with two columns', 'A new column with one value', 'Scale one column', 'Filter with two conditions', 'Number and text columns', 'Count missing values', 'value_counts', 'An 80:20 split', 'Load Iris and split it', 'The complete pipeline', 'Train and score a model', 'F1 and confusion matrix', 'GridSearchCV', 'Correlation heatmap', 'Two histograms', 'Elbow curve', 'PCA with two components',
+    ], links: [['Pandas', 'c30'], ['Datasets', 'c31'], ['Preprocessing', 'c32'], ['Models', 'c33'], ['Plots', 'c34']] },
+    { title: 'Theory to be sure of', type: 'chips', items: [
+      'PCA', 'Overfitting', 'Logistic regression and log loss', 'Decision trees, Gini and entropy', 'Bagging and boosting', 'XGBoost, LightGBM, CatBoost', 'Confusion matrix and F1', 'Bias and variance', 'Learning rate', 'Cross-validation', 'Data leakage', 'Scalers and encoders', 'L1 and L2',
+    ], note: 'Prepare your final model in the most depth: how it learns, its main settings and its weakness.', links: [['Boosting', 'c20'], ['Overfitting', 'c26'], ['Tuning', 'c27']] },
+    { title: 'If this happens', type: 'table', items: [
+      ['Your code gives an error', 'Read the last line aloud, print the shape and types, and fix one thing at a time.'],
+      ['You forget an import', 'Say which tool you need and what it does. Then look for the module name.'],
+      ['You don\'t know a model', 'Say so, and offer to explain the one you used.'],
+      ['Your score is low', 'Give it honestly. Then explain what limits it and what you would try next.'],
+      ['The task doesn\'t fit the dataset', 'Say it first. Diabetes, for example, is regression, so it doesn\'t suit logistic regression.'],
+      ['You are asked about AI', 'Name the parts you used it for, and offer to explain them.'],
+    ] },
+    { title: 'Mistakes to avoid', type: 'avoid', items: [
+      ['Scaling before splitting', 'This is data leakage, and examiners look for it.'],
+      ['Saying "it had the best score" and nothing more', 'Add what in the data made that model work.'],
+      ['Claiming a gain you didn\'t measure', 'Say what you expected, and that you didn\'t test it alone.'],
+      ['Showing a version that you don\'t understand', 'A simpler notebook that crossed the cutoff and that you can explain is safer than the one with the highest score.'],
+      ['Defending accuracy on imbalanced classes', 'Show F1 or recall as well.'],
+    ] },
+  ],
+};

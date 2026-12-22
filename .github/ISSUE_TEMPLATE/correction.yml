@@ -1,0 +1,25 @@
+name: Correct an answer
+description: Something is wrong, unclear or out of date
+title: "Correction: "
+labels: [bug]
+body:
+  - type: dropdown
+    id: project
+    attributes:
+      label: Project
+      options: [MAD1, MAD2, MLP, GenAI, BDM]
+    validations:
+      required: true
+  - type: input
+    id: question
+    attributes:
+      label: Which question?
+      description: Paste its title or its link
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong, and what should it say?
+    validations:
+      required: true

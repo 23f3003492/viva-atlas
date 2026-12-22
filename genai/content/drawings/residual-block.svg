@@ -1,0 +1,16 @@
+<svg viewBox="0 0 360 236" role="img" aria-label="A residual block adds its input to its output through a shortcut">
+<defs><marker id="residual-block-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker><marker id="residual-block-skip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head skip" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="120" y="18" text-anchor="middle" class="head-text">x</text>
+<g class="arrows " marker-end="url(#residual-block-head)"><path d="M120 24L120 50"/></g>
+<g class="blue"><rect x="50" y="54" width="140" height="34" rx="10"/><text class="name" x="120" y="76">conv, norm, ReLU</text></g>
+<g class="arrows " marker-end="url(#residual-block-head)"><path d="M120 90L120 106"/></g>
+<g class="blue"><rect x="50" y="110" width="140" height="34" rx="10"/><text class="name" x="120" y="132">conv, norm</text></g>
+<g class="arrows " marker-end="url(#residual-block-head)"><path d="M120 146L120 168"/></g>
+<g class="green"><circle cx="120" cy="184" r="14"/></g>
+<text x="120" y="190" text-anchor="middle" class="head-text">+</text>
+<g class="skips " marker-end="url(#residual-block-skip)"><path d="M120 36L250 36L250 184L138 184"/></g>
+<text x="258" y="100" class="head-text blue">shortcut:</text>
+<text x="258" y="120" class="label">x unchanged</text>
+<g class="arrows " marker-end="url(#residual-block-head)"><path d="M120 200L120 218"/></g>
+<text x="120" y="234" text-anchor="middle" class="code-label">block(x) + x</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg viewBox="0 0 360 296" role="img" aria-label="A click travels from Vue to Flask to the database and back">
+<defs><marker id="click-to-database-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="6" width="92" height="38" rx="10"/><text class="name" x="50" y="30">Vue</text></g>
+<g class="arrows life"><path d="M50 44L50 290"/></g>
+<g class="green"><rect x="134" y="6" width="92" height="38" rx="10"/><text class="name" x="180" y="30">Flask</text></g>
+<g class="arrows life"><path d="M180 44L180 290"/></g>
+<g class="plain"><rect x="264" y="6" width="92" height="38" rx="10"/><text class="name" x="310" y="30">Database</text></g>
+<g class="arrows life"><path d="M310 44L310 290"/></g>
+<g class="arrows " marker-end="url(#click-to-database-head)"><path d="M50 82L176 82"/></g>
+<text x="58" y="74" class="label"><tspan>1</tspan> POST + token</text>
+<text x="188" y="104" class="label"><tspan>2</tspan> checks who</text>
+<text x="188" y="123" class="label">and what</text>
+<g class="arrows " marker-end="url(#click-to-database-head)"><path d="M180 156L306 156"/></g>
+<text x="188" y="148" class="label"><tspan>3</tspan> save</text>
+<g class="arrows " marker-end="url(#click-to-database-head)"><path d="M310 188L184 188"/></g>
+<text x="188" y="180" class="label">done</text>
+<g class="arrows " marker-end="url(#click-to-database-head)"><path d="M180 226L54 226"/></g>
+<text x="58" y="218" class="label"><tspan>4</tspan> 201 + JSON</text>
+<text x="58" y="258" class="label"><tspan>5</tspan> data changes,</text>
+<text x="58" y="277" class="label">the page follows</text>
+</svg>

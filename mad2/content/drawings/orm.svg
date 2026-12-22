@@ -1,0 +1,18 @@
+<svg viewBox="0 0 360 214" role="img" aria-label="The ORM translates: class to table, object to row, attribute to column">
+<defs><marker id="orm-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="18" class="head-text blue">Python</text>
+<text x="212" y="18" class="head-text green">Database</text>
+<g class="blue"><rect x="4" y="28" width="136" height="38" rx="10"/><text class="name" x="72" y="52">class User</text></g>
+<g class="arrows " marker-end="url(#orm-head)"><path d="M146 42L206 42"/></g>
+<g class="arrows " marker-end="url(#orm-head)"><path d="M206 54L146 54"/></g>
+<g class="green"><rect x="212" y="28" width="144" height="38" rx="10"/><text class="name" x="284" y="52">table user</text></g>
+<g class="blue"><rect x="4" y="78" width="136" height="38" rx="10"/><text class="name" x="72" y="102">one object</text></g>
+<g class="arrows " marker-end="url(#orm-head)"><path d="M146 92L206 92"/></g>
+<g class="arrows " marker-end="url(#orm-head)"><path d="M206 104L146 104"/></g>
+<g class="green"><rect x="212" y="78" width="144" height="38" rx="10"/><text class="name" x="284" y="102">one row</text></g>
+<g class="blue"><rect x="4" y="128" width="136" height="38" rx="10"/><text class="name" x="72" y="152">user.name</text></g>
+<g class="arrows " marker-end="url(#orm-head)"><path d="M146 142L206 142"/></g>
+<g class="arrows " marker-end="url(#orm-head)"><path d="M206 154L146 154"/></g>
+<g class="green"><rect x="212" y="128" width="144" height="38" rx="10"/><text class="name" x="284" y="152">column name</text></g>
+<text x="180" y="202" text-anchor="middle" class="note">SQLAlchemy writes the SQL in between</text>
+</svg>

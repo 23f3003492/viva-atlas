@@ -1,0 +1,20 @@
+<svg viewBox="0 0 360 174" role="img" aria-label="Too small a learning rate is slow, a good one arrives, a too large one jumps out">
+<g class="axis"><path d="M4 28V134H112"/></g>
+<g class="curve plain"><path d="M5.2 31.8L7.8 41.8L10.5 51.2L13.1 60.2L15.7 68.6L18.4 76.5L21 83.9L23.7 90.8L26.3 97.2L28.9 103.1L31.6 108.4L34.2 113.3L36.9 117.6L39.5 121.5L42.2 124.8L44.8 127.6L47.4 129.9L50.1 131.7L52.7 133L55.4 133.7L58 134L60.6 133.7L63.3 133L65.9 131.7L68.6 129.9L71.2 127.6L73.8 124.8L76.5 121.5L79.1 117.6L81.8 113.3L84.4 108.4L87.1 103.1L89.7 97.2L92.3 90.8L95 83.9L97.6 76.5L100.3 68.6L102.9 60.2L105.5 51.2L108.2 41.8L110.8 31.8"/></g>
+<g class="curve violet"><path d="M26.3 97.2L28.2 101.5L30 105.3L31.7 108.6L33.3 111.6L34.7 114.2L36.1 116.5"/></g>
+<g class="dots violet"><circle cx="26.3" cy="97.2" r="3.6"/><circle cx="28.2" cy="101.5" r="3.6"/><circle cx="30" cy="105.3" r="3.6"/><circle cx="31.7" cy="108.6" r="3.6"/><circle cx="33.3" cy="111.6" r="3.6"/><circle cx="34.7" cy="114.2" r="3.6"/><circle cx="36.1" cy="116.5" r="3.6"/></g>
+<text x="58" y="18" class="head-text violet mid">Too small</text>
+<text x="58" y="154" text-anchor="middle" class="label">very slow</text>
+<g class="axis"><path d="M126 28V134H234"/></g>
+<g class="curve plain"><path d="M127.2 31.8L129.8 41.8L132.5 51.2L135.1 60.2L137.7 68.6L140.4 76.5L143 83.9L145.7 90.8L148.3 97.2L150.9 103.1L153.6 108.4L156.2 113.3L158.9 117.6L161.5 121.5L164.2 124.8L166.8 127.6L169.4 129.9L172.1 131.7L174.7 133L177.4 133.7L180 134L182.6 133.7L185.3 133L187.9 131.7L190.6 129.9L193.2 127.6L195.8 124.8L198.5 121.5L201.1 117.6L203.8 113.3L206.4 108.4L209.1 103.1L211.7 97.2L214.3 90.8L217 83.9L219.6 76.5L222.3 68.6L224.9 60.2L227.5 51.2L230.2 41.8L232.8 31.8"/></g>
+<g class="curve green"><path d="M148.3 97.2L161 120.8L168.6 129.2L173.2 132.3L175.9 133.4L177.5 133.8L178.5 133.9L179.1 134"/></g>
+<g class="dots green"><circle cx="148.3" cy="97.2" r="3.6"/><circle cx="161" cy="120.8" r="3.6"/><circle cx="168.6" cy="129.2" r="3.6"/><circle cx="173.2" cy="132.3" r="3.6"/><circle cx="175.9" cy="133.4" r="3.6"/><circle cx="177.5" cy="133.8" r="3.6"/><circle cx="178.5" cy="133.9" r="3.6"/><circle cx="179.1" cy="134" r="3.6"/></g>
+<text x="180" y="18" class="head-text green mid">Good</text>
+<text x="180" y="154" text-anchor="middle" class="label">arrives</text>
+<g class="axis"><path d="M248 28V134H356"/></g>
+<g class="curve plain"><path d="M249.2 31.8L251.8 41.8L254.5 51.2L257.1 60.2L259.7 68.6L262.4 76.5L265 83.9L267.7 90.8L270.3 97.2L272.9 103.1L275.6 108.4L278.2 113.3L280.9 117.6L283.5 121.5L286.2 124.8L288.8 127.6L291.4 129.9L294.1 131.7L296.7 133L299.4 133.7L302 134L304.6 133.7L307.3 133L309.9 131.7L312.6 129.9L315.2 127.6L317.8 124.8L320.5 121.5L323.1 117.6L325.8 113.3L328.4 108.4L331.1 103.1L333.7 97.2L336.3 90.8L339 83.9L341.6 76.5L344.3 68.6L346.9 60.2L349.5 51.2L352.2 41.8L354.8 31.8"/></g>
+<g class="curve red"><path d="M270.3 97.2L337.5 87.8L262.2 76.1L346.5 61.4L252.1 42.9"/></g>
+<g class="dots red"><circle cx="270.3" cy="97.2" r="3.6"/><circle cx="337.5" cy="87.8" r="3.6"/><circle cx="262.2" cy="76.1" r="3.6"/><circle cx="346.5" cy="61.4" r="3.6"/><circle cx="252.1" cy="42.9" r="3.6"/></g>
+<text x="302" y="18" class="head-text red mid">Too large</text>
+<text x="302" y="154" text-anchor="middle" class="label">jumps out</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg viewBox="0 0 360 174" role="img" aria-label="A neuron multiplies its inputs by weights, adds them up and applies an activation function">
+<defs><marker id="neuron-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="8" width="48" height="36" rx="10"/><text class="name" x="28" y="31">x1</text></g>
+<g class="arrows " marker-end="url(#neuron-head)"><path d="M56 26L126 62"/></g>
+<text x="84" y="28" class="small">0.5</text>
+<g class="blue"><rect x="4" y="58" width="48" height="36" rx="10"/><text class="name" x="28" y="81">x2</text></g>
+<g class="arrows " marker-end="url(#neuron-head)"><path d="M56 76L126 76"/></g>
+<text x="84" y="66" class="small">−1</text>
+<g class="blue"><rect x="4" y="108" width="48" height="36" rx="10"/><text class="name" x="28" y="131">x3</text></g>
+<g class="arrows " marker-end="url(#neuron-head)"><path d="M56 126L126 90"/></g>
+<text x="84" y="128" class="small">2</text>
+<g class="violet"><rect x="132" y="50" width="84" height="52" rx="10"/><text class="name" x="174" y="73">sum</text><text class="sub" x="174" y="92">weighted</text></g>
+<g class="arrows " marker-end="url(#neuron-head)"><path d="M220 76L240 76"/></g>
+<g class="red"><rect x="246" y="50" width="74" height="52" rx="10"/><text class="name" x="283" y="73">bend</text><text class="sub" x="283" y="92">ReLU</text></g>
+<g class="arrows " marker-end="url(#neuron-head)"><path d="M324 76L350 76"/></g>
+<text x="180" y="166" text-anchor="middle" class="note">The weights are what it learns</text>
+</svg>

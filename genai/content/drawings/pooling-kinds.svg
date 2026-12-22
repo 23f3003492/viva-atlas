@@ -1,0 +1,20 @@
+<svg viewBox="0 0 360 186" role="img" aria-label="CLS pooling takes the first vector, mean pooling averages all real tokens and skips padding">
+<defs><marker id="pooling-kinds-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="18" class="head-text violet">CLS: take the first</text>
+<g class="violet"><rect x="4" y="28" width="50" height="30" rx="10"/><text class="name" x="29" y="48">[CLS]</text></g>
+<g class="plain"><rect x="57" y="28" width="50" height="30" rx="10"/><text class="name" x="82" y="48">So</text></g>
+<g class="plain"><rect x="110" y="28" width="50" height="30" rx="10"/><text class="name" x="135" y="48">very</text></g>
+<g class="plain"><rect x="163" y="28" width="50" height="30" rx="10"/><text class="name" x="188" y="48">sad</text></g>
+<g class="plain"><rect x="216" y="28" width="50" height="30" rx="10"/><text class="name" x="241" y="48">PAD</text></g>
+<g class="arrows " marker-end="url(#pooling-kinds-head)"><path d="M272 43L296 43"/></g>
+<g class="violet"><rect x="300" y="28" width="56" height="30" rx="10"/><text class="name" x="328" y="48">text</text></g>
+<text x="4" y="110" class="head-text green">Mean: average of the real ones</text>
+<g class="green"><rect x="4" y="120" width="50" height="30" rx="10"/><text class="name" x="29" y="140">[CLS]</text></g>
+<g class="green"><rect x="57" y="120" width="50" height="30" rx="10"/><text class="name" x="82" y="140">So</text></g>
+<g class="green"><rect x="110" y="120" width="50" height="30" rx="10"/><text class="name" x="135" y="140">very</text></g>
+<g class="green"><rect x="163" y="120" width="50" height="30" rx="10"/><text class="name" x="188" y="140">sad</text></g>
+<g class="plain"><rect x="216" y="120" width="50" height="30" rx="10"/><text class="name" x="241" y="140">PAD</text></g>
+<g class="arrows " marker-end="url(#pooling-kinds-head)"><path d="M272 135L296 135"/></g>
+<g class="green"><rect x="300" y="120" width="56" height="30" rx="10"/><text class="name" x="328" y="140">text</text></g>
+<text x="4" y="180" class="note">PAD must not be counted</text>
+</svg>

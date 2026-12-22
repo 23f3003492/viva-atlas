@@ -1,0 +1,11 @@
+<svg viewBox="0 0 360 152" role="img" aria-label="47 becomes 74">
+<defs><marker id="reverse-digits-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="plain"><rect x="140" y="4" width="80" height="34" rx="10"/><text class="name" x="180" y="26">47</text></g>
+<g class="arrows " marker-end="url(#reverse-digits-head)"><path d="M160 40L96 62"/></g>
+<g class="arrows " marker-end="url(#reverse-digits-head)"><path d="M200 40L264 62"/></g>
+<g class="blue"><rect x="30" y="66" width="120" height="34" rx="10"/><text class="name" x="90" y="88">47 // 10 = 4</text></g>
+<g class="green"><rect x="210" y="66" width="120" height="34" rx="10"/><text class="name" x="270" y="88">47 % 10 = 7</text></g>
+<g class="arrows " marker-end="url(#reverse-digits-head)"><path d="M96 102L150 122"/></g>
+<g class="arrows " marker-end="url(#reverse-digits-head)"><path d="M264 102L210 122"/></g>
+<g class="violet"><rect x="90" y="118" width="180" height="32" rx="10"/><text class="name" x="180" y="139">7 × 10 + 4 = 74</text></g>
+</svg>

@@ -1,0 +1,11 @@
+<svg viewBox="0 0 360 176" role="img" aria-label="People compare answers, a second model learns their taste, the language model practises with it">
+<defs><marker id="rlhf-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="6" width="130" height="40" rx="10"/><text class="name" x="69" y="31">People compare</text></g>
+<text x="146" y="31" class="label">answer A is better than B</text>
+<g class="arrows " marker-end="url(#rlhf-head)"><path d="M69 48L69 61"/></g>
+<g class="violet"><rect x="4" y="64" width="130" height="40" rx="10"/><text class="name" x="69" y="89">Taste model</text></g>
+<text x="146" y="89" class="label">learns to give points like they do</text>
+<g class="arrows " marker-end="url(#rlhf-head)"><path d="M69 106L69 119"/></g>
+<g class="green"><rect x="4" y="122" width="130" height="40" rx="10"/><text class="name" x="69" y="147">Language model</text></g>
+<text x="146" y="147" class="label">practises for more points</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 176" role="img" aria-label="From 100 to 144 in two years: 20 percent each year">
+<g class="axis"><path d="M40 14V134H300"/></g>
+<g class="curve dashed plain"><path d="M40 99.7L170 48.3L300 24.3"/></g>
+<g class="dots plain"><circle cx="40" cy="99.7" r="3.2"/><circle cx="170" cy="48.3" r="3.2"/><circle cx="300" cy="24.3" r="3.2"/></g>
+<g class="curve green"><path d="M40 99.7L170 65.4L300 24.3"/></g>
+<g class="dots green"><circle cx="40" cy="99.7" r="5"/><circle cx="170" cy="65.4" r="5"/><circle cx="300" cy="24.3" r="5"/></g>
+<text x="40.0" y="121.7" class="head-text green">100</text>
+<text x="170.0" y="87.4" text-anchor="middle" class="head-text green">120</text>
+<text x="308.0" y="29.3" class="head-text green">144</text>
+<text x="40.0" y="152" text-anchor="middle" class="small">year 0</text>
+<text x="170.0" y="152" text-anchor="middle" class="small">year 1</text>
+<text x="300.0" y="152" text-anchor="middle" class="small">year 2</text>
+<text x="180" y="172" text-anchor="middle" class="note">dashed: real, green: 20% each year</text>
+</svg>

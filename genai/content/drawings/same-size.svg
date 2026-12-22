@@ -1,0 +1,21 @@
+<svg viewBox="0 0 360 176" role="img" aria-label="Three ways to one size: resize changes proportions, crop loses the edge, padding adds empty space">
+<text x="4" y="16" class="head-text">The image</text>
+<g class="blue"><rect x="4" y="50" width="84" height="44" rx="10"/></g>
+<g class="dots red"><circle cx="66" cy="72" r="9"/></g>
+<text x="148" y="16" text-anchor="middle" class="head-text">Resize</text>
+<rect class="group " x="116" y="36" width="64" height="64" rx="14"/>
+<g class="blue"><rect x="116" y="36" width="64" height="64" rx="10"/></g>
+<g class="dots red"><ellipse cx="163" cy="68" rx="7" ry="13" fill="currentColor" fill-opacity=".55"/></g>
+<text x="148" y="122" text-anchor="middle" class="small">distorted</text>
+<text x="232" y="16" text-anchor="middle" class="head-text">Crop</text>
+<rect class="group " x="200" y="36" width="64" height="64" rx="14"/>
+<g class="blue"><rect x="200" y="36" width="64" height="64" rx="10"/></g>
+<g class="dots red"><circle cx="258" cy="68" r="6"/></g>
+<text x="232" y="122" text-anchor="middle" class="small">part is lost</text>
+<text x="316" y="16" text-anchor="middle" class="head-text">Pad</text>
+<rect class="group " x="284" y="36" width="64" height="64" rx="14"/>
+<g class="blue"><rect x="284" y="51" width="64" height="34" rx="10"/></g>
+<g class="dots red"><circle cx="331" cy="68" r="7"/></g>
+<text x="316" y="122" text-anchor="middle" class="small">empty space</text>
+<text x="180" y="164" text-anchor="middle" class="note">Each way costs something</text>
+</svg>

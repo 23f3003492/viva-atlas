@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 236" role="img" aria-label="Server-side rendering sends a finished page. Client-side rendering sends data, and JavaScript builds the page">
+<defs><marker id="ssr-csr-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="8" y="20" class="head-text green">Server-side (Flask and Jinja)</text>
+<g class="green"><rect x="8" y="32" width="150" height="56" rx="10"/><text class="name" x="83" y="57">Server</text><text class="sub" x="83" y="76">data + HTML</text></g>
+<g class="arrows " marker-end="url(#ssr-csr-head)"><path d="M164 60L226 60"/></g>
+<text x="195" y="50" text-anchor="middle" class="label">page</text>
+<g class="blue"><rect x="232" y="32" width="120" height="56" rx="10"/><text class="name" x="292" y="57">Browser</text><text class="sub" x="292" y="76">shows it</text></g>
+<text x="8" y="134" class="head-text blue">Client-side (for example Vue)</text>
+<g class="green"><rect x="8" y="146" width="120" height="56" rx="10"/><text class="name" x="68" y="171">Server</text><text class="sub" x="68" y="190">only data</text></g>
+<g class="arrows " marker-end="url(#ssr-csr-head)"><path d="M134 174L196 174"/></g>
+<text x="165" y="164" text-anchor="middle" class="label">JSON</text>
+<g class="blue"><rect x="202" y="146" width="150" height="56" rx="10"/><text class="name" x="277" y="171">Browser</text><text class="sub" x="277" y="190">data + HTML</text></g>
+<text x="180" y="228" text-anchor="middle" class="note">Who combines data and HTML?</text>
+</svg>

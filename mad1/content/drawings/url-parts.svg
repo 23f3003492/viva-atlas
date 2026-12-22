@@ -1,0 +1,11 @@
+<svg viewBox="0 0 360 124" role="img" aria-label="The parts of a URL: host, path with a path parameter, and query">
+<g class="plain"><rect x="4" y="40" width="112" height="36" rx="10"/><text class="name code" x="60" y="63">site.com</text></g>
+<g class="blue"><rect x="120" y="40" width="82" height="36" rx="10"/><text class="name code" x="161" y="63">/items/5</text></g>
+<g class="green"><rect x="206" y="40" width="150" height="36" rx="10"/><text class="name code" x="281" y="63">?city=Delhi</text></g>
+<text x="60" y="24" text-anchor="middle" class="label">host</text>
+<text x="161" y="24" class="head-text blue mid">path</text>
+<text x="281" y="24" class="head-text green mid">query</text>
+<text x="60" y="100" text-anchor="middle" class="label">which server</text>
+<text x="161" y="100" text-anchor="middle" class="label">which thing</text>
+<text x="281" y="100" text-anchor="middle" class="label">how to show it</text>
+</svg>

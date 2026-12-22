@@ -1,0 +1,17 @@
+<svg viewBox="0 0 360 210" role="img" aria-label="First ask why a value is missing, then ask the owner, leave the row out or fill it in and mark it">
+<defs><marker id="missing-values-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="violet"><rect x="110" y="4" width="140" height="36" rx="10"/><text class="name" x="180" y="27">Why is it empty?</text></g>
+<g class="arrows " marker-end="url(#missing-values-head)"><path d="M150 42L66 66"/></g>
+<g class="arrows " marker-end="url(#missing-values-head)"><path d="M210 42L292 66"/></g>
+<text x="4" y="50" class="small">nothing sold</text>
+<text x="292" y="54" class="small">forgotten</text>
+<g class="green"><rect x="20" y="70" width="90" height="34" rx="10"/><text class="name" x="65" y="92">0</text></g>
+<g class="violet"><rect x="214" y="70" width="142" height="34" rx="10"/><text class="name" x="285" y="92">Can one find out?</text></g>
+<g class="arrows " marker-end="url(#missing-values-head)"><path d="M250 106L182 132"/></g>
+<g class="arrows " marker-end="url(#missing-values-head)"><path d="M310 106L310 132"/></g>
+<text x="188" y="116" text-anchor="middle" class="small">yes</text>
+<text x="322" y="122" class="small">no</text>
+<g class="green"><rect x="112" y="136" width="110" height="34" rx="10"/><text class="name" x="167" y="158">Ask</text></g>
+<g class="blue"><rect x="236" y="136" width="120" height="46" rx="10"/><text class="name" x="296" y="156">Leave out</text><text class="sub" x="296" y="175">or fill and mark</text></g>
+<text x="4" y="200" class="note">Empty and zero are not the same</text>
+</svg>

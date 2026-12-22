@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 178" role="img" aria-label="The box plot of bills: the fence is at 379, the bill of 620 lies outside">
+<g class="curve blue"><path d="M44.2 65H75.6M127.2 65H154.8M44.2 55V75M154.8 55V75"/></g>
+<g class="blue"><rect x="75.6" y="42" width="51.60000000000001" height="46" rx="10"/></g>
+<g class="curve blue"><path d="M97.0 42V88"/></g>
+<g class="curve red"><path d="M204.5 30V100"/></g>
+<g class="dots red"><circle cx="325.9" cy="65" r="6"/></g>
+<text x="204.5" y="22" text-anchor="middle" class="head-text red">fence</text>
+<text x="325.9" y="48" text-anchor="middle" class="small">620</text>
+<text x="73.6" y="112" text-anchor="middle" class="small">Q1</text>
+<text x="97.0" y="34" text-anchor="middle" class="small">median</text>
+<text x="129.2" y="112" text-anchor="middle" class="small">Q3</text>
+<text x="4" y="144" class="head-text">IQR = 225 − 122 = 102</text>
+<text x="4" y="168" class="head-text red">fence = 225 + 1.5 × 102 = 379</text>
+</svg>

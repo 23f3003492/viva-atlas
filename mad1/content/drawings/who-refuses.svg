@@ -1,0 +1,8 @@
+<svg viewBox="0 0 360 128" role="img" aria-label="401: the server does not know you. 403: it knows you, but you may not">
+<g class="violet"><rect x="4" y="8" width="170" height="50" rx="10"/><text class="name" x="89" y="30">401</text><text class="sub" x="89" y="49">Who are you?</text></g>
+<g class="red"><rect x="186" y="8" width="170" height="50" rx="10"/><text class="name" x="271" y="30">403</text><text class="sub" x="271" y="49">I know you. No.</text></g>
+<text x="89" y="84" text-anchor="middle" class="label">log in, then try</text>
+<text x="271" y="84" text-anchor="middle" class="label">logging in again</text>
+<text x="89" y="104" text-anchor="middle" class="label">again</text>
+<text x="271" y="104" text-anchor="middle" class="label">does not help</text>
+</svg>

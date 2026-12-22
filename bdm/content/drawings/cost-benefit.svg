@@ -1,0 +1,17 @@
+<svg viewBox="0 0 360 172" role="img" aria-label="Order less on Mondays: costs nothing, saves 2400. A new freezer: costs 1700 a month, saves 2500">
+<text x="4" y="16" class="head-text">Smaller order</text>
+<g class="red"><rect x="74" y="24" width="2" height="18" rx="2"/></g>
+<g class="green"><rect x="74" y="46" width="144" height="18" rx="2"/></g>
+<text x="4" y="38" class="small">costs</text>
+<text x="4" y="60" class="small">brings</text>
+<text x="82.0" y="38" class="small">0</text>
+<text x="226.0" y="60" class="head-text green">2,400  → +2,400</text>
+<text x="4" y="86" class="head-text">Freezer</text>
+<g class="red"><rect x="74" y="94" width="102" height="18" rx="2"/></g>
+<g class="green"><rect x="74" y="116" width="150" height="18" rx="2"/></g>
+<text x="4" y="108" class="small">costs</text>
+<text x="4" y="130" class="small">brings</text>
+<text x="184.0" y="108" class="small">1,700</text>
+<text x="232.0" y="130" class="head-text green">2,500  → +800</text>
+<text x="180" y="168" text-anchor="middle" class="note">rupees per month, for the same month</text>
+</svg>

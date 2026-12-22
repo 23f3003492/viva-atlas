@@ -1,0 +1,11 @@
+<svg viewBox="0 0 360 150" role="img" aria-label="The encoder reads the sentence, the decoder writes the translation word by word">
+<defs><marker id="seq2seq-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="40" width="116" height="56" rx="10"/><text class="name" x="62" y="65">Encoder</text><text class="sub" x="62" y="84">reads</text></g>
+<g class="arrows " marker-end="url(#seq2seq-head)"><path d="M124 68L146 68"/></g>
+<g class="violet"><rect x="152" y="46" width="56" height="44" rx="10"/><text class="name" x="180" y="73">idea</text></g>
+<g class="arrows " marker-end="url(#seq2seq-head)"><path d="M212 68L234 68"/></g>
+<g class="green"><rect x="240" y="40" width="116" height="56" rx="10"/><text class="name" x="298" y="65">Decoder</text><text class="sub" x="298" y="84">writes</text></g>
+<text x="62" y="26" text-anchor="middle" class="head-text">I love you</text>
+<text x="298" y="26" text-anchor="middle" class="head-text">Je t’aime</text>
+<text x="180" y="136" text-anchor="middle" class="note">the lengths may differ</text>
+</svg>

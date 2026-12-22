@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 206" role="img" aria-label="The access token is short-lived. The refresh token gets a new one">
+<defs><marker id="refresh-token-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="18" class="head-text blue">Access token: opens the doors</text>
+<g class="blue"><rect x="4" y="30" width="80" height="34" rx="10"/><text class="name" x="44" y="52">15 min</text></g>
+<g class="blue"><rect x="93" y="30" width="80" height="34" rx="10"/><text class="name" x="133" y="52">15 min</text></g>
+<g class="blue"><rect x="182" y="30" width="80" height="34" rx="10"/><text class="name" x="222" y="52">15 min</text></g>
+<g class="blue"><rect x="271" y="30" width="80" height="34" rx="10"/><text class="name" x="311" y="52">15 min</text></g>
+<g class="arrows " marker-end="url(#refresh-token-head)"><path d="M134 112L134 70"/></g>
+<g class="arrows " marker-end="url(#refresh-token-head)"><path d="M223 112L223 70"/></g>
+<g class="arrows " marker-end="url(#refresh-token-head)"><path d="M312 112L312 70"/></g>
+<g class="green"><rect x="4" y="116" width="347" height="36" rx="10"/><text class="name" x="177.5" y="139">Refresh token: 30 days</text></g>
+<text x="4" y="178" class="label">It does only one thing: get the next access</text>
+<text x="4" y="197" class="label">token, without a new login</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg viewBox="0 0 360 200" role="img" aria-label="One pass of bubble sort: the largest number moves to the end">
+<g class="violet"><rect x="4" y="10" width="42" height="40" rx="10"/><text class="name" x="25" y="35">5</text></g>
+<g class="violet"><rect x="52" y="10" width="42" height="40" rx="10"/><text class="name" x="73" y="35">2</text></g>
+<g class="plain"><rect x="100" y="10" width="42" height="40" rx="10"/><text class="name" x="121" y="35">8</text></g>
+<g class="plain"><rect x="148" y="10" width="42" height="40" rx="10"/><text class="name" x="169" y="35">1</text></g>
+<text x="204" y="35" class="label">5 and 2: swap</text>
+<g class="plain"><rect x="4" y="70" width="42" height="40" rx="10"/><text class="name" x="25" y="95">2</text></g>
+<g class="plain"><rect x="52" y="70" width="42" height="40" rx="10"/><text class="name" x="73" y="95">5</text></g>
+<g class="violet"><rect x="100" y="70" width="42" height="40" rx="10"/><text class="name" x="121" y="95">8</text></g>
+<g class="violet"><rect x="148" y="70" width="42" height="40" rx="10"/><text class="name" x="169" y="95">1</text></g>
+<text x="204" y="95" class="label">8 and 1: swap</text>
+<g class="plain"><rect x="4" y="130" width="42" height="40" rx="10"/><text class="name" x="25" y="155">2</text></g>
+<g class="plain"><rect x="52" y="130" width="42" height="40" rx="10"/><text class="name" x="73" y="155">5</text></g>
+<g class="plain"><rect x="100" y="130" width="42" height="40" rx="10"/><text class="name" x="121" y="155">1</text></g>
+<g class="green"><rect x="148" y="130" width="42" height="40" rx="10"/><text class="name" x="169" y="155">8</text></g>
+<text x="204" y="155" class="label">8 is in place</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg viewBox="0 0 360 196" role="img" aria-label="Normal programming: a person writes the rules. Machine learning: the computer finds the rules from examples">
+<defs><marker id="rules-or-examples-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="18" class="head-text">Normal program</text>
+<g class="plain"><rect x="4" y="30" width="110" height="44" rx="10"/><text class="name" x="59" y="49">Rules</text><text class="sub" x="59" y="68">by a person</text></g>
+<g class="arrows " marker-end="url(#rules-or-examples-head)"><path d="M118 52L140 52"/></g>
+<g class="plain"><rect x="146" y="30" width="90" height="44" rx="10"/><text class="name" x="191" y="57">Program</text></g>
+<g class="arrows " marker-end="url(#rules-or-examples-head)"><path d="M240 52L262 52"/></g>
+<g class="plain"><rect x="268" y="30" width="88" height="44" rx="10"/><text class="name" x="312" y="57">Answer</text></g>
+<text x="4" y="114" class="head-text blue">Machine learning</text>
+<g class="blue"><rect x="4" y="126" width="110" height="44" rx="10"/><text class="name" x="59" y="145">Examples</text><text class="sub" x="59" y="164">with answers</text></g>
+<g class="arrows " marker-end="url(#rules-or-examples-head)"><path d="M118 148L140 148"/></g>
+<g class="violet"><rect x="146" y="126" width="90" height="44" rx="10"/><text class="name" x="191" y="153">Training</text></g>
+<g class="arrows " marker-end="url(#rules-or-examples-head)"><path d="M240 148L262 148"/></g>
+<g class="green"><rect x="268" y="126" width="88" height="44" rx="10"/><text class="name" x="312" y="145">Rules</text><text class="sub" x="312" y="164">found by it</text></g>
+</svg>

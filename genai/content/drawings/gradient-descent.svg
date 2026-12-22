@@ -1,0 +1,11 @@
+<svg viewBox="0 -8 360 198" role="img" aria-label="Small steps down the curve until the lowest point">
+<g class="axis"><path d="M30 14V150H330"/></g>
+<g class="curve plain"><path d="M30 19.8L35 28.3L40 36.6L45 44.5L50 52.2L55 59.6L60 66.7L65 73.5L70 80L75 86.2L80 92.1L85 97.8L90 103.1L95 108.2L100 113L105 117.4L110 121.6L115 125.5L120 129.2L125 132.5L130 135.5L135 138.3L140 140.7L145 142.9L150 144.8L155 146.4L160 147.7L165 148.7L170 149.4L175 149.9L180 150L185 149.9L190 149.4L195 148.7L200 147.7L205 146.4L210 144.8L215 142.9L220 140.7L225 138.3L230 135.5L235 132.5L240 129.2L245 125.5L250 121.6L255 117.4L260 113L265 108.2L270 103.1L275 97.8L280 92.1L285 86.2L290 80L295 73.5L300 66.7L305 59.6L310 52.2L315 44.5L320 36.6L325 28.3L330 19.8"/></g>
+<g class="curve green"><path d="M45 44.5L93.6 106.8L124.7 132.3L144.6 142.8L157.4 147L165.5 148.8L170.7 149.5L174.1 149.8"/></g>
+<g class="dots green"><circle cx="45" cy="44.5" r="5"/><circle cx="93.6" cy="106.8" r="5"/><circle cx="124.7" cy="132.3" r="5"/><circle cx="144.6" cy="142.8" r="5"/><circle cx="157.4" cy="147" r="5"/><circle cx="165.5" cy="148.8" r="5"/><circle cx="170.7" cy="149.5" r="5"/><circle cx="174.1" cy="149.8" r="5"/></g>
+<text x="36" y="8" class="small">loss</text>
+<text x="60" y="34" class="head-text green">start</text>
+<text x="180" y="112" text-anchor="middle" class="small">lowest point</text>
+<text x="180" y="168" text-anchor="middle" class="small">weight</text>
+<text x="180" y="186" text-anchor="middle" class="note">steep: large steps. Flat: small steps</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg viewBox="0 0 360 172" role="img" aria-label="Many combinations start with few rows. The best third goes on with three times as many">
+<g class="blue"><rect x="4" y="8" width="240" height="30" rx="10"/><text class="name" x="124" y="28">27</text></g>
+<text x="256" y="28" class="label">100 rows</text>
+<g class="violet"><rect x="4" y="48" width="150" height="30" rx="10"/><text class="name" x="79" y="68">9</text></g>
+<text x="166" y="68" class="label">300 rows</text>
+<g class="red"><rect x="4" y="88" width="84" height="30" rx="10"/><text class="name" x="46" y="108">3</text></g>
+<text x="100" y="108" class="label">900 rows</text>
+<g class="green"><rect x="4" y="128" width="40" height="30" rx="10"/><text class="name" x="24" y="148">1</text></g>
+<text x="56" y="148" class="label">winner</text>
+</svg>

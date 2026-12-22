@@ -1,0 +1,12 @@
+<svg viewBox="0 0 360 176" role="img" aria-label="You change the data, Vue notices it, and updates only the places that use it">
+<defs><marker id="reactivity-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="60" width="92" height="48" rx="10"/><text class="name" x="50" y="81">Data</text><text class="sub" x="50" y="100">count = 5</text></g>
+<g class="arrows " marker-end="url(#reactivity-head)"><path d="M100 84L126 84"/></g>
+<g class="green"><rect x="132" y="60" width="92" height="48" rx="10"/><text class="name" x="178" y="81">Vue</text><text class="sub" x="178" y="100">notices</text></g>
+<g class="arrows " marker-end="url(#reactivity-head)"><path d="M228 74L258 40"/></g>
+<g class="arrows " marker-end="url(#reactivity-head)"><path d="M228 94L258 128"/></g>
+<g class="violet"><rect x="264" y="14" width="92" height="44" rx="10"/><text class="name" x="310" y="33">Number</text><text class="sub" x="310" y="52">redrawn</text></g>
+<g class="violet"><rect x="264" y="108" width="92" height="44" rx="10"/><text class="name" x="310" y="127">Button</text><text class="sub" x="310" y="146">redrawn</text></g>
+<text x="4" y="34" class="head-text blue">You change only this</text>
+<text x="4" y="168" class="note">The rest of the page stays untouched</text>
+</svg>

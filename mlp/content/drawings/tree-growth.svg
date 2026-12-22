@@ -1,0 +1,10 @@
+<svg viewBox="0 0 360 196" role="img" aria-label="Level-wise grows floor by floor. Leaf-wise continues only where it helps the most">
+<text x="4" y="18" class="head-text blue">Level-wise</text>
+<text x="196" y="18" class="head-text violet">Leaf-wise</text>
+<g class="axis"><path d="M84 40L44 84"/><path d="M84 40L124 84"/><path d="M44 84L22 128"/><path d="M44 84L66 128"/><path d="M124 84L102 128"/><path d="M124 84L146 128"/></g><g class="blue"><circle cx="124" cy="84" r="8"/><circle cx="84" cy="40" r="8"/><circle cx="44" cy="84" r="8"/><circle cx="146" cy="128" r="8"/><circle cx="22" cy="128" r="8"/><circle cx="66" cy="128" r="8"/><circle cx="102" cy="128" r="8"/></g>
+<g class="axis"><path d="M250 40L220 72"/><path d="M250 40L280 72"/><path d="M280 72L254 104"/><path d="M280 72L306 104"/><path d="M306 104L282 136"/><path d="M306 104L334 136"/></g><g class="violet"><circle cx="306" cy="104" r="8"/><circle cx="334" cy="136" r="8"/><circle cx="220" cy="72" r="8"/><circle cx="254" cy="104" r="8"/><circle cx="250" cy="40" r="8"/><circle cx="280" cy="72" r="8"/><circle cx="282" cy="136" r="8"/></g>
+<text x="84" y="164" text-anchor="middle" class="label">balanced</text>
+<text x="270" y="164" text-anchor="middle" class="label">deep where it helps</text>
+<text x="84" y="184" text-anchor="middle" class="small">XGBoost</text>
+<text x="270" y="184" text-anchor="middle" class="small">LightGBM</text>
+</svg>

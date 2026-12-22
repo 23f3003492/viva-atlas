@@ -1,0 +1,27 @@
+<svg viewBox="0 0 360 170" role="img" aria-label="Stockout: the place is empty. Dead stock: nobody buys it">
+<text x="59" y="18" text-anchor="middle" class="head-text red">Stockout</text>
+<rect class="group " x="4" y="28" width="110" height="104" rx="14"/>
+<text x="59" y="154" text-anchor="middle" class="small">loses sales</text>
+<text x="180" y="18" text-anchor="middle" class="head-text green">Healthy</text>
+<rect class="group " x="125" y="28" width="110" height="104" rx="14"/>
+<g class="green"><rect x="135" y="104" width="20" height="20" rx="2"/></g>
+<g class="green"><rect x="158" y="104" width="20" height="20" rx="2"/></g>
+<g class="green"><rect x="181" y="104" width="20" height="20" rx="2"/></g>
+<g class="green"><rect x="204" y="104" width="20" height="20" rx="2"/></g>
+<text x="180" y="154" text-anchor="middle" class="small">just enough</text>
+<text x="301" y="18" text-anchor="middle" class="head-text violet">Dead stock</text>
+<rect class="group " x="246" y="28" width="110" height="104" rx="14"/>
+<g class="violet"><rect x="256" y="104" width="20" height="20" rx="2"/></g>
+<g class="violet"><rect x="279" y="104" width="20" height="20" rx="2"/></g>
+<g class="violet"><rect x="302" y="104" width="20" height="20" rx="2"/></g>
+<g class="violet"><rect x="325" y="104" width="20" height="20" rx="2"/></g>
+<g class="violet"><rect x="256" y="80" width="20" height="20" rx="2"/></g>
+<g class="violet"><rect x="279" y="80" width="20" height="20" rx="2"/></g>
+<g class="violet"><rect x="302" y="80" width="20" height="20" rx="2"/></g>
+<g class="violet"><rect x="325" y="80" width="20" height="20" rx="2"/></g>
+<g class="violet"><rect x="256" y="56" width="20" height="20" rx="2"/></g>
+<g class="violet"><rect x="279" y="56" width="20" height="20" rx="2"/></g>
+<g class="violet"><rect x="302" y="56" width="20" height="20" rx="2"/></g>
+<g class="violet"><rect x="325" y="56" width="20" height="20" rx="2"/></g>
+<text x="301" y="154" text-anchor="middle" class="small">ties up money</text>
+</svg>

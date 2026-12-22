@@ -1,0 +1,17 @@
+<svg viewBox="0 0 360 262" role="img" aria-label="Four targets: low and high bias, low and high variance">
+<g class="plain"><circle class="ring" cx="130" cy="66" r="46"/><circle class="ring" cx="130" cy="66" r="30"/><circle class="ring" cx="130" cy="66" r="14"/></g>
+<g class="dots red"><circle cx="125.8" cy="60.3" r="3.4"/><circle cx="128.8" cy="69.8" r="3.4"/><circle cx="136.3" cy="68.1" r="3.4"/><circle cx="127.2" cy="63.2" r="3.4"/><circle cx="134.2" cy="76.3" r="3.4"/><circle cx="131.6" cy="60.8" r="3.4"/><circle cx="125.0" cy="76.1" r="3.4"/><circle cx="131.3" cy="58.1" r="3.4"/><circle cx="129.7" cy="61.2" r="3.4"/></g>
+<g class="plain"><circle class="ring" cx="270" cy="66" r="46"/><circle class="ring" cx="270" cy="66" r="30"/><circle class="ring" cx="270" cy="66" r="14"/></g>
+<g class="dots red"><circle cx="270.9" cy="56.3" r="3.4"/><circle cx="268.9" cy="81.6" r="3.4"/><circle cx="284.7" cy="53.8" r="3.4"/><circle cx="296.1" cy="88.3" r="3.4"/><circle cx="246.3" cy="61.9" r="3.4"/><circle cx="262.4" cy="64.0" r="3.4"/><circle cx="254.9" cy="68.7" r="3.4"/><circle cx="285.3" cy="60.8" r="3.4"/><circle cx="260.7" cy="58.5" r="3.4"/></g>
+<g class="plain"><circle class="ring" cx="130" cy="184" r="46"/><circle class="ring" cx="130" cy="184" r="30"/><circle class="ring" cx="130" cy="184" r="14"/></g>
+<g class="dots red"><circle cx="150.9" cy="162.3" r="3.4"/><circle cx="158.0" cy="163.6" r="3.4"/><circle cx="163.1" cy="173.5" r="3.4"/><circle cx="146.0" cy="171.0" r="3.4"/><circle cx="150.8" cy="169.8" r="3.4"/><circle cx="157.0" cy="158.8" r="3.4"/><circle cx="155.5" cy="168.2" r="3.4"/><circle cx="162.0" cy="163.2" r="3.4"/><circle cx="160.8" cy="163.6" r="3.4"/></g>
+<g class="plain"><circle class="ring" cx="270" cy="184" r="46"/><circle class="ring" cx="270" cy="184" r="30"/><circle class="ring" cx="270" cy="184" r="14"/></g>
+<g class="dots red"><circle cx="270.2" cy="152.5" r="3.4"/><circle cx="305.5" cy="180.4" r="3.4"/><circle cx="314.0" cy="181.9" r="3.4"/><circle cx="293.5" cy="185.8" r="3.4"/><circle cx="264.8" cy="167.8" r="3.4"/><circle cx="303.5" cy="161.3" r="3.4"/><circle cx="280.5" cy="168.8" r="3.4"/><circle cx="288.8" cy="162.0" r="3.4"/><circle cx="273.8" cy="174.0" r="3.4"/></g>
+<text x="130" y="12" text-anchor="middle" class="head-text">low variance</text>
+<text x="270" y="12" text-anchor="middle" class="head-text">high variance</text>
+<text x="4" y="62" class="head-text">low</text>
+<text x="4" y="80" class="head-text">bias</text>
+<text x="4" y="180" class="head-text">high</text>
+<text x="4" y="198" class="head-text">bias</text>
+<text x="180" y="256" text-anchor="middle" class="note">too simple: bias. Too nervous: variance</text>
+</svg>

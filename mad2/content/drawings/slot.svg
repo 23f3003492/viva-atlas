@@ -1,0 +1,11 @@
+<svg viewBox="0 0 360 176" role="img" aria-label="A prop hands over a value, a slot hands over a piece of the page">
+<defs><marker id="slot-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="18" class="head-text blue">The component is a frame</text>
+<g class="blue"><rect x="4" y="30" width="170" height="130" rx="10"/></g>
+<text x="18" y="54" class="label">title (a prop)</text>
+<rect class="group" x="18" y="66" width="142" height="80" rx="8"/>
+<text x="89" y="111" class="head-text blue mid">slot</text>
+<g class="green"><rect x="226" y="62" width="130" height="80" rx="10"/><text class="name" x="291" y="99">image,</text><text class="sub" x="291" y="118">text, button …</text></g>
+<g class="arrows " marker-end="url(#slot-head)"><path d="M220 104L166 104"/></g>
+<text x="291" y="48" text-anchor="middle" class="label">from the parent</text>
+</svg>

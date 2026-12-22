@@ -1,0 +1,41 @@
+<svg viewBox="0 0 360 190" role="img" aria-label="Batch norm looks down a column of the batch. Layer norm looks along the row of one example">
+<text x="90" y="18" class="head-text blue mid">Batch norm</text>
+<g class="plain"><rect x="30" y="32" width="28" height="24" rx="8"/></g>
+<g class="blue"><rect x="60" y="32" width="28" height="24" rx="8"/></g>
+<g class="plain"><rect x="90" y="32" width="28" height="24" rx="8"/></g>
+<g class="plain"><rect x="120" y="32" width="28" height="24" rx="8"/></g>
+<g class="plain"><rect x="30" y="58" width="28" height="24" rx="8"/></g>
+<g class="blue"><rect x="60" y="58" width="28" height="24" rx="8"/></g>
+<g class="plain"><rect x="90" y="58" width="28" height="24" rx="8"/></g>
+<g class="plain"><rect x="120" y="58" width="28" height="24" rx="8"/></g>
+<g class="plain"><rect x="30" y="84" width="28" height="24" rx="8"/></g>
+<g class="blue"><rect x="60" y="84" width="28" height="24" rx="8"/></g>
+<g class="plain"><rect x="90" y="84" width="28" height="24" rx="8"/></g>
+<g class="plain"><rect x="120" y="84" width="28" height="24" rx="8"/></g>
+<g class="plain"><rect x="30" y="110" width="28" height="24" rx="8"/></g>
+<g class="blue"><rect x="60" y="110" width="28" height="24" rx="8"/></g>
+<g class="plain"><rect x="90" y="110" width="28" height="24" rx="8"/></g>
+<g class="plain"><rect x="120" y="110" width="28" height="24" rx="8"/></g>
+<text x="90" y="156" text-anchor="middle" class="small">features →</text>
+<text x="270" y="18" class="head-text green mid">Layer norm</text>
+<g class="plain"><rect x="210" y="32" width="28" height="24" rx="8"/></g>
+<g class="plain"><rect x="240" y="32" width="28" height="24" rx="8"/></g>
+<g class="plain"><rect x="270" y="32" width="28" height="24" rx="8"/></g>
+<g class="plain"><rect x="300" y="32" width="28" height="24" rx="8"/></g>
+<g class="green"><rect x="210" y="58" width="28" height="24" rx="8"/></g>
+<g class="green"><rect x="240" y="58" width="28" height="24" rx="8"/></g>
+<g class="green"><rect x="270" y="58" width="28" height="24" rx="8"/></g>
+<g class="green"><rect x="300" y="58" width="28" height="24" rx="8"/></g>
+<g class="plain"><rect x="210" y="84" width="28" height="24" rx="8"/></g>
+<g class="plain"><rect x="240" y="84" width="28" height="24" rx="8"/></g>
+<g class="plain"><rect x="270" y="84" width="28" height="24" rx="8"/></g>
+<g class="plain"><rect x="300" y="84" width="28" height="24" rx="8"/></g>
+<g class="plain"><rect x="210" y="110" width="28" height="24" rx="8"/></g>
+<g class="plain"><rect x="240" y="110" width="28" height="24" rx="8"/></g>
+<g class="plain"><rect x="270" y="110" width="28" height="24" rx="8"/></g>
+<g class="plain"><rect x="300" y="110" width="28" height="24" rx="8"/></g>
+<text x="270" y="156" text-anchor="middle" class="small">features →</text>
+<text x="4" y="88" class="small">ex.</text>
+<text x="90" y="180" text-anchor="middle" class="small">one feature, all examples</text>
+<text x="270" y="180" text-anchor="middle" class="small">one example, all features</text>
+</svg>

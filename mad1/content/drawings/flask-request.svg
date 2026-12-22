@@ -1,0 +1,11 @@
+<svg viewBox="0 0 360 446" role="img" aria-label="The path of a request: browser, route, model, database, back to the route, template, and the finished page to the browser">
+<defs><marker id="flask-request-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<rect class="group" x="8" y="118" width="344" height="222" rx="16"/><text class="note" x="22" y="331">Flask</text>
+<g class="plain"><rect x="24" y="8" width="312" height="46" rx="12"/><text class="name" x="180" y="37">Browser</text></g>
+<g class="blue"><rect x="24" y="134" width="312" height="58" rx="12"/><text class="name" x="180" y="158">Route</text><text class="sub" x="180" y="178">Controller: decides</text></g>
+<g class="violet"><rect x="24" y="254" width="146" height="58" rx="12"/><text class="name" x="97" y="278">Template</text><text class="sub" x="97" y="298">View: shows</text></g>
+<g class="green"><rect x="190" y="254" width="146" height="58" rx="12"/><text class="name" x="263" y="278">Model</text><text class="sub" x="263" y="298">works with data</text></g>
+<g class="plain"><path d="M190 394c0-7 33-12 73-12s73 5 73 12v36c0 7-33 12-73 12s-73-5-73-12z"/><path class="line" d="M190 394c0 7 33 12 73 12s73-5 73-12"/><text class="name" x="263" y="429">Database</text></g>
+<g class="arrows" marker-end="url(#flask-request-head)"><path d="M206 58V128"/><path d="M60 130V60"/><path d="M206 196V248"/><path d="M206 316V378"/><path d="M272 378V318"/><path d="M272 250V198"/><path d="M40 196V248"/><path d="M106 250V198"/></g>
+<g class="labels"><text x="215" y="91"><tspan>1</tspan> GET /items</text><text x="215" y="227"><tspan>2</tspan> query</text><text x="215" y="366"><tspan>3</tspan> SQL</text><text x="281" y="366"><tspan>4</tspan> rows</text><text x="281" y="227"><tspan>5</tspan> objects</text><text x="49" y="227"><tspan>6</tspan> items</text><text x="115" y="227"><tspan>7</tspan> HTML</text><text x="69" y="91"><tspan>8</tspan> page</text></g>
+</svg>

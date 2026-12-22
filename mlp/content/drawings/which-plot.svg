@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 250" role="img" aria-label="Which plot fits: one number a histogram, one category bars, two numbers a scatter plot, number per group boxes">
+<g class="blue"><rect x="8" y="36" width="13" height="12"/><rect x="21" y="22" width="13" height="26"/><rect x="34" y="8" width="13" height="40"/><rect x="47" y="24" width="13" height="24"/><rect x="60" y="38" width="13" height="10"/></g>
+<text x="100" y="26" class="head-text">One number</text>
+<text x="100" y="46" class="label">histogram</text>
+<g class="green"><rect x="8" y="70" width="14" height="38" rx="2"/><rect x="30" y="86" width="14" height="22" rx="2"/><rect x="52" y="78" width="14" height="30" rx="2"/></g>
+<text x="100" y="86" class="head-text">One category</text>
+<text x="100" y="106" class="label">count plot</text>
+<g class="violet"><circle cx="12" cy="164" r="3"/><circle cx="22" cy="158" r="3"/><circle cx="30" cy="161" r="3"/><circle cx="38" cy="148" r="3"/><circle cx="48" cy="150" r="3"/><circle cx="56" cy="138" r="3"/><circle cx="68" cy="136" r="3"/></g>
+<text x="100" y="146" class="head-text">Two numbers</text>
+<text x="100" y="166" class="label">scatter plot</text>
+<g class="red"><rect x="8" y="204" width="14" height="18" rx="2"/><path class="line" d="M15 196V204M15 222V228M8 213.0h14"/><rect x="32" y="196" width="14" height="20" rx="2"/><path class="line" d="M39 188V196M39 216V222M32 206.0h14"/><rect x="56" y="208" width="14" height="12" rx="2"/><path class="line" d="M63 200V208M63 220V226M56 214.0h14"/></g>
+<text x="100" y="206" class="head-text">A number for each group</text>
+<text x="100" y="226" class="label">box plot</text>
+</svg>

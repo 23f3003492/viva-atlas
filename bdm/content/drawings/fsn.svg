@@ -1,0 +1,99 @@
+<svg viewBox="0 0 360 148" role="img" aria-label="Fast goods are sold nearly every day, slow ones rarely, non-moving ones not at all">
+<text x="4" y="22" class="head-text green">Fast</text>
+<text x="4" y="39" class="small">never run out</text>
+<g class="green"><rect x="108" y="8" width="6" height="28" rx="2"/></g>
+<g class="green"><rect x="116.3" y="8" width="6" height="28" rx="2"/></g>
+<g class="green"><rect x="124.6" y="8" width="6" height="28" rx="2"/></g>
+<g class="green"><rect x="132.9" y="8" width="6" height="28" rx="2"/></g>
+<g class="plain"><rect x="141.2" y="32" width="6" height="4" rx="2"/></g>
+<g class="green"><rect x="149.5" y="8" width="6" height="28" rx="2"/></g>
+<g class="green"><rect x="157.8" y="8" width="6" height="28" rx="2"/></g>
+<g class="green"><rect x="166.1" y="8" width="6" height="28" rx="2"/></g>
+<g class="green"><rect x="174.4" y="8" width="6" height="28" rx="2"/></g>
+<g class="green"><rect x="182.7" y="8" width="6" height="28" rx="2"/></g>
+<g class="green"><rect x="191" y="8" width="6" height="28" rx="2"/></g>
+<g class="plain"><rect x="199.3" y="32" width="6" height="4" rx="2"/></g>
+<g class="green"><rect x="207.6" y="8" width="6" height="28" rx="2"/></g>
+<g class="plain"><rect x="215.9" y="32" width="6" height="4" rx="2"/></g>
+<g class="green"><rect x="224.2" y="8" width="6" height="28" rx="2"/></g>
+<g class="green"><rect x="232.5" y="8" width="6" height="28" rx="2"/></g>
+<g class="green"><rect x="240.8" y="8" width="6" height="28" rx="2"/></g>
+<g class="green"><rect x="249.1" y="8" width="6" height="28" rx="2"/></g>
+<g class="green"><rect x="257.4" y="8" width="6" height="28" rx="2"/></g>
+<g class="green"><rect x="265.7" y="8" width="6" height="28" rx="2"/></g>
+<g class="green"><rect x="274" y="8" width="6" height="28" rx="2"/></g>
+<g class="green"><rect x="282.3" y="8" width="6" height="28" rx="2"/></g>
+<g class="green"><rect x="290.6" y="8" width="6" height="28" rx="2"/></g>
+<g class="green"><rect x="298.9" y="8" width="6" height="28" rx="2"/></g>
+<g class="green"><rect x="307.2" y="8" width="6" height="28" rx="2"/></g>
+<g class="green"><rect x="315.5" y="8" width="6" height="28" rx="2"/></g>
+<g class="green"><rect x="323.8" y="8" width="6" height="28" rx="2"/></g>
+<g class="plain"><rect x="332.1" y="32" width="6" height="4" rx="2"/></g>
+<g class="green"><rect x="340.4" y="8" width="6" height="28" rx="2"/></g>
+<g class="green"><rect x="348.7" y="8" width="6" height="28" rx="2"/></g>
+<text x="4" y="68" class="head-text blue">Slow</text>
+<text x="4" y="85" class="small">order less</text>
+<g class="plain"><rect x="108" y="78" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="116.3" y="78" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="124.6" y="78" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="132.9" y="78" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="141.2" y="78" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="149.5" y="78" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="157.8" y="78" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="166.1" y="78" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="174.4" y="78" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="182.7" y="78" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="191" y="78" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="199.3" y="78" width="6" height="4" rx="2"/></g>
+<g class="blue"><rect x="207.6" y="54" width="6" height="28" rx="2"/></g>
+<g class="plain"><rect x="215.9" y="78" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="224.2" y="78" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="232.5" y="78" width="6" height="4" rx="2"/></g>
+<g class="blue"><rect x="240.8" y="54" width="6" height="28" rx="2"/></g>
+<g class="plain"><rect x="249.1" y="78" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="257.4" y="78" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="265.7" y="78" width="6" height="4" rx="2"/></g>
+<g class="blue"><rect x="274" y="54" width="6" height="28" rx="2"/></g>
+<g class="plain"><rect x="282.3" y="78" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="290.6" y="78" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="298.9" y="78" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="307.2" y="78" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="315.5" y="78" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="323.8" y="78" width="6" height="4" rx="2"/></g>
+<g class="blue"><rect x="332.1" y="54" width="6" height="28" rx="2"/></g>
+<g class="plain"><rect x="340.4" y="78" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="348.7" y="78" width="6" height="4" rx="2"/></g>
+<text x="4" y="114" class="head-text red">Not moving</text>
+<text x="4" y="131" class="small">sell off</text>
+<g class="plain"><rect x="108" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="116.3" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="124.6" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="132.9" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="141.2" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="149.5" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="157.8" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="166.1" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="174.4" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="182.7" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="191" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="199.3" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="207.6" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="215.9" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="224.2" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="232.5" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="240.8" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="249.1" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="257.4" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="265.7" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="274" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="282.3" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="290.6" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="298.9" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="307.2" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="315.5" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="323.8" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="332.1" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="340.4" y="124" width="6" height="4" rx="2"/></g>
+<g class="plain"><rect x="348.7" y="124" width="6" height="4" rx="2"/></g>
+<text x="232" y="146" text-anchor="middle" class="note">30 days, one bar = sold</text>
+</svg>

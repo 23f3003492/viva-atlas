@@ -1,0 +1,7 @@
+<svg viewBox="0 0 360 212" role="img" aria-label="The box model from outside to inside: margin, border, padding, content">
+<rect class="group" x="20" y="8" width="320" height="196" rx="8"/><g class="plain"><rect class="thick" x="56" y="42" width="248" height="128" rx="8"/></g><g class="green"><rect x="60" y="46" width="240" height="120" rx="6"/></g><g class="blue"><rect x="102" y="80" width="156" height="52" rx="6"/></g>
+<text x="180" y="30" text-anchor="middle" class="label">margin: space outside</text>
+<text x="180" y="68" class="head-text green mid">padding: space inside</text>
+<text x="180" y="111" class="head-text blue mid">content</text>
+<text x="180" y="191" text-anchor="middle" class="note">the line around the padding is the border</text>
+</svg>

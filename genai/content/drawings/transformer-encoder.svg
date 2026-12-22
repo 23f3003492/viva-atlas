@@ -1,0 +1,24 @@
+<svg viewBox="0 0 360 380" role="img" aria-label="The transformer encoder: embeddings plus position, then N times attention and feed-forward with add and norm, then the head">
+<defs><marker id="transformer-encoder-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker><marker id="transformer-encoder-skip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head skip" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="red"><rect x="90" y="4" width="180" height="34" rx="10"/><text class="name" x="180" y="26">class scores</text></g>
+<g class="arrows " marker-end="url(#transformer-encoder-head)"><path d="M180 58L180 42"/></g>
+<g class="red"><rect x="90" y="60" width="180" height="32" rx="10"/><text class="name" x="180" y="81">linear head</text></g>
+<g class="arrows " marker-end="url(#transformer-encoder-head)"><path d="M180 116L180 96"/></g>
+<rect class="group " x="48" y="118" width="264" height="180" rx="14"/>
+<text x="322" y="206" class="head-text">× 12</text>
+<g class="plain"><rect x="90" y="128" width="180" height="30" rx="10"/><text class="name" x="180" y="148">add and norm</text></g>
+<g class="green"><rect x="90" y="164" width="180" height="30" rx="10"/><text class="name" x="180" y="184">feed-forward</text></g>
+<g class="plain"><rect x="90" y="214" width="180" height="30" rx="10"/><text class="name" x="180" y="234">add and norm</text></g>
+<g class="blue"><rect x="90" y="250" width="180" height="30" rx="10"/><text class="name" x="180" y="270">multi-head attention</text></g>
+<g class="arrows " marker-end="url(#transformer-encoder-head)"><path d="M180 162L180 160"/></g>
+<g class="arrows " marker-end="url(#transformer-encoder-head)"><path d="M180 212L180 196"/></g>
+<g class="arrows " marker-end="url(#transformer-encoder-head)"><path d="M180 248L180 246"/></g>
+<g class="arrows " marker-end="url(#transformer-encoder-head)"><path d="M180 310L180 284"/></g>
+<g class="skips " marker-end="url(#transformer-encoder-skip)"><path d="M180 300L64 300L64 229L86 229"/></g>
+<g class="skips " marker-end="url(#transformer-encoder-skip)"><path d="M180 204L64 204L64 143L86 143"/></g>
+<g class="violet"><rect x="90" y="312" width="180" height="30" rx="10"/><text class="name" x="180" y="332">embedding + position</text></g>
+<g class="arrows " marker-end="url(#transformer-encoder-head)"><path d="M180 360L180 346"/></g>
+<text x="180" y="376" text-anchor="middle" class="head-text">I love music</text>
+<text x="284" y="324" class="small">dashed:</text>
+<text x="284" y="340" class="small">shortcut</text>
+</svg>

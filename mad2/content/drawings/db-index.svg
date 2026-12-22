@@ -1,0 +1,24 @@
+<svg viewBox="0 0 360 210" role="img" aria-label="Without an index the database reads every row. With an index it jumps to the right one">
+<defs><marker id="db-index-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="18" class="head-text red">Without: read all</text>
+<text x="196" y="18" class="head-text green">With: look it up</text>
+<g class="red"><rect x="4" y="28" width="120" height="20" rx="6.66667"/></g>
+<g class="red"><rect x="4" y="52" width="120" height="20" rx="6.66667"/></g>
+<g class="red"><rect x="4" y="76" width="120" height="20" rx="6.66667"/></g>
+<g class="red"><rect x="4" y="100" width="120" height="20" rx="6.66667"/></g>
+<g class="red"><rect x="4" y="124" width="120" height="20" rx="6.66667"/></g>
+<g class="green"><rect x="4" y="148" width="120" height="20" rx="6.66667"/></g>
+<g class="arrows " marker-end="url(#db-index-head)"><path d="M136 30L136 168"/></g>
+<g class="green"><rect x="196" y="30" width="108" height="25" rx="5"/></g>
+<text x="204" y="47" class="cell-head">email</text>
+<text x="268" y="47" class="cell-head">row</text>
+<g class="green"><rect class="mark" x="196" y="55" width="108" height="25" rx="5"/></g>
+<text x="204" y="72" class="cell">asha@</text>
+<text x="268" y="72" class="cell">6</text>
+<text x="204" y="97" class="cell">ravi@</text>
+<text x="268" y="97" class="cell">2</text>
+<rect class="outline" x="196" y="30" width="108" height="75" rx="5"/>
+<g class="arrows " marker-end="url(#db-index-head)"><path d="M308 67L330 67L330 158L316 158"/></g>
+<g class="green"><rect x="196" y="148" width="114" height="20" rx="6.66667"/></g>
+<text x="4" y="200" class="note">Faster reading, a little slower writing</text>
+</svg>

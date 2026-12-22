@@ -1,0 +1,18 @@
+<svg viewBox="0 0 360 150" role="img" aria-label="The range of 4, 6, 8 and 30 is 26. Without the 30 it is 4">
+<g class="curve plain"><path d="M14 34H346"/></g>
+<g class="curve red"><path d="M55.5 34H325.2"/></g>
+<g class="dots red"><circle cx="55.5" cy="34" r="6"/><circle cx="76.2" cy="34" r="6"/><circle cx="97" cy="34" r="6"/><circle cx="325.2" cy="34" r="6"/></g>
+<text x="55.5" y="56" text-anchor="middle" class="small">4</text>
+<text x="76.2" y="56" text-anchor="middle" class="small">6</text>
+<text x="97.0" y="56" text-anchor="middle" class="small">8</text>
+<text x="325.2" y="56" text-anchor="middle" class="small">30</text>
+<text x="200" y="20" text-anchor="middle" class="head-text red">range 26</text>
+<g class="curve plain"><path d="M14 104H346"/></g>
+<g class="curve green"><path d="M55.5 104H97.0"/></g>
+<g class="dots green"><circle cx="55.5" cy="104" r="6"/><circle cx="76.2" cy="104" r="6"/><circle cx="97" cy="104" r="6"/></g>
+<text x="55.5" y="126" text-anchor="middle" class="small">4</text>
+<text x="76.2" y="126" text-anchor="middle" class="small">6</text>
+<text x="97.0" y="126" text-anchor="middle" class="small">8</text>
+<text x="200" y="90" text-anchor="middle" class="head-text green">range 4</text>
+<text x="180" y="146" text-anchor="middle" class="note">one value decides everything</text>
+</svg>

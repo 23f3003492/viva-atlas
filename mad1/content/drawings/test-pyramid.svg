@@ -1,0 +1,9 @@
+<svg viewBox="0 0 360 186" role="img" aria-label="Many unit tests at the bottom, fewer integration tests, few end-to-end tests at the top">
+<g class="violet"><path d="M130 6h20l24 52h-68z"/></g><g class="blue"><path d="M103 64h74l24 52h-122z"/></g><g class="green"><path d="M76 122h128l24 52h-176z"/></g>
+<text x="246" y="30" class="head-text violet">End-to-end</text>
+<text x="246" y="50" class="label">few, slow</text>
+<text x="246" y="88" class="head-text blue">Integration</text>
+<text x="246" y="108" class="label">some</text>
+<text x="246" y="146" class="head-text green">Unit</text>
+<text x="246" y="166" class="label">many, fast</text>
+</svg>

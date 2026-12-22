@@ -1,0 +1,12 @@
+<svg viewBox="0 0 360 226" role="img" aria-label="First what brings much and costs little">
+<g class="green"><rect x="40" y="8" width="154" height="90" rx="10"/><text class="name" x="117" y="50">Do first</text><text class="sub" x="117" y="69">weekly order list</text></g>
+<g class="blue"><rect x="200" y="8" width="154" height="90" rx="10"/><text class="name" x="277" y="50">Plan</text><text class="sub" x="277" y="69">new software</text></g>
+<g class="plain"><rect x="40" y="104" width="154" height="90" rx="10"/><text class="name" x="117" y="146">On the side</text><text class="sub" x="117" y="165">rearrange a shelf</text></g>
+<g class="red"><rect x="200" y="104" width="154" height="90" rx="10"/><text class="name" x="277" y="146">Leave it</text><text class="sub" x="277" y="165">costly and useless</text></g>
+<text x="4" y="48" class="small">large</text>
+<text x="4" y="64" class="small">effect</text>
+<text x="4" y="144" class="small">small</text>
+<text x="4" y="160" class="small">effect</text>
+<text x="117" y="214" text-anchor="middle" class="small">low cost</text>
+<text x="277" y="214" text-anchor="middle" class="small">high cost</text>
+</svg>

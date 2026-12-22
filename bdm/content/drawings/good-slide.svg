@@ -1,0 +1,23 @@
+<svg viewBox="0 0 360 154" role="img" aria-label="Left a slide full of text, right a slide with one message and a large chart">
+<text x="4" y="16" class="head-text red">Too much</text>
+<text x="190" y="16" class="head-text green">One message</text>
+<rect class="group " x="4" y="26" width="166" height="104" rx="14"/>
+<rect class="group " x="190" y="26" width="166" height="104" rx="14"/>
+<text x="16" y="46" class="small">Analysis</text>
+<g class="curve plain"><path d="M16 58H156"/></g>
+<g class="curve plain"><path d="M16 69H148"/></g>
+<g class="curve plain"><path d="M16 80H158"/></g>
+<g class="curve plain"><path d="M16 91H140"/></g>
+<g class="curve plain"><path d="M16 102H154"/></g>
+<g class="curve plain"><path d="M16 113H120"/></g>
+<text x="202" y="46" class="head-text">Mondays sell half</text>
+<g class="red"><rect x="204" y="89" width="15" height="33" rx="2"/></g>
+<g class="green"><rect x="224" y="88" width="15" height="34" rx="2"/></g>
+<g class="green"><rect x="244" y="86" width="15" height="36" rx="2"/></g>
+<g class="green"><rect x="264" y="82" width="15" height="40" rx="2"/></g>
+<g class="green"><rect x="284" y="72" width="15" height="50" rx="2"/></g>
+<g class="green"><rect x="304" y="56" width="15" height="66" rx="2"/></g>
+<g class="green"><rect x="324" y="64" width="15" height="58" rx="2"/></g>
+<text x="87" y="150" text-anchor="middle" class="note">is read</text>
+<text x="273" y="150" text-anchor="middle" class="note">is understood</text>
+</svg>

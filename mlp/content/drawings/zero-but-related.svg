@@ -1,0 +1,7 @@
+<svg viewBox="0 0 360 170" role="img" aria-label="A U-shape has correlation 0 although the relation is perfect">
+<g class="axis"><path d="M20 14V146H210"/></g>
+<g class="dots violet"><circle cx="24.5" cy="20.3" r="3.2"/><circle cx="32.4" cy="41.2" r="3.2"/><circle cx="40.3" cy="60.2" r="3.2"/><circle cx="48.1" cy="77.3" r="3.2"/><circle cx="56" cy="92.5" r="3.2"/><circle cx="63.9" cy="105.8" r="3.2"/><circle cx="71.7" cy="117.2" r="3.2"/><circle cx="79.6" cy="126.8" r="3.2"/><circle cx="87.5" cy="134.4" r="3.2"/><circle cx="95.3" cy="140.1" r="3.2"/><circle cx="103.2" cy="143.9" r="3.2"/><circle cx="111.1" cy="145.8" r="3.2"/><circle cx="118.9" cy="145.8" r="3.2"/><circle cx="126.8" cy="143.9" r="3.2"/><circle cx="134.7" cy="140.1" r="3.2"/><circle cx="142.5" cy="134.4" r="3.2"/><circle cx="150.4" cy="126.8" r="3.2"/><circle cx="158.3" cy="117.2" r="3.2"/><circle cx="166.1" cy="105.8" r="3.2"/><circle cx="174" cy="92.5" r="3.2"/><circle cx="181.9" cy="77.3" r="3.2"/><circle cx="189.7" cy="60.2" r="3.2"/><circle cx="197.6" cy="41.2" r="3.2"/><circle cx="205.5" cy="20.3" r="3.2"/></g>
+<text x="224" y="62" class="head-text violet">correlation 0</text>
+<text x="224" y="84" class="label">but a perfect</text>
+<text x="224" y="103" class="label">connection</text>
+</svg>

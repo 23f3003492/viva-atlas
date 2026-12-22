@@ -1,0 +1,52 @@
+<svg viewBox="0 0 360 222" role="img" aria-label="Time: line. Largest: sorted bars. Spread: histogram. Together: points. Most important: Pareto. When and where: heatmap">
+<text x="58" y="18" text-anchor="middle" class="small">over time?</text>
+<g class="curve blue"><path d="M22 66L40 54L58 59L76 42L94 36"/></g>
+<g class="axis"><path d="M14 26V72H104"/></g>
+<text x="58" y="94" text-anchor="middle" class="head-text">line</text>
+<text x="179" y="18" text-anchor="middle" class="small">the largest?</text>
+<g class="green"><rect x="143" y="34" width="14" height="36" rx="2"/></g>
+<g class="green"><rect x="162" y="46" width="14" height="24" rx="2"/></g>
+<g class="green"><rect x="181" y="57" width="14" height="13" rx="2"/></g>
+<g class="green"><rect x="200" y="63" width="14" height="7" rx="2"/></g>
+<g class="axis"><path d="M135 26V72H225"/></g>
+<text x="179" y="94" text-anchor="middle" class="head-text">sorted bars</text>
+<text x="300" y="18" text-anchor="middle" class="small">the spread?</text>
+<g class="violet"><rect x="264" y="62" width="12" height="8" rx="2"/></g>
+<g class="violet"><rect x="277" y="48" width="12" height="22" rx="2"/></g>
+<g class="violet"><rect x="290" y="33" width="12" height="37" rx="2"/></g>
+<g class="violet"><rect x="303" y="45" width="12" height="25" rx="2"/></g>
+<g class="violet"><rect x="316" y="57" width="12" height="13" rx="2"/></g>
+<g class="violet"><rect x="329" y="64" width="12" height="6" rx="2"/></g>
+<g class="axis"><path d="M256 26V72H346"/></g>
+<text x="300" y="94" text-anchor="middle" class="head-text">histogram</text>
+<text x="58" y="130" text-anchor="middle" class="small">together?</text>
+<g class="dots blue"><circle cx="26" cy="176" r="3"/><circle cx="38" cy="172" r="3"/><circle cx="46" cy="163" r="3"/><circle cx="59" cy="166" r="3"/><circle cx="68" cy="155" r="3"/><circle cx="80" cy="157" r="3"/><circle cx="92" cy="147" r="3"/></g>
+<g class="axis"><path d="M14 138V184H104"/></g>
+<text x="58" y="206" text-anchor="middle" class="head-text">points</text>
+<text x="179" y="130" text-anchor="middle" class="small">what matters?</text>
+<g class="green"><rect x="143" y="146" width="14" height="36" rx="2"/></g>
+<g class="green"><rect x="162" y="158" width="14" height="24" rx="2"/></g>
+<g class="green"><rect x="181" y="169" width="14" height="13" rx="2"/></g>
+<g class="green"><rect x="200" y="175" width="14" height="7" rx="2"/></g>
+<g class="curve violet"><path d="M150 160L169 150L188 146L207 144"/></g>
+<g class="axis"><path d="M135 138V184H225"/></g>
+<text x="179" y="206" text-anchor="middle" class="head-text">Pareto</text>
+<text x="300" y="130" text-anchor="middle" class="small">when, where?</text>
+<g class="heat blue"><rect x="264" y="142" width="13" height="12" rx="2" style="fill-opacity:0.12"/></g>
+<g class="heat blue"><rect x="264" y="156" width="13" height="12" rx="2" style="fill-opacity:0.20"/></g>
+<g class="heat blue"><rect x="264" y="170" width="13" height="12" rx="2" style="fill-opacity:0.10"/></g>
+<g class="heat blue"><rect x="279" y="142" width="13" height="12" rx="2" style="fill-opacity:0.24"/></g>
+<g class="heat blue"><rect x="279" y="156" width="13" height="12" rx="2" style="fill-opacity:0.40"/></g>
+<g class="heat blue"><rect x="279" y="170" width="13" height="12" rx="2" style="fill-opacity:0.20"/></g>
+<g class="heat blue"><rect x="294" y="142" width="13" height="12" rx="2" style="fill-opacity:0.54"/></g>
+<g class="heat blue"><rect x="294" y="156" width="13" height="12" rx="2" style="fill-opacity:0.90"/></g>
+<g class="heat blue"><rect x="294" y="170" width="13" height="12" rx="2" style="fill-opacity:0.45"/></g>
+<g class="heat blue"><rect x="309" y="142" width="13" height="12" rx="2" style="fill-opacity:0.30"/></g>
+<g class="heat blue"><rect x="309" y="156" width="13" height="12" rx="2" style="fill-opacity:0.50"/></g>
+<g class="heat blue"><rect x="309" y="170" width="13" height="12" rx="2" style="fill-opacity:0.25"/></g>
+<g class="heat blue"><rect x="324" y="142" width="13" height="12" rx="2" style="fill-opacity:0.09"/></g>
+<g class="heat blue"><rect x="324" y="156" width="13" height="12" rx="2" style="fill-opacity:0.15"/></g>
+<g class="heat blue"><rect x="324" y="170" width="13" height="12" rx="2" style="fill-opacity:0.07"/></g>
+<g class="axis"><path d="M256 138V184H346"/></g>
+<text x="300" y="206" text-anchor="middle" class="head-text">heatmap</text>
+</svg>

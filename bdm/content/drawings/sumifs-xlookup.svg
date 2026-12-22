@@ -1,0 +1,39 @@
+<svg viewBox="0 0 360 286" role="img" aria-label="SUMIFS adds the rows that fit. XLOOKUP finds one row and returns a value from it">
+<defs><marker id="sumifs-xlookup-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="18" class="head-text green">SUMIFS</text>
+<text x="82" y="18" class="small">rice in March?</text>
+<g class="green"><rect x="4" y="28" width="200" height="25" rx="5"/></g>
+<text x="12" y="45" class="cell-head">item</text>
+<text x="82" y="45" class="cell-head">month</text>
+<text x="152" y="45" class="cell-head">sales</text>
+<g class="green"><rect class="mark" x="4" y="53" width="200" height="25" rx="5"/></g>
+<text x="12" y="70" class="cell">Rice</text>
+<text x="82" y="70" class="cell">March</text>
+<text x="152" y="70" class="cell">40</text>
+<text x="12" y="95" class="cell">Oil</text>
+<text x="82" y="95" class="cell">March</text>
+<text x="152" y="95" class="cell">30</text>
+<text x="12" y="120" class="cell">Rice</text>
+<text x="82" y="120" class="cell">May</text>
+<text x="152" y="120" class="cell">50</text>
+<g class="green"><rect class="mark" x="4" y="128" width="200" height="25" rx="5"/></g>
+<text x="12" y="145" class="cell">Rice</text>
+<text x="82" y="145" class="cell">March</text>
+<text x="152" y="145" class="cell">20</text>
+<rect class="outline" x="4" y="28" width="200" height="125" rx="5"/>
+<g class="arrows " marker-end="url(#sumifs-xlookup-head)"><path d="M210 90L240 90"/></g>
+<g class="green"><rect x="248" y="70" width="106" height="40" rx="10"/><text class="name" x="301" y="87">40 + 20</text><text class="sub" x="301" y="106">= 60</text></g>
+<text x="4" y="182" class="head-text violet">XLOOKUP</text>
+<text x="96" y="182" class="small">what does oil cost?</text>
+<g class="violet"><rect x="4" y="192" width="200" height="25" rx="5"/></g>
+<text x="12" y="209" class="cell-head">item</text>
+<text x="122" y="209" class="cell-head">price</text>
+<text x="12" y="234" class="cell">Rice</text>
+<text x="122" y="234" class="cell">60</text>
+<g class="violet"><rect class="mark" x="4" y="242" width="200" height="25" rx="5"/></g>
+<text x="12" y="259" class="cell">Oil</text>
+<text x="122" y="259" class="cell">150</text>
+<rect class="outline" x="4" y="192" width="200" height="75" rx="5"/>
+<g class="arrows " marker-end="url(#sumifs-xlookup-head)"><path d="M210 254L240 254"/></g>
+<g class="violet"><rect x="248" y="236" width="106" height="36" rx="10"/><text class="name" x="301" y="259">150</text></g>
+</svg>

@@ -1,0 +1,12 @@
+<svg viewBox="0 -8 360 198" role="img" aria-label="The log loss for the correct class: near 1 it costs nearly nothing, near 0 it explodes">
+<g class="axis"><path d="M30 14V144H340"/></g>
+<g class="curve red"><path d="M34.6 17L38.5 35.3L42.4 46.6L46.2 54.9L50.1 61.3L54 66.6L57.8 71.1L61.7 75.1L65.6 78.5L69.4 81.7L73.3 84.5L77.2 87.1L81 89.5L84.9 91.7L88.8 93.7L92.6 95.6L96.5 97.5L100.4 99.2L104.2 100.8L108.1 102.3L112 103.8L115.8 105.2L119.7 106.5L123.5 107.8L127.4 109L131.3 110.2L135.1 111.3L139 112.4L142.9 113.5L146.7 114.5L150.6 115.5L154.5 116.4L158.3 117.3L162.2 118.2L166.1 119.1L169.9 120L173.8 120.8L177.7 121.6L181.5 122.4L185.4 123.1L189.3 123.9L193.1 124.6L197 125.3L200.9 126L204.7 126.7L208.6 127.3L212.4 128L216.3 128.6L220.2 129.2L224 129.8L227.9 130.4L231.8 131L235.6 131.6L239.5 132.2L243.4 132.7L247.2 133.2L251.1 133.8L255 134.3L258.8 134.8L262.7 135.3L266.6 135.8L270.4 136.3L274.3 136.8L278.2 137.3L282 137.7L285.9 138.2L289.8 138.7L293.6 139.1L297.5 139.5L301.3 140L305.2 140.4L309.1 140.8L312.9 141.2L316.8 141.6L320.7 142.1L324.5 142.5L328.4 142.8L332.3 143.2L336.1 143.6L340 144"/></g>
+<text x="30" y="162" text-anchor="middle" class="small">0</text>
+<text x="340" y="162" text-anchor="middle" class="small">1</text>
+<text x="185" y="162" text-anchor="middle" class="small">probability for the right class</text>
+<text x="80" y="40" class="head-text red">sure and wrong:</text>
+<text x="80" y="60" class="label">very expensive</text>
+<text x="330" y="118" class="head-text green end">sure and right: cheap</text>
+<text x="36" y="10" class="small">loss</text>
+<text x="180" y="186" class="note"></text>
+</svg>

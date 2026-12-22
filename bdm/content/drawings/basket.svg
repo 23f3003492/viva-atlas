@@ -1,0 +1,11 @@
+<svg viewBox="0 0 360 208" role="img" aria-label="100 bills: 40 with bread, 25 with butter, 20 with both">
+<g class="blue"><circle cx="130" cy="84" r="70"/></g><g class="green"><circle cx="206" cy="84" r="55"/></g>
+<text x="100" y="80" text-anchor="middle" class="head-text">20</text>
+<text x="176" y="80" text-anchor="middle" class="head-text">20</text>
+<text x="232" y="80" text-anchor="middle" class="head-text">5</text>
+<text x="4" y="20" class="head-text blue">bread 40</text>
+<text x="262" y="34" class="head-text green">butter 25</text>
+<text x="176" y="98" text-anchor="middle" class="small">both</text>
+<text x="4" y="172" class="head-text">confidence 20 / 40 = 50%</text>
+<text x="4" y="196" class="head-text green">normal 25%, so lift = 2</text>
+</svg>

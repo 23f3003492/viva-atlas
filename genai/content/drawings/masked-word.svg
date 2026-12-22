@@ -1,0 +1,12 @@
+<svg viewBox="0 0 360 136" role="img" aria-label="BERT learns by guessing hidden words from both sides">
+<defs><marker id="masked-word-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="10" width="67" height="34" rx="10"/><text class="name" x="37.5" y="32">The</text></g>
+<g class="blue"><rect x="75" y="10" width="67" height="34" rx="10"/><text class="name" x="108.5" y="32">cat</text></g>
+<g class="blue"><rect x="146" y="10" width="67" height="34" rx="10"/><text class="name" x="179.5" y="32">sits</text></g>
+<g class="blue"><rect x="217" y="10" width="67" height="34" rx="10"/><text class="name" x="250.5" y="32">on the</text></g>
+<g class="red"><rect x="288" y="10" width="67" height="34" rx="10"/><text class="name" x="321.5" y="32">[MASK]</text></g>
+<g class="arrows " marker-end="url(#masked-word-head)"><path d="M321 48L321 70"/></g>
+<g class="green"><rect x="250" y="74" width="106" height="30" rx="10"/><text class="name" x="303" y="94">mat 62%</text></g>
+<text x="240" y="82" text-anchor="end" class="small">chair 14%, floor 9%</text>
+<text x="4" y="128" class="note">To guess it, you must understand the rest</text>
+</svg>

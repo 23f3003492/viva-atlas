@@ -1,0 +1,17 @@
+<svg viewBox="0 0 360 190" role="img" aria-label="B2B: few customers with large orders. B2C: many customers with small ones">
+<defs><marker id="b2b-b2c-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="18" class="head-text blue">B2B: few, large, on credit</text>
+<g class="blue"><rect x="4" y="30" width="90" height="40" rx="10"/><text class="name" x="49" y="55">Wholesaler</text></g>
+<g class="blue"><rect x="256" y="28" width="60" height="13" rx="4.33333"/></g>
+<g class="arrows " marker-end="url(#b2b-b2c-head)"><path d="M98 50L250 34"/></g>
+<g class="blue"><rect x="256" y="44" width="60" height="13" rx="4.33333"/></g>
+<g class="arrows " marker-end="url(#b2b-b2c-head)"><path d="M98 50L250 50"/></g>
+<g class="blue"><rect x="256" y="60" width="60" height="13" rx="4.33333"/></g>
+<g class="arrows " marker-end="url(#b2b-b2c-head)"><path d="M98 50L250 66"/></g>
+<text x="322" y="54" class="small">shops</text>
+<text x="4" y="112" class="head-text green">B2C: many, small, paid at once</text>
+<g class="green"><rect x="4" y="126" width="90" height="40" rx="10"/><text class="name" x="49" y="151">Tea stall</text></g>
+<g class="dots green"><circle cx="252" cy="124" r="4.5"/><circle cx="252" cy="139" r="4.5"/><circle cx="252" cy="154" r="4.5"/><circle cx="252" cy="169" r="4.5"/><circle cx="265" cy="124" r="4.5"/><circle cx="265" cy="139" r="4.5"/><circle cx="265" cy="154" r="4.5"/><circle cx="265" cy="169" r="4.5"/><circle cx="278" cy="124" r="4.5"/><circle cx="278" cy="139" r="4.5"/><circle cx="278" cy="154" r="4.5"/><circle cx="278" cy="169" r="4.5"/><circle cx="291" cy="124" r="4.5"/><circle cx="291" cy="139" r="4.5"/><circle cx="291" cy="154" r="4.5"/><circle cx="291" cy="169" r="4.5"/><circle cx="304" cy="124" r="4.5"/><circle cx="304" cy="139" r="4.5"/><circle cx="304" cy="154" r="4.5"/><circle cx="304" cy="169" r="4.5"/><circle cx="317" cy="124" r="4.5"/><circle cx="317" cy="139" r="4.5"/><circle cx="317" cy="154" r="4.5"/><circle cx="317" cy="169" r="4.5"/></g>
+<g class="arrows " marker-end="url(#b2b-b2c-head)"><path d="M98 146L238 146"/></g>
+<text x="286" y="188" text-anchor="middle" class="small">people</text>
+</svg>

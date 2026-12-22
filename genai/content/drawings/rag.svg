@@ -1,0 +1,20 @@
+<svg viewBox="0 0 360 246" role="img" aria-label="RAG: documents are cut and embedded beforehand. The question finds the closest pieces, and both go to the model">
+<defs><marker id="rag-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="16" class="head-text blue">Before</text>
+<g class="blue"><rect x="4" y="26" width="92" height="38" rx="10"/><text class="name" x="50" y="50">Documents</text></g>
+<g class="arrows " marker-end="url(#rag-head)"><path d="M100 45L118 45"/></g>
+<g class="blue"><rect x="124" y="26" width="78" height="38" rx="10"/><text class="name" x="163" y="50">Pieces</text></g>
+<g class="arrows " marker-end="url(#rag-head)"><path d="M206 45L224 45"/></g>
+<g class="violet"><path d="M230 29c0-12 126-12 126 0v32c0 12-126 12-126 0z"/><path class="line" d="M230 29c0 12 126 12 126 0"/><text class="name" x="293" y="55">Vectors</text></g>
+<text x="4" y="108" class="head-text green">With every question</text>
+<g class="green"><rect x="4" y="118" width="92" height="38" rx="10"/><text class="name" x="50" y="142">Question</text></g>
+<g class="arrows " marker-end="url(#rag-head)"><path d="M100 130L268 130L268 76"/></g>
+<text x="184" y="122" text-anchor="middle" class="small">similar pieces?</text>
+<g class="arrows " marker-end="url(#rag-head)"><path d="M318 76L318 176"/></g>
+<g class="arrows " marker-end="url(#rag-head)"><path d="M50 160L50 192L118 192"/></g>
+<g class="violet"><rect x="230" y="178" width="126" height="34" rx="10"/><text class="name" x="293" y="200">best 3 pieces</text></g>
+<g class="arrows " marker-end="url(#rag-head)"><path d="M226 195L214 195"/></g>
+<g class="red"><rect x="124" y="174" width="86" height="42" rx="10"/><text class="name" x="167" y="200">LLM</text></g>
+<g class="arrows " marker-end="url(#rag-head)"><path d="M167 218L167 228"/></g>
+<text x="167" y="243" class="head-text green mid">answer with source</text>
+</svg>

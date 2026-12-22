@@ -1,0 +1,96 @@
+<svg viewBox="0 0 360 204" role="img" aria-label="A 3 by 3 kernel for vertical edges is laid on the image, multiplied and added: the result is 3 at the edge">
+<g class="plain"><rect x="4" y="28" width="24" height="24" style="fill-opacity:0.04"/></g>
+<text x="16.0" y="45.0" text-anchor="middle" class="cell">0</text>
+<g class="plain"><rect x="28" y="28" width="24" height="24" style="fill-opacity:0.04"/></g>
+<text x="40.0" y="45.0" text-anchor="middle" class="cell">0</text>
+<g class="plain"><rect x="52" y="28" width="24" height="24" style="fill-opacity:0.32"/></g>
+<text x="64.0" y="45.0" text-anchor="middle" class="cell">1</text>
+<g class="plain"><rect x="76" y="28" width="24" height="24" style="fill-opacity:0.32"/></g>
+<text x="88.0" y="45.0" text-anchor="middle" class="cell">1</text>
+<g class="plain"><rect x="100" y="28" width="24" height="24" style="fill-opacity:0.32"/></g>
+<text x="112.0" y="45.0" text-anchor="middle" class="cell">1</text>
+<g class="plain"><rect x="4" y="52" width="24" height="24" style="fill-opacity:0.04"/></g>
+<text x="16.0" y="69.0" text-anchor="middle" class="cell">0</text>
+<g class="plain"><rect x="28" y="52" width="24" height="24" style="fill-opacity:0.04"/></g>
+<text x="40.0" y="69.0" text-anchor="middle" class="cell">0</text>
+<g class="plain"><rect x="52" y="52" width="24" height="24" style="fill-opacity:0.32"/></g>
+<text x="64.0" y="69.0" text-anchor="middle" class="cell">1</text>
+<g class="plain"><rect x="76" y="52" width="24" height="24" style="fill-opacity:0.32"/></g>
+<text x="88.0" y="69.0" text-anchor="middle" class="cell">1</text>
+<g class="plain"><rect x="100" y="52" width="24" height="24" style="fill-opacity:0.32"/></g>
+<text x="112.0" y="69.0" text-anchor="middle" class="cell">1</text>
+<g class="plain"><rect x="4" y="76" width="24" height="24" style="fill-opacity:0.04"/></g>
+<text x="16.0" y="93.0" text-anchor="middle" class="cell">0</text>
+<g class="plain"><rect x="28" y="76" width="24" height="24" style="fill-opacity:0.04"/></g>
+<text x="40.0" y="93.0" text-anchor="middle" class="cell">0</text>
+<g class="plain"><rect x="52" y="76" width="24" height="24" style="fill-opacity:0.32"/></g>
+<text x="64.0" y="93.0" text-anchor="middle" class="cell">1</text>
+<g class="plain"><rect x="76" y="76" width="24" height="24" style="fill-opacity:0.32"/></g>
+<text x="88.0" y="93.0" text-anchor="middle" class="cell">1</text>
+<g class="plain"><rect x="100" y="76" width="24" height="24" style="fill-opacity:0.32"/></g>
+<text x="112.0" y="93.0" text-anchor="middle" class="cell">1</text>
+<g class="plain"><rect x="4" y="100" width="24" height="24" style="fill-opacity:0.04"/></g>
+<text x="16.0" y="117.0" text-anchor="middle" class="cell">0</text>
+<g class="plain"><rect x="28" y="100" width="24" height="24" style="fill-opacity:0.04"/></g>
+<text x="40.0" y="117.0" text-anchor="middle" class="cell">0</text>
+<g class="plain"><rect x="52" y="100" width="24" height="24" style="fill-opacity:0.32"/></g>
+<text x="64.0" y="117.0" text-anchor="middle" class="cell">1</text>
+<g class="plain"><rect x="76" y="100" width="24" height="24" style="fill-opacity:0.32"/></g>
+<text x="88.0" y="117.0" text-anchor="middle" class="cell">1</text>
+<g class="plain"><rect x="100" y="100" width="24" height="24" style="fill-opacity:0.32"/></g>
+<text x="112.0" y="117.0" text-anchor="middle" class="cell">1</text>
+<g class="plain"><rect x="4" y="124" width="24" height="24" style="fill-opacity:0.04"/></g>
+<text x="16.0" y="141.0" text-anchor="middle" class="cell">0</text>
+<g class="plain"><rect x="28" y="124" width="24" height="24" style="fill-opacity:0.04"/></g>
+<text x="40.0" y="141.0" text-anchor="middle" class="cell">0</text>
+<g class="plain"><rect x="52" y="124" width="24" height="24" style="fill-opacity:0.32"/></g>
+<text x="64.0" y="141.0" text-anchor="middle" class="cell">1</text>
+<g class="plain"><rect x="76" y="124" width="24" height="24" style="fill-opacity:0.32"/></g>
+<text x="88.0" y="141.0" text-anchor="middle" class="cell">1</text>
+<g class="plain"><rect x="100" y="124" width="24" height="24" style="fill-opacity:0.32"/></g>
+<text x="112.0" y="141.0" text-anchor="middle" class="cell">1</text>
+<g class="curve red"><path d="M4 28h72v72h-72z"/></g>
+<text x="64" y="18" text-anchor="middle" class="head-text">image</text>
+<text x="140" y="84" text-anchor="middle" class="head-text">×</text>
+<g class="red"><rect x="156" y="52" width="24" height="24"/></g>
+<text x="168.0" y="69.0" text-anchor="middle" class="cell">-1</text>
+<g class="plain"><rect x="180" y="52" width="24" height="24"/></g>
+<text x="192.0" y="69.0" text-anchor="middle" class="cell">0</text>
+<g class="green"><rect x="204" y="52" width="24" height="24"/></g>
+<text x="216.0" y="69.0" text-anchor="middle" class="cell">1</text>
+<g class="red"><rect x="156" y="76" width="24" height="24"/></g>
+<text x="168.0" y="93.0" text-anchor="middle" class="cell">-1</text>
+<g class="plain"><rect x="180" y="76" width="24" height="24"/></g>
+<text x="192.0" y="93.0" text-anchor="middle" class="cell">0</text>
+<g class="green"><rect x="204" y="76" width="24" height="24"/></g>
+<text x="216.0" y="93.0" text-anchor="middle" class="cell">1</text>
+<g class="red"><rect x="156" y="100" width="24" height="24"/></g>
+<text x="168.0" y="117.0" text-anchor="middle" class="cell">-1</text>
+<g class="plain"><rect x="180" y="100" width="24" height="24"/></g>
+<text x="192.0" y="117.0" text-anchor="middle" class="cell">0</text>
+<g class="green"><rect x="204" y="100" width="24" height="24"/></g>
+<text x="216.0" y="117.0" text-anchor="middle" class="cell">1</text>
+<text x="192" y="42" class="head-text violet mid">kernel</text>
+<text x="244" y="92" text-anchor="middle" class="head-text">=</text>
+<g class="green"><rect x="262" y="52" width="28" height="28" style="fill-opacity:0.50"/></g>
+<text x="276.0" y="71.0" text-anchor="middle" class="cell">3</text>
+<g class="green"><rect x="290" y="52" width="28" height="28" style="fill-opacity:0.50"/></g>
+<text x="304.0" y="71.0" text-anchor="middle" class="cell">3</text>
+<g class="plain"><rect x="318" y="52" width="28" height="28" style="fill-opacity:0.05"/></g>
+<text x="332.0" y="71.0" text-anchor="middle" class="cell">0</text>
+<g class="green"><rect x="262" y="80" width="28" height="28" style="fill-opacity:0.50"/></g>
+<text x="276.0" y="99.0" text-anchor="middle" class="cell">3</text>
+<g class="green"><rect x="290" y="80" width="28" height="28" style="fill-opacity:0.50"/></g>
+<text x="304.0" y="99.0" text-anchor="middle" class="cell">3</text>
+<g class="plain"><rect x="318" y="80" width="28" height="28" style="fill-opacity:0.05"/></g>
+<text x="332.0" y="99.0" text-anchor="middle" class="cell">0</text>
+<g class="green"><rect x="262" y="108" width="28" height="28" style="fill-opacity:0.50"/></g>
+<text x="276.0" y="127.0" text-anchor="middle" class="cell">3</text>
+<g class="green"><rect x="290" y="108" width="28" height="28" style="fill-opacity:0.50"/></g>
+<text x="304.0" y="127.0" text-anchor="middle" class="cell">3</text>
+<g class="plain"><rect x="318" y="108" width="28" height="28" style="fill-opacity:0.05"/></g>
+<text x="332.0" y="127.0" text-anchor="middle" class="cell">0</text>
+<text x="304" y="42" class="head-text green mid">result</text>
+<text x="4" y="174" class="label">red frame: 0 and 0 on the left, 1 on the right</text>
+<text x="4" y="196" class="head-text green">3 × (−1×0 + 0×0 + 1×1) = 3: an edge</text>
+</svg>

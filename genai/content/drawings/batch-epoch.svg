@@ -1,0 +1,15 @@
+<svg viewBox="0 0 360 134" role="img" aria-label="Ten batches of 100 rows are one epoch. After each batch there is one update">
+<g class="green"><rect x="4" y="34" width="32" height="44" rx="10"/><text class="name" x="20" y="61">1</text></g>
+<g class="blue"><rect x="39" y="34" width="32" height="44" rx="10"/><text class="name" x="55" y="61">2</text></g>
+<g class="blue"><rect x="74" y="34" width="32" height="44" rx="10"/><text class="name" x="90" y="61">3</text></g>
+<g class="blue"><rect x="109" y="34" width="32" height="44" rx="10"/><text class="name" x="125" y="61">4</text></g>
+<g class="blue"><rect x="144" y="34" width="32" height="44" rx="10"/><text class="name" x="160" y="61">5</text></g>
+<g class="blue"><rect x="179" y="34" width="32" height="44" rx="10"/><text class="name" x="195" y="61">6</text></g>
+<g class="blue"><rect x="214" y="34" width="32" height="44" rx="10"/><text class="name" x="230" y="61">7</text></g>
+<g class="blue"><rect x="249" y="34" width="32" height="44" rx="10"/><text class="name" x="265" y="61">8</text></g>
+<g class="blue"><rect x="284" y="34" width="32" height="44" rx="10"/><text class="name" x="300" y="61">9</text></g>
+<g class="blue"><rect x="319" y="34" width="32" height="44" rx="10"/><text class="name" x="335" y="61">10</text></g>
+<text x="4" y="22" class="head-text blue">one epoch = 1,000 rows</text>
+<text x="4" y="100" class="head-text green">one batch = 100 rows</text>
+<text x="4" y="124" class="label">after each batch: one update (iteration)</text>
+</svg>

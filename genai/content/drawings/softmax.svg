@@ -1,0 +1,19 @@
+<svg viewBox="0 0 360 158" role="img" aria-label="Softmax turns three scores into probabilities that add up to 1">
+<defs><marker id="softmax-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="29" class="cell">cheap</text>
+<g class="blue"><rect x="84" y="8" width="54" height="32" rx="10"/><text class="name" x="111" y="29">2.0</text></g>
+<g class="arrows " marker-end="url(#softmax-head)"><path d="M142 24L172 24"/></g>
+<g class="green"><rect x="178" y="8" width="85.7" height="32" rx="10"/></g>
+<text x="271.67014805517584" y="29" class="head-text">66%</text>
+<text x="4" y="71" class="cell">medium</text>
+<g class="blue"><rect x="84" y="50" width="54" height="32" rx="10"/><text class="name" x="111" y="71">1.0</text></g>
+<g class="arrows " marker-end="url(#softmax-head)"><path d="M142 66L172 66"/></g>
+<g class="green"><rect x="178" y="50" width="31.5" height="32" rx="10"/></g>
+<text x="217.5162861916128" y="71" class="head-text">24%</text>
+<text x="4" y="113" class="cell">expensive</text>
+<g class="blue"><rect x="84" y="92" width="54" height="32" rx="10"/><text class="name" x="111" y="113">0.1</text></g>
+<g class="arrows " marker-end="url(#softmax-head)"><path d="M142 108L172 108"/></g>
+<g class="green"><rect x="178" y="92" width="12.8" height="32" rx="10"/></g>
+<text x="198.81356575321138" y="113" class="head-text">10%</text>
+<text x="180" y="150" text-anchor="middle" class="note">together 100%</text>
+</svg>

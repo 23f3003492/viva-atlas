@@ -1,0 +1,15 @@
+<svg viewBox="0 0 360 236" role="img" aria-label="Another site makes your browser send a request with your cookie. The secret token is missing, so the server refuses">
+<defs><marker id="csrf-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="red"><rect x="4" y="8" width="120" height="46" rx="10"/><text class="name" x="64" y="28">Bad page</text><text class="sub" x="64" y="47">hidden form</text></g>
+<g class="arrows " marker-end="url(#csrf-head)"><path d="M128 31L226 31"/></g>
+<text x="177" y="22" text-anchor="middle" class="label">you open it</text>
+<g class="blue"><rect x="232" y="8" width="124" height="46" rx="10"/><text class="name" x="294" y="36">Your browser</text></g>
+<g class="arrows " marker-end="url(#csrf-head)"><path d="M294 58L294 104"/></g>
+<text x="284" y="78" text-anchor="end" class="label">POST with</text>
+<text x="284" y="97" text-anchor="end" class="label">your cookie</text>
+<g class="green"><rect x="232" y="110" width="124" height="46" rx="10"/><text class="name" x="294" y="138">Your bank</text></g>
+<text x="4" y="128" class="head-text green">Cookie: correct</text>
+<text x="4" y="150" class="head-text red">Token: missing</text>
+<text x="4" y="192" class="label">The bad page can use your cookie, but it</text>
+<text x="4" y="211" class="label">can&#x27;t read the secret token in the real form</text>
+</svg>

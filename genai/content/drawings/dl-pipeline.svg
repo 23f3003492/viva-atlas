@@ -1,0 +1,19 @@
+<svg viewBox="0 0 360 172" role="img" aria-label="From raw data to use: clean, split, numbers, batches, train, check, save, use">
+<defs><marker id="dl-pipeline-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="plain"><rect x="4" y="10" width="80" height="44" rx="10"/><text class="name" x="44" y="37">Raw data</text></g>
+<g class="arrows " marker-end="url(#dl-pipeline-head)"><path d="M86 32L93 32"/></g>
+<g class="blue"><rect x="94" y="10" width="80" height="44" rx="10"/><text class="name" x="134" y="37">Clean</text></g>
+<g class="arrows " marker-end="url(#dl-pipeline-head)"><path d="M176 32L183 32"/></g>
+<g class="blue"><rect x="184" y="10" width="80" height="44" rx="10"/><text class="name" x="224" y="37">Split</text></g>
+<g class="arrows " marker-end="url(#dl-pipeline-head)"><path d="M266 32L273 32"/></g>
+<g class="blue"><rect x="274" y="10" width="80" height="44" rx="10"/><text class="name" x="314" y="37">Numbers</text></g>
+<g class="arrows " marker-end="url(#dl-pipeline-head)"><path d="M314 58L314 90"/></g>
+<g class="violet"><rect x="274" y="94" width="80" height="44" rx="10"/><text class="name" x="314" y="121">Batches</text></g>
+<g class="arrows " marker-end="url(#dl-pipeline-head)"><path d="M273 116L266 116"/></g>
+<g class="violet"><rect x="184" y="94" width="80" height="44" rx="10"/><text class="name" x="224" y="121">Train</text></g>
+<g class="arrows " marker-end="url(#dl-pipeline-head)"><path d="M183 116L176 116"/></g>
+<g class="red"><rect x="94" y="94" width="80" height="44" rx="10"/><text class="name" x="134" y="121">Validate</text></g>
+<g class="arrows " marker-end="url(#dl-pipeline-head)"><path d="M93 116L86 116"/></g>
+<g class="green"><rect x="4" y="94" width="80" height="44" rx="10"/><text class="name" x="44" y="121">Save, use</text></g>
+<text x="180" y="162" text-anchor="middle" class="note">train and validate repeat many times</text>
+</svg>

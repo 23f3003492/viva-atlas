@@ -1,0 +1,10 @@
+<svg viewBox="0 0 360 208" role="img" aria-label="Strengths and weaknesses are inside, opportunities and threats outside">
+<text x="134" y="16" text-anchor="middle" class="small">helpful</text>
+<text x="282" y="16" text-anchor="middle" class="small">harmful</text>
+<text x="4" y="66" class="small">inside</text>
+<text x="4" y="158" class="small">outside</text>
+<g class="green"><rect x="62" y="24" width="144" height="84" rx="10"/><text class="name" x="134" y="63">Strength</text><text class="sub" x="134" y="82">regular customers</text></g>
+<g class="red"><rect x="212" y="24" width="144" height="84" rx="10"/><text class="name" x="284" y="63">Weakness</text><text class="sub" x="284" y="82">no records</text></g>
+<g class="blue"><rect x="62" y="116" width="144" height="84" rx="10"/><text class="name" x="134" y="155">Opportunity</text><text class="sub" x="134" y="174">new offices nearby</text></g>
+<g class="violet"><rect x="212" y="116" width="144" height="84" rx="10"/><text class="name" x="284" y="155">Threat</text><text class="sub" x="284" y="174">a supermarket</text></g>
+</svg>

@@ -1,0 +1,15 @@
+<svg viewBox="0 0 360 252" role="img" aria-label="A change goes from your files to the staging area, into the local history, and then to GitHub">
+<defs><marker id="git-stations-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<rect class="group " x="4" y="4" width="352" height="180" rx="14"/>
+<text x="16" y="24" class="note">Your computer</text>
+<g class="plain"><rect x="120" y="14" width="222" height="44" rx="10"/><text class="name" x="231" y="33">Your files</text><text class="sub" x="231" y="52">you edit</text></g>
+<g class="violet"><rect x="120" y="72" width="222" height="44" rx="10"/><text class="name" x="231" y="91">Staged</text><text class="sub" x="231" y="110">chosen for the next step</text></g>
+<g class="blue"><rect x="120" y="130" width="222" height="44" rx="10"/><text class="name" x="231" y="149">Commit</text><text class="sub" x="231" y="168">saved in the history</text></g>
+<g class="arrows " marker-end="url(#git-stations-head)"><path d="M231 59L231 70"/></g>
+<g class="arrows " marker-end="url(#git-stations-head)"><path d="M231 117L231 128"/></g>
+<text x="20" y="70" class="code-label">git add</text>
+<text x="20" y="128" class="code-label">git commit</text>
+<g class="arrows " marker-end="url(#git-stations-head)"><path d="M231 176L231 200"/></g>
+<text x="20" y="212" class="code-label">git push</text>
+<g class="green"><rect x="120" y="206" width="222" height="40" rx="10"/><text class="name" x="231" y="231">GitHub</text></g>
+</svg>

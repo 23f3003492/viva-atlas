@@ -1,0 +1,13 @@
+<svg viewBox="0 0 360 116" role="img" aria-label="Five words become seven tokens, because CLS and SEP are added">
+<g class="violet"><rect x="4" y="10" width="52" height="34" rx="10"/><text class="name" x="30" y="32">[CLS]</text></g>
+<g class="blue"><rect x="61" y="10" width="44" height="34" rx="10"/><text class="name" x="83" y="32">I</text></g>
+<g class="blue"><rect x="110" y="10" width="44" height="34" rx="10"/><text class="name" x="132" y="32">love</text></g>
+<g class="blue"><rect x="159" y="10" width="44" height="34" rx="10"/><text class="name" x="181" y="32">this</text></g>
+<g class="blue"><rect x="208" y="10" width="44" height="34" rx="10"/><text class="name" x="230" y="32">old</text></g>
+<g class="blue"><rect x="257" y="10" width="44" height="34" rx="10"/><text class="name" x="279" y="32">song</text></g>
+<g class="violet"><rect x="306" y="10" width="52" height="34" rx="10"/><text class="name" x="332" y="32">[SEP]</text></g>
+<text x="30" y="66" text-anchor="middle" class="small">start</text>
+<text x="182" y="66" text-anchor="middle" class="small">5 words</text>
+<text x="332" y="66" text-anchor="middle" class="small">end</text>
+<text x="180" y="104" text-anchor="middle" class="head-text">5 + 2 = 7 IDs</text>
+</svg>

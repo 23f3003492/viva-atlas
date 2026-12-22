@@ -1,0 +1,10 @@
+<svg viewBox="0 0 360 184" role="img" aria-label="The model stays the same while the world changes, so its score falls">
+<g class="axis"><path d="M30 14V140H340"/></g>
+<g class="curve red"><path d="M30 46.4L55.8 46.4L81.7 48.2L107.5 50L133.3 50L159.2 53.6L185 57.2L210.8 60.8L236.7 68L262.5 71.6L288.3 78.8L314.2 86L340 89.6"/></g>
+<g class="dots green"><circle cx="30" cy="46.4" r="5"/></g>
+<text x="44" y="30" class="head-text green">trained</text>
+<text x="330" y="104" class="head-text red end">new prices,</text>
+<text x="330" y="122" class="head-text red end">new brands</text>
+<text x="185" y="158" text-anchor="middle" class="small">months in use</text>
+<text x="180" y="180" text-anchor="middle" class="note">No error message, only worse answers</text>
+</svg>

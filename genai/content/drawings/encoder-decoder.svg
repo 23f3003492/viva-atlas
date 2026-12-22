@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 206" role="img" aria-label="The encoder sees the whole text. The decoder sees only what is already written and looks over at the encoder">
+<defs><marker id="encoder-decoder-skip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head skip" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="83" y="18" class="head-text blue mid">Encoder: reads</text>
+<text x="277" y="18" class="head-text green mid">Decoder: writes</text>
+<g class="blue"><rect x="4" y="30" width="158" height="36" rx="10"/><text class="name" x="83" y="53">sees all words</text></g>
+<g class="blue"><rect x="4" y="76" width="158" height="36" rx="10"/><text class="name" x="83" y="99">feed-forward</text></g>
+<g class="green"><rect x="198" y="30" width="158" height="36" rx="10"/><text class="name" x="277" y="53">sees only the past</text></g>
+<g class="violet"><rect x="198" y="76" width="158" height="36" rx="10"/><text class="name" x="277" y="99">looks at encoder</text></g>
+<g class="green"><rect x="198" y="122" width="158" height="36" rx="10"/><text class="name" x="277" y="145">feed-forward</text></g>
+<g class="skips " marker-end="url(#encoder-decoder-skip)"><path d="M166 94L180 94L180 94L194 94"/></g>
+<text x="83" y="146" text-anchor="middle" class="head-text">BERT</text>
+<text x="277" y="188" text-anchor="middle" class="small">GPT (without the middle)</text>
+<text x="83" y="188" text-anchor="middle" class="small">both together: T5</text>
+</svg>

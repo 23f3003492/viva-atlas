@@ -1,0 +1,10 @@
+<svg viewBox="0 0 360 200" role="img" aria-label="The widest road between the classes. The points at its edge are the support vectors">
+<g class="axis"><path d="M20 10V162H340"/></g>
+<g class="curve green"><path d="M20.7 10L286.3 162"/></g>
+<g class="curve dashed plain"><path d="M89.1 10L340 153.6"/></g>
+<g class="curve dashed plain"><path d="M20 48.8L217.8 162"/></g>
+<g class="dots blue"><circle cx="105" cy="97.5" r="4"/><circle cx="132.6" cy="123.5" r="4"/><circle cx="97.3" cy="123.7" r="4"/><circle cx="117.4" cy="117.2" r="4"/><circle cx="121.5" cy="142.1" r="4"/><circle cx="140.5" cy="117.7" r="4"/><circle cx="120" cy="118.3" r="4"/><circle cx="95.4" cy="109.9" r="4"/><circle cx="123.3" cy="119.2" r="4"/><circle cx="100.7" cy="106.8" r="4"/><circle cx="84.1" cy="137.5" r="4"/><circle cx="113.4" cy="125.7" r="4"/></g>
+<g class="dots red"><circle cx="190.4" cy="68" r="4"/><circle cx="227.1" cy="73.7" r="4"/><circle cx="201.2" cy="55" r="4"/><circle cx="261.6" cy="59.1" r="4"/><circle cx="220.2" cy="49.7" r="4"/><circle cx="257.1" cy="60.2" r="4"/><circle cx="252.7" cy="39.7" r="4"/><circle cx="233.7" cy="68" r="4"/><circle cx="247.7" cy="51.8" r="4"/><circle cx="266.7" cy="75.1" r="4"/><circle cx="222.2" cy="68.3" r="4"/><circle cx="195.1" cy="53.7" r="4"/></g>
+<g class="curve green"><path d="M97.0 97.5a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"/><path d="M132.5 117.7a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"/><path d="M182.4 68.0a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"/></g>
+<text x="180" y="184" text-anchor="middle" class="label">circled: the support vectors decide</text>
+</svg>

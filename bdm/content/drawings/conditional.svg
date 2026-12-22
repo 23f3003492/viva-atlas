@@ -1,0 +1,23 @@
+<svg viewBox="0 0 360 152" role="img" aria-label="Products below their reorder point become red">
+<g class="blue"><rect x="4" y="10" width="300" height="25" rx="5"/></g>
+<text x="12" y="27" class="cell-head">product</text>
+<text x="122" y="27" class="cell-head">stock</text>
+<text x="202" y="27" class="cell-head">reorder at</text>
+<text x="12" y="52" class="cell">Rice</text>
+<text x="122" y="52" class="cell">80</text>
+<text x="202" y="52" class="cell">55</text>
+<g class="red"><rect class="mark" x="4" y="60" width="300" height="25" rx="5"/></g>
+<text x="12" y="77" class="cell">Oil</text>
+<text x="122" y="77" class="cell">12</text>
+<text x="202" y="77" class="cell">20</text>
+<text x="12" y="102" class="cell">Tea</text>
+<text x="122" y="102" class="cell">45</text>
+<text x="202" y="102" class="cell">30</text>
+<g class="red"><rect class="mark" x="4" y="110" width="300" height="25" rx="5"/></g>
+<text x="12" y="127" class="cell">Soap</text>
+<text x="122" y="127" class="cell">5</text>
+<text x="202" y="127" class="cell">15</text>
+<rect class="outline" x="4" y="10" width="300" height="125" rx="5"/>
+<text x="312" y="77" class="head-text red">order</text>
+<text x="312" y="127" class="head-text red">order</text>
+</svg>

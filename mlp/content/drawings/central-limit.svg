@@ -1,0 +1,10 @@
+<svg viewBox="0 0 360 172" role="img" aria-label="Single rolls of a die are flat. The averages of 30 rolls form a bell around 3.5">
+<text x="4" y="16" class="head-text blue">One roll</text>
+<text x="190" y="16" class="head-text green">Average of 30</text>
+<g class="axis"><path d="M4 26V130H170"/></g>
+<g class="blue"><rect x="4" y="26.0" width="26.7" height="104.0"/><rect x="31.7" y="27.3" width="26.6" height="102.7"/><rect x="59.3" y="33.6" width="26.7" height="96.4"/><rect x="87" y="31.9" width="26.7" height="98.1"/><rect x="114.7" y="32.5" width="26.6" height="97.5"/><rect x="142.3" y="36.1" width="26.7" height="93.9"/></g>
+<g class="axis"><path d="M190 26V130H356"/></g>
+<g class="green"><rect x="198.3" y="129.7" width="7.3" height="0.3"/><rect x="206.6" y="128.8" width="7.3" height="1.2"/><rect x="214.9" y="124.3" width="7.3" height="5.7"/><rect x="223.2" y="119.1" width="7.3" height="10.9"/><rect x="231.5" y="112.2" width="7.3" height="17.8"/><rect x="239.8" y="84.4" width="7.3" height="45.6"/><rect x="248.1" y="78.8" width="7.3" height="51.2"/><rect x="256.4" y="44.3" width="7.3" height="85.7"/><rect x="264.7" y="26.0" width="7.3" height="104.0"/><rect x="273" y="56.4" width="7.3" height="73.6"/><rect x="281.3" y="41.5" width="7.3" height="88.5"/><rect x="289.6" y="81.5" width="7.3" height="48.5"/><rect x="297.9" y="86.6" width="7.3" height="43.4"/><rect x="306.2" y="107.1" width="7.3" height="22.9"/><rect x="314.5" y="120.9" width="7.3" height="9.1"/><rect x="322.8" y="126.2" width="7.3" height="3.8"/><rect x="331.1" y="129.1" width="7.3" height="0.9"/><rect x="339.4" y="129.7" width="7.3" height="0.3"/><rect x="347.7" y="129.8" width="7.3" height="0.2"/></g>
+<text x="87" y="150" text-anchor="middle" class="label">1 to 6, all alike</text>
+<text x="273" y="150" text-anchor="middle" class="label">a bell around 3.5</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg viewBox="0 0 360 208" role="img" aria-label="Advice, finding, chart, data: each can be followed back to the one before">
+<defs><marker id="evidence-chain-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="green"><rect x="4" y="6" width="104" height="38" rx="10"/><text class="name" x="56" y="30">Advice</text></g>
+<text x="122" y="30" class="label">bake 20 fewer on Mondays</text>
+<g class="arrows " marker-end="url(#evidence-chain-head)"><path d="M56 45L56 56"/></g>
+<text x="70" y="55" class="tiny">why?</text>
+<g class="violet"><rect x="4" y="58" width="104" height="38" rx="10"/><text class="name" x="56" y="82">Finding</text></g>
+<text x="122" y="82" class="label">Mondays sell half</text>
+<g class="arrows " marker-end="url(#evidence-chain-head)"><path d="M56 97L56 108"/></g>
+<text x="70" y="107" class="tiny">why?</text>
+<g class="blue"><rect x="4" y="110" width="104" height="38" rx="10"/><text class="name" x="56" y="134">Chart</text></g>
+<text x="122" y="134" class="label">sales by weekday</text>
+<g class="arrows " marker-end="url(#evidence-chain-head)"><path d="M56 149L56 160"/></g>
+<text x="70" y="159" class="tiny">why?</text>
+<g class="plain"><rect x="4" y="162" width="104" height="38" rx="10"/><text class="name" x="56" y="186">Data</text></g>
+<text x="122" y="186" class="label">13 weeks of bills</text>
+</svg>

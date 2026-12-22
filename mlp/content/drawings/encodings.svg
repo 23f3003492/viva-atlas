@@ -1,0 +1,42 @@
+<svg viewBox="0 0 360 318" role="img" aria-label="One-hot makes a column for each value. Ordinal gives one number with an order">
+<defs><marker id="encodings-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="22" class="head-text blue">No order: one-hot</text>
+<g class="blue"><rect x="4" y="30" width="70" height="25" rx="5"/></g>
+<text x="12" y="47" class="cell-head">city</text>
+<text x="12" y="72" class="cell">Pune</text>
+<text x="12" y="97" class="cell">Delhi</text>
+<text x="12" y="122" class="cell">Pune</text>
+<rect class="outline" x="4" y="30" width="70" height="100" rx="5"/>
+<g class="arrows " marker-end="url(#encodings-head)"><path d="M82 80L120 80"/></g>
+<g class="blue"><rect x="128" y="30" width="194" height="25" rx="5"/></g>
+<text x="136" y="47" class="cell-head">Delhi</text>
+<text x="198" y="47" class="cell-head">Pune</text>
+<text x="260" y="47" class="cell-head">Mumbai</text>
+<text x="136" y="72" class="cell">0</text>
+<text x="198" y="72" class="cell">1</text>
+<text x="260" y="72" class="cell">0</text>
+<text x="136" y="97" class="cell">1</text>
+<text x="198" y="97" class="cell">0</text>
+<text x="260" y="97" class="cell">0</text>
+<text x="136" y="122" class="cell">0</text>
+<text x="198" y="122" class="cell">1</text>
+<text x="260" y="122" class="cell">0</text>
+<rect class="outline" x="128" y="30" width="194" height="100" rx="5"/>
+<text x="4" y="174" class="head-text green">With an order: ordinal</text>
+<g class="green"><rect x="4" y="182" width="84" height="25" rx="5"/></g>
+<text x="12" y="199" class="cell-head">quality</text>
+<text x="12" y="224" class="cell">poor</text>
+<text x="12" y="249" class="cell">excellent</text>
+<text x="12" y="274" class="cell">good</text>
+<rect class="outline" x="4" y="182" width="84" height="100" rx="5"/>
+<g class="arrows " marker-end="url(#encodings-head)"><path d="M96 232L134 232"/></g>
+<g class="green"><rect x="142" y="182" width="84" height="25" rx="5"/></g>
+<text x="150" y="199" class="cell-head">quality</text>
+<text x="150" y="224" class="cell">0</text>
+<text x="150" y="249" class="cell">2</text>
+<text x="150" y="274" class="cell">1</text>
+<rect class="outline" x="142" y="182" width="84" height="100" rx="5"/>
+<text x="240" y="236" class="label">poor 0,</text>
+<text x="240" y="255" class="label">good 1,</text>
+<text x="240" y="274" class="label">excellent 2</text>
+</svg>

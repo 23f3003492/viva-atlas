@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 206" role="img" aria-label="An LSTM has a long-term memory with three gates: erase, write, read out">
+<defs><marker id="lstm-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="green"><rect x="4" y="24" width="352" height="40" rx="10"/></g>
+<text x="16" y="49" class="head-text green">notebook (cell state)</text>
+<g class="arrows " marker-end="url(#lstm-head)"><path d="M300 44L346 44"/></g>
+<g class="red"><rect x="14" y="104" width="100" height="48" rx="10"/><text class="name" x="64" y="125">Forget</text><text class="sub" x="64" y="144">erase?</text></g>
+<g class="blue"><rect x="130" y="104" width="100" height="48" rx="10"/><text class="name" x="180" y="125">Input</text><text class="sub" x="180" y="144">write down?</text></g>
+<g class="violet"><rect x="246" y="104" width="100" height="48" rx="10"/><text class="name" x="296" y="125">Output</text><text class="sub" x="296" y="144">say aloud?</text></g>
+<g class="arrows " marker-end="url(#lstm-head)"><path d="M64 100L64 68"/></g>
+<g class="arrows " marker-end="url(#lstm-head)"><path d="M180 100L180 68"/></g>
+<g class="arrows " marker-end="url(#lstm-head)"><path d="M296 68L296 100"/></g>
+<text x="180" y="176" text-anchor="middle" class="label">each gate: 0 = closed, 1 = open</text>
+<text x="180" y="200" text-anchor="middle" class="note">old memory + new word go into every gate</text>
+</svg>

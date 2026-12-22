@@ -1,0 +1,16 @@
+<svg viewBox="0 0 360 252" role="img" aria-label="After a POST, the server answers with a redirect. The browser then loads the next page with GET, so a refresh is harmless">
+<defs><marker id="post-redirect-get-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="8" y="8" width="120" height="40" rx="10"/><text class="name" x="68" y="33">Browser</text></g>
+<g class="green"><rect x="232" y="8" width="120" height="40" rx="10"/><text class="name" x="292" y="33">Flask</text></g>
+<g class="arrows life"><path d="M68 48L68 212"/></g>
+<g class="arrows life"><path d="M292 48L292 212"/></g>
+<g class="arrows " marker-end="url(#post-redirect-get-head)"><path d="M68 84L288 84"/></g>
+<text x="78" y="76" class="label"><tspan>1</tspan> POST /book</text>
+<g class="arrows " marker-end="url(#post-redirect-get-head)"><path d="M292 118L72 118"/></g>
+<text x="78" y="110" class="label"><tspan>2</tspan> saved, go to /bookings</text>
+<g class="arrows " marker-end="url(#post-redirect-get-head)"><path d="M68 160L288 160"/></g>
+<text x="78" y="152" class="label"><tspan>3</tspan> GET /bookings</text>
+<g class="arrows " marker-end="url(#post-redirect-get-head)"><path d="M292 194L72 194"/></g>
+<text x="78" y="186" class="label"><tspan>4</tspan> the page</text>
+<text x="180" y="238" class="head-text green mid">Refresh repeats only step 3</text>
+</svg>

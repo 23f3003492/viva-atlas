@@ -1,0 +1,26 @@
+name: Suggest a topic
+description: A concept is missing or needs a better explanation
+title: "Topic: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: Please describe the concept only. Leave out examiners, question sheets, names, roll numbers and phone numbers. Issues are public.
+  - type: dropdown
+    id: project
+    attributes:
+      label: Project
+      options: [MAD1, MAD2, MLP, GenAI, BDM]
+    validations:
+      required: true
+  - type: textarea
+    id: topic
+    attributes:
+      label: Which concept is missing?
+    validations:
+      required: true
+  - type: textarea
+    id: help
+    attributes:
+      label: What would help you understand it?
+      description: Optional

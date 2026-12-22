@@ -1,0 +1,21 @@
+<svg viewBox="0 0 360 318" role="img" aria-label="From a typed address to a finished page: the browser asks DNS for the IP address, sends a request to the server, gets HTML, and then asks for CSS and images">
+<defs><marker id="url-journey-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="8" y="8" width="96" height="40" rx="10"/><text class="name" x="56" y="33">Browser</text></g>
+<g class="violet"><rect x="132" y="8" width="96" height="40" rx="10"/><text class="name" x="180" y="33">DNS</text></g>
+<g class="green"><rect x="256" y="8" width="96" height="40" rx="10"/><text class="name" x="304" y="33">Server</text></g>
+<g class="arrows life"><path d="M56 48L56 310"/></g>
+<g class="arrows life"><path d="M180 48L180 310"/></g>
+<g class="arrows life"><path d="M304 48L304 310"/></g>
+<g class="arrows " marker-end="url(#url-journey-head)"><path d="M56 88L176 88"/></g>
+<text x="64" y="80" class="label"><tspan>1</tspan> example.com?</text>
+<g class="arrows " marker-end="url(#url-journey-head)"><path d="M180 122L60 122"/></g>
+<text x="64" y="114" class="label"><tspan>2</tspan> 93.184.…</text>
+<g class="arrows " marker-end="url(#url-journey-head)"><path d="M56 170L300 170"/></g>
+<text x="64" y="162" class="label"><tspan>3</tspan> GET / (please send the page)</text>
+<g class="arrows " marker-end="url(#url-journey-head)"><path d="M304 206L60 206"/></g>
+<text x="64" y="198" class="label"><tspan>4</tspan> 200 OK and the HTML</text>
+<g class="arrows " marker-end="url(#url-journey-head)"><path d="M56 248L300 248"/></g>
+<text x="64" y="240" class="label"><tspan>5</tspan> GET style.css, logo.png …</text>
+<g class="arrows " marker-end="url(#url-journey-head)"><path d="M304 284L60 284"/></g>
+<text x="64" y="276" class="label"><tspan>6</tspan> the files</text>
+</svg>

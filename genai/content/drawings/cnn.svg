@@ -1,0 +1,36 @@
+<svg viewBox="0 0 360 186" role="img" aria-label="A CNN: the maps get smaller and more numerous, then one average per map, then the classes">
+<defs><marker id="cnn-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<rect class="solid" x="4" y="50.0" width="84" height="84"/>
+<g class="plain"><rect x="4" y="50.0" width="84" height="84" rx="10"/></g>
+<text x="46.0" y="158" text-anchor="middle" class="small">image</text>
+<text x="46.0" y="176" text-anchor="middle" class="small">3 channels</text>
+<rect class="solid" x="124" y="49.0" width="62" height="62"/>
+<g class="blue"><rect x="124" y="49.0" width="62" height="62" rx="10"/></g>
+<rect class="solid" x="118" y="55.0" width="62" height="62"/>
+<g class="blue"><rect x="118" y="55.0" width="62" height="62" rx="10"/></g>
+<rect class="solid" x="112" y="61.0" width="62" height="62"/>
+<g class="blue"><rect x="112" y="61.0" width="62" height="62" rx="10"/></g>
+<text x="143.0" y="158" text-anchor="middle" class="small">edges</text>
+<text x="143.0" y="176" text-anchor="middle" class="small">32 channels</text>
+<rect class="solid" x="222" y="53.0" width="42" height="42"/>
+<g class="violet"><rect x="222" y="53.0" width="42" height="42" rx="10"/></g>
+<rect class="solid" x="216" y="59.0" width="42" height="42"/>
+<g class="violet"><rect x="216" y="59.0" width="42" height="42" rx="10"/></g>
+<rect class="solid" x="210" y="65.0" width="42" height="42"/>
+<g class="violet"><rect x="210" y="65.0" width="42" height="42" rx="10"/></g>
+<rect class="solid" x="204" y="71.0" width="42" height="42"/>
+<g class="violet"><rect x="204" y="71.0" width="42" height="42" rx="10"/></g>
+<text x="225.0" y="158" text-anchor="middle" class="small">parts</text>
+<text x="225.0" y="176" text-anchor="middle" class="small">64 channels</text>
+<g class="arrows " marker-end="url(#cnn-head)"><path d="M91 92L108 92"/></g>
+<g class="arrows " marker-end="url(#cnn-head)"><path d="M190 92L201 92"/></g>
+<g class="arrows " marker-end="url(#cnn-head)"><path d="M268 92L280 92"/></g>
+<g class="green"><rect x="284" y="60" width="11" height="11" rx="3.66667"/></g>
+<g class="green"><rect x="284" y="73" width="11" height="11" rx="3.66667"/></g>
+<g class="green"><rect x="284" y="86" width="11" height="11" rx="3.66667"/></g>
+<g class="green"><rect x="284" y="99" width="11" height="11" rx="3.66667"/></g>
+<g class="green"><rect x="284" y="112" width="11" height="11" rx="3.66667"/></g>
+<g class="arrows " marker-end="url(#cnn-head)"><path d="M298 92L308 92"/></g>
+<g class="red"><rect x="312" y="76" width="44" height="32" rx="10"/><text class="name" x="334" y="97">cat</text></g>
+<text x="290" y="158" text-anchor="middle" class="small">average</text>
+</svg>

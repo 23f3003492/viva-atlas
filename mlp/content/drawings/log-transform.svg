@@ -1,0 +1,10 @@
+<svg viewBox="0 0 360 166" role="img" aria-label="Before the logarithm there is a long tail on the right, after it a symmetric hill">
+<text x="4" y="16" class="head-text red">price</text>
+<text x="190" y="16" class="head-text green">log1p(price)</text>
+<g class="axis"><path d="M4 26V134H170"/></g>
+<g class="red"><rect x="4" y="26.0" width="9.4" height="108.0"/><rect x="14.4" y="43.7" width="9.4" height="90.3"/><rect x="24.8" y="85.1" width="9.3" height="48.9"/><rect x="35.1" y="104.4" width="9.4" height="29.6"/><rect x="45.5" y="117.4" width="9.4" height="16.6"/><rect x="55.9" y="119.2" width="9.3" height="14.8"/><rect x="66.2" y="125.6" width="9.4" height="8.4"/><rect x="76.6" y="130.1" width="9.4" height="3.9"/><rect x="87" y="129.9" width="9.4" height="4.1"/><rect x="97.4" y="131.5" width="9.4" height="2.5"/><rect x="107.8" y="130.1" width="9.3" height="3.9"/><rect x="118.1" y="132.2" width="9.4" height="1.8"/><rect x="128.5" y="131.3" width="9.4" height="2.7"/><rect x="138.9" y="132.9" width="9.3" height="1.1"/><rect x="149.2" y="133.1" width="9.4" height="0.9"/><rect x="159.6" y="133.3" width="9.4" height="0.7"/></g>
+<g class="axis"><path d="M190 26V134H356"/></g>
+<g class="green"><rect x="190" y="133.5" width="10.1" height="0.5"/><rect x="201.1" y="128.3" width="10.0" height="5.7"/><rect x="212.1" y="126.4" width="10.1" height="7.6"/><rect x="223.2" y="109.7" width="10.1" height="24.3"/><rect x="234.3" y="92.6" width="10.0" height="41.4"/><rect x="245.3" y="50.3" width="10.1" height="83.7"/><rect x="256.4" y="39.3" width="10.1" height="94.7"/><rect x="267.5" y="35.0" width="10.0" height="99.0"/><rect x="278.5" y="26.0" width="10.1" height="108.0"/><rect x="289.6" y="47.4" width="10.1" height="86.6"/><rect x="300.7" y="70.2" width="10.0" height="63.8"/><rect x="311.7" y="85.9" width="10.1" height="48.1"/><rect x="322.8" y="109.3" width="10.1" height="24.7"/><rect x="333.9" y="115.9" width="10.0" height="18.1"/><rect x="344.9" y="131.6" width="10.1" height="2.4"/></g>
+<text x="87" y="154" text-anchor="middle" class="label">long tail</text>
+<text x="273" y="154" text-anchor="middle" class="label">nearly symmetric</text>
+</svg>

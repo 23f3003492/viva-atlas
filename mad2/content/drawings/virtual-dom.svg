@@ -1,0 +1,19 @@
+<svg viewBox="0 0 360 218" role="img" aria-label="Vue compares the old and the new copy and changes only the difference on the real page">
+<defs><marker id="virtual-dom-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="56" y="18" text-anchor="middle" class="head-text">Old copy</text>
+<g class="plain"><rect x="4" y="30" width="104" height="34" rx="10"/><text class="name" x="56" y="52">title</text></g>
+<g class="green"><rect x="4" y="70" width="104" height="34" rx="10"/><text class="name" x="56" y="92">count: 5</text></g>
+<g class="plain"><rect x="4" y="110" width="104" height="34" rx="10"/><text class="name" x="56" y="132">button</text></g>
+<text x="180" y="18" text-anchor="middle" class="head-text">New copy</text>
+<g class="plain"><rect x="128" y="30" width="104" height="34" rx="10"/><text class="name" x="180" y="52">title</text></g>
+<g class="green"><rect x="128" y="70" width="104" height="34" rx="10"/><text class="name" x="180" y="92">count: 6</text></g>
+<g class="plain"><rect x="128" y="110" width="104" height="34" rx="10"/><text class="name" x="180" y="132">button</text></g>
+<text x="304" y="18" text-anchor="middle" class="head-text">Real page</text>
+<g class="plain"><rect x="252" y="30" width="104" height="34" rx="10"/><text class="name" x="304" y="52">title</text></g>
+<g class="green"><rect x="252" y="70" width="104" height="34" rx="10"/><text class="name" x="304" y="92">count: 6</text></g>
+<g class="plain"><rect x="252" y="110" width="104" height="34" rx="10"/><text class="name" x="304" y="132">button</text></g>
+<text x="118" y="92" class="head-text red mid">≠</text>
+<g class="arrows " marker-end="url(#virtual-dom-head)"><path d="M236 87L248 87"/></g>
+<text x="180" y="180" text-anchor="middle" class="label">Vue compares two light copies in memory</text>
+<text x="180" y="199" text-anchor="middle" class="label">and touches only what is different</text>
+</svg>

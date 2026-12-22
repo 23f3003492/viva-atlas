@@ -1,0 +1,19 @@
+<svg viewBox="0 0 360 214" role="img" aria-label="A list is ordered and can change, a tuple is fixed, a dictionary finds values by key">
+<defs><marker id="collections-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="18" class="head-text blue">List: a row that can grow</text>
+<g class="blue"><rect x="4" y="28" width="50" height="32" rx="10"/><text class="name" x="29" y="49">10</text></g>
+<g class="blue"><rect x="60" y="28" width="50" height="32" rx="10"/><text class="name" x="85" y="49">20</text></g>
+<g class="blue"><rect x="116" y="28" width="50" height="32" rx="10"/><text class="name" x="141" y="49">30</text></g>
+<rect class="group" x="172" y="28" width="50" height="32" rx="10"/>
+<text x="197" y="49" text-anchor="middle" class="label">+</text>
+<text x="4" y="90" class="head-text violet">Tuple: a fixed group</text>
+<g class="violet"><rect x="4" y="100" width="70" height="32" rx="10"/><text class="name" x="39" y="121">19.07</text></g>
+<g class="violet"><rect x="80" y="100" width="70" height="32" rx="10"/><text class="name" x="115" y="121">72.87</text></g>
+<text x="4" y="162" class="head-text green">Dictionary: find by name</text>
+<g class="green"><rect x="4" y="172" width="72" height="34" rx="10"/><text class="name" x="40" y="194">&quot;name&quot;</text></g>
+<g class="arrows " marker-end="url(#collections-head)"><path d="M80 189L104 189"/></g>
+<text x="110" y="194" class="label">Asha</text>
+<g class="green"><rect x="184" y="172" width="72" height="34" rx="10"/><text class="name" x="220" y="194">&quot;city&quot;</text></g>
+<g class="arrows " marker-end="url(#collections-head)"><path d="M260 189L284 189"/></g>
+<text x="290" y="194" class="label">Pune</text>
+</svg>

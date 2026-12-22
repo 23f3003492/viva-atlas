@@ -1,0 +1,17 @@
+<svg viewBox="0 0 360 210" role="img" aria-label="Polling asks again and again. A webhook reports by itself">
+<defs><marker id="webhook-polling-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="18" class="head-text red">Polling</text>
+<g class="blue"><rect x="4" y="30" width="90" height="64" rx="10"/><text class="name" x="49" y="67">You</text></g>
+<g class="plain"><rect x="266" y="30" width="90" height="64" rx="10"/><text class="name" x="311" y="67">Service</text></g>
+<g class="arrows " marker-end="url(#webhook-polling-head)"><path d="M98 44L262 44"/></g>
+<text x="180" y="40" text-anchor="middle" class="small">news? no</text>
+<g class="arrows " marker-end="url(#webhook-polling-head)"><path d="M98 64L262 64"/></g>
+<text x="180" y="60" text-anchor="middle" class="small">news? no</text>
+<g class="arrows " marker-end="url(#webhook-polling-head)"><path d="M98 84L262 84"/></g>
+<text x="180" y="80" text-anchor="middle" class="small">news? yes</text>
+<text x="4" y="130" class="head-text green">Webhook</text>
+<g class="blue"><rect x="4" y="142" width="90" height="44" rx="10"/><text class="name" x="49" y="169">You</text></g>
+<g class="plain"><rect x="266" y="142" width="90" height="44" rx="10"/><text class="name" x="311" y="169">Service</text></g>
+<g class="arrows " marker-end="url(#webhook-polling-head)"><path d="M262 164L98 164"/></g>
+<text x="180" y="154" text-anchor="middle" class="small">something happened</text>
+</svg>

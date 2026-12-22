@@ -1,0 +1,19 @@
+<svg viewBox="0 0 360 178" role="img" aria-label="A language model guesses the next token, adds it to the text and guesses again">
+<defs><marker id="next-token-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="6" width="78" height="34" rx="10"/><text class="name" x="43" y="28">The cat</text></g>
+<g class="arrows " marker-end="url(#next-token-head)"><path d="M86 23L160 23"/></g>
+<g class="violet"><rect x="166" y="6" width="74" height="34" rx="10"/><text class="name" x="203" y="28">model</text></g>
+<g class="arrows " marker-end="url(#next-token-head)"><path d="M244 23L262 23"/></g>
+<g class="green"><rect x="268" y="6" width="60" height="34" rx="10"/><text class="name" x="298" y="28">sat</text></g>
+<g class="blue"><rect x="4" y="56" width="104" height="34" rx="10"/><text class="name" x="56" y="78">The cat sat</text></g>
+<g class="arrows " marker-end="url(#next-token-head)"><path d="M112 73L160 73"/></g>
+<g class="violet"><rect x="166" y="56" width="74" height="34" rx="10"/><text class="name" x="203" y="78">model</text></g>
+<g class="arrows " marker-end="url(#next-token-head)"><path d="M244 73L262 73"/></g>
+<g class="green"><rect x="268" y="56" width="60" height="34" rx="10"/><text class="name" x="298" y="78">on</text></g>
+<g class="blue"><rect x="4" y="106" width="130" height="34" rx="10"/><text class="name" x="69" y="128">The cat sat on</text></g>
+<g class="arrows " marker-end="url(#next-token-head)"><path d="M138 123L160 123"/></g>
+<g class="violet"><rect x="166" y="106" width="74" height="34" rx="10"/><text class="name" x="203" y="128">model</text></g>
+<g class="arrows " marker-end="url(#next-token-head)"><path d="M244 123L262 123"/></g>
+<g class="green"><rect x="268" y="106" width="60" height="34" rx="10"/><text class="name" x="298" y="128">the</text></g>
+<text x="180" y="170" text-anchor="middle" class="note">each new word becomes part of the input</text>
+</svg>

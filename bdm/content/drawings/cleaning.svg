@@ -1,0 +1,47 @@
+<svg viewBox="0 0 360 200" role="img" aria-label="Before cleaning: three spellings, a duplicate and a gap. After: one spelling, no duplicate, the gap is gone">
+<defs><marker id="cleaning-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="22" class="head-text red">Before</text>
+<g class="red"><rect x="4" y="30" width="162" height="25" rx="5"/></g>
+<text x="12" y="47" class="cell-head">bill</text>
+<text x="52" y="47" class="cell-head">item</text>
+<text x="130" y="47" class="cell-head">qty</text>
+<text x="12" y="72" class="cell">1</text>
+<text x="52" y="72" class="cell">Rice</text>
+<text x="130" y="72" class="cell">2</text>
+<g class="violet"><rect class="mark" x="4" y="80" width="162" height="25" rx="5"/></g>
+<text x="12" y="97" class="cell">2</text>
+<text x="52" y="97" class="cell">rice_</text>
+<text x="130" y="97" class="cell">1</text>
+<g class="red"><rect class="mark" x="4" y="105" width="162" height="25" rx="5"/></g>
+<text x="12" y="122" class="cell">2</text>
+<text x="52" y="122" class="cell">rice_</text>
+<text x="130" y="122" class="cell">1</text>
+<g class="red"><rect class="mark" x="4" y="130" width="162" height="25" rx="5"/></g>
+<text x="12" y="147" class="cell">3</text>
+<text x="52" y="147" class="cell">RICE</text>
+<text x="130" y="147" class="cell"></text>
+<text x="12" y="172" class="cell">4</text>
+<text x="52" y="172" class="cell">Oil</text>
+<text x="130" y="172" class="cell">3</text>
+<rect class="outline" x="4" y="30" width="162" height="150" rx="5"/>
+<g class="arrows " marker-end="url(#cleaning-head)"><path d="M170 105L190 105"/></g>
+<text x="196" y="22" class="head-text green">After</text>
+<g class="green"><rect x="196" y="30" width="162" height="25" rx="5"/></g>
+<text x="204" y="47" class="cell-head">bill</text>
+<text x="244" y="47" class="cell-head">item</text>
+<text x="322" y="47" class="cell-head">qty</text>
+<text x="204" y="72" class="cell">1</text>
+<text x="244" y="72" class="cell">Rice</text>
+<text x="322" y="72" class="cell">2</text>
+<g class="violet"><rect class="mark" x="196" y="80" width="162" height="25" rx="5"/></g>
+<text x="204" y="97" class="cell">2</text>
+<text x="244" y="97" class="cell">Rice</text>
+<text x="322" y="97" class="cell">1</text>
+<text x="204" y="122" class="cell">4</text>
+<text x="244" y="122" class="cell">Oil</text>
+<text x="322" y="122" class="cell">3</text>
+<rect class="outline" x="196" y="30" width="162" height="100" rx="5"/>
+<text x="196" y="156" class="small">one spelling</text>
+<text x="196" y="174" class="small">duplicate and gap gone</text>
+<text x="4" y="198" class="note">5 rows before, 3 rows after</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg viewBox="0 0 360 190" role="img" aria-label="Type I is a false alarm, type II is a miss">
+<text x="150" y="18" text-anchor="middle" class="head-text">it is true</text>
+<text x="272" y="18" text-anchor="middle" class="head-text">it is not</text>
+<text x="4" y="62" class="label">you say</text>
+<text x="4" y="81" class="head-text">yes</text>
+<text x="4" y="132" class="label">you say</text>
+<text x="4" y="151" class="head-text">no</text>
+<g class="green"><rect x="92" y="30" width="116" height="64" rx="10"/><text class="name" x="150" y="59">right</text><text class="sub" x="150" y="78">found</text></g>
+<g class="red"><rect x="214" y="30" width="116" height="64" rx="10"/><text class="name" x="272" y="59">Type I</text><text class="sub" x="272" y="78">false alarm</text></g>
+<g class="red"><rect x="92" y="100" width="116" height="64" rx="10"/><text class="name" x="150" y="129">Type II</text><text class="sub" x="150" y="148">a miss</text></g>
+<g class="green"><rect x="214" y="100" width="116" height="64" rx="10"/><text class="name" x="272" y="129">right</text><text class="sub" x="272" y="148">no alarm</text></g>
+</svg>

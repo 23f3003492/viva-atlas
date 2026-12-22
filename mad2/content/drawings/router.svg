@@ -1,0 +1,10 @@
+<svg viewBox="0 0 360 206" role="img" aria-label="The router looks at the address and puts the matching component into router-view">
+<defs><marker id="router-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="plain"><rect x="4" y="6" width="352" height="34" rx="10"/><text class="name code" x="180" y="28">/items/5</text></g>
+<g class="arrows " marker-end="url(#router-head)"><path d="M180 44L180 62"/></g>
+<g class="violet"><rect x="70" y="66" width="220" height="36" rx="10"/><text class="name" x="180" y="89">Router</text></g>
+<g class="arrows " marker-end="url(#router-head)"><path d="M180 106L180 122"/></g>
+<rect class="group " x="4" y="126" width="352" height="74" rx="14"/>
+<text x="16" y="146" class="note">router-view</text>
+<g class="blue"><rect x="108" y="142" width="238" height="48" rx="10"/><text class="name" x="227" y="163">ItemPage</text><text class="sub" x="227" y="182">id = 5</text></g>
+</svg>

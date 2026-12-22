@@ -1,0 +1,10 @@
+<svg viewBox="0 0 360 172" role="img" aria-label="The parts of a box plot: whiskers, box from Q1 to Q3, median, outlier">
+<g class="arrows"><path d="M40 74H110M230 74H280M40 60V88M280 60V88"/></g><g class="blue"><rect x="110" y="48" width="120" height="52" rx="4"/></g><g class="curve green"><path d="M160 48V100"/></g><g class="dots red"><circle cx="334" cy="74" r="5"/></g>
+<text x="110" y="36" class="head-text blue mid">Q1</text>
+<text x="160" y="36" class="head-text green mid">median</text>
+<text x="230" y="36" class="head-text blue mid">Q3</text>
+<text x="330" y="52" class="head-text red mid">outlier</text>
+<text x="170" y="124" text-anchor="middle" class="label">the middle half (IQR)</text>
+<text x="75" y="60" text-anchor="middle" class="small">whisker</text>
+<text x="180" y="158" text-anchor="middle" class="note">Each part between two lines holds a quarter</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg viewBox="0 0 360 206" role="img" aria-label="A bi-encoder makes a vector of each text separately. A cross-encoder reads both together">
+<defs><marker id="bi-cross-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="18" class="head-text green">Bi-encoder: fast</text>
+<g class="plain"><rect x="4" y="28" width="80" height="30" rx="10"/><text class="name" x="44" y="48">question</text></g>
+<g class="plain"><rect x="4" y="64" width="80" height="30" rx="10"/><text class="name" x="44" y="84">text</text></g>
+<g class="arrows " marker-end="url(#bi-cross-head)"><path d="M88 43L112 43"/></g>
+<g class="arrows " marker-end="url(#bi-cross-head)"><path d="M88 79L112 79"/></g>
+<g class="green"><rect x="118" y="28" width="74" height="30" rx="10"/><text class="name" x="155" y="48">BERT</text></g>
+<g class="green"><rect x="118" y="64" width="74" height="30" rx="10"/><text class="name" x="155" y="84">BERT</text></g>
+<g class="arrows " marker-end="url(#bi-cross-head)"><path d="M196 43L226 56"/></g>
+<g class="arrows " marker-end="url(#bi-cross-head)"><path d="M196 79L226 66"/></g>
+<g class="blue"><rect x="232" y="44" width="124" height="34" rx="10"/><text class="name" x="294" y="66">compare</text></g>
+<text x="4" y="132" class="head-text violet">Cross-encoder: precise, slow</text>
+<g class="plain"><rect x="4" y="144" width="132" height="34" rx="10"/><text class="name" x="70" y="166">question + text</text></g>
+<g class="arrows " marker-end="url(#bi-cross-head)"><path d="M140 161L164 161"/></g>
+<g class="violet"><rect x="170" y="144" width="74" height="34" rx="10"/><text class="name" x="207" y="166">BERT</text></g>
+<g class="arrows " marker-end="url(#bi-cross-head)"><path d="M248 161L270 161"/></g>
+<g class="blue"><rect x="276" y="144" width="80" height="34" rx="10"/><text class="name" x="316" y="166">score</text></g>
+<text x="180" y="202" text-anchor="middle" class="note">Search with the fast one, sort with the precise one</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg viewBox="0 0 360 160" role="img" aria-label="Copied down, B2 becomes B3 and B4, but $B$20 stays">
+<defs><marker id="references-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="8" width="312" height="25" rx="5"/></g>
+<text x="12" y="25" class="cell-head"></text>
+<text x="42" y="25" class="cell-head">A</text>
+<text x="116" y="25" class="cell-head">B</text>
+<text x="176" y="25" class="cell-head">C</text>
+<text x="12" y="50" class="cell">2</text>
+<text x="42" y="50" class="cell">Rice</text>
+<text x="116" y="50" class="cell">500</text>
+<text x="176" y="50" class="cell">=B2/$B$20</text>
+<text x="12" y="75" class="cell">3</text>
+<text x="42" y="75" class="cell">Oil</text>
+<text x="116" y="75" class="cell">300</text>
+<text x="176" y="75" class="cell">=B3/$B$20</text>
+<text x="12" y="100" class="cell">4</text>
+<text x="42" y="100" class="cell">Tea</text>
+<text x="116" y="100" class="cell">100</text>
+<text x="176" y="100" class="cell">=B4/$B$20</text>
+<rect class="outline" x="4" y="8" width="312" height="100" rx="5"/>
+<g class="arrows " marker-end="url(#references-head)"><path d="M334 46L334 98"/></g>
+<text x="4" y="132" class="head-text blue">B2 moves along: B3, B4</text>
+<text x="4" y="154" class="head-text red">$B$20 is nailed down</text>
+</svg>

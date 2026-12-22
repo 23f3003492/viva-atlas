@@ -1,0 +1,18 @@
+<svg viewBox="0 0 360 190" role="img" aria-label="Shoe sizes: 42 is sold most, the mean is 41.4">
+<g class="plain"><rect x="14" y="120.8" width="38" height="19.2" rx="2"/></g>
+<text x="33" y="158" text-anchor="middle" class="small">38</text>
+<g class="plain"><rect x="63" y="104.8" width="38" height="35.2" rx="2"/></g>
+<text x="82" y="158" text-anchor="middle" class="small">39</text>
+<g class="plain"><rect x="112" y="85.6" width="38" height="54.4" rx="2"/></g>
+<text x="131" y="158" text-anchor="middle" class="small">40</text>
+<g class="plain"><rect x="161" y="63.2" width="38" height="76.8" rx="2"/></g>
+<text x="180" y="158" text-anchor="middle" class="small">41</text>
+<g class="green"><rect x="210" y="31.2" width="38" height="108.8" rx="2"/></g>
+<text x="229" y="158" text-anchor="middle" class="small">42</text>
+<g class="plain"><rect x="259" y="72.8" width="38" height="67.2" rx="2"/></g>
+<text x="278" y="158" text-anchor="middle" class="small">43</text>
+<g class="plain"><rect x="308" y="111.2" width="38" height="28.8" rx="2"/></g>
+<text x="327" y="158" text-anchor="middle" class="small">44</text>
+<text x="229" y="20" text-anchor="middle" class="head-text green">mode: 42</text>
+<text x="180" y="182" text-anchor="middle" class="note">mean: 41.4, a size that nobody wears</text>
+</svg>

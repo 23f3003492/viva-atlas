@@ -1,0 +1,17 @@
+<svg viewBox="0 0 360 262" role="img" aria-label="Login returns a token. Vue sends it with every request, and Flask checks it">
+<defs><marker id="token-flow-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="6" y="6" width="112" height="38" rx="10"/><text class="name" x="62" y="30">Vue</text></g>
+<g class="arrows life"><path d="M62 44L62 254"/></g>
+<g class="green"><rect x="242" y="6" width="112" height="38" rx="10"/><text class="name" x="298" y="30">Flask</text></g>
+<g class="arrows life"><path d="M298 44L298 254"/></g>
+<g class="arrows " marker-end="url(#token-flow-head)"><path d="M62 82L294 82"/></g>
+<text x="72" y="74" class="label"><tspan>1</tspan> email and password</text>
+<g class="arrows " marker-end="url(#token-flow-head)"><path d="M298 118L66 118"/></g>
+<text x="72" y="110" class="label"><tspan>2</tspan> signed token</text>
+<text x="72" y="146" class="label">stored in localStorage</text>
+<g class="arrows " marker-end="url(#token-flow-head)"><path d="M62 186L294 186"/></g>
+<text x="72" y="178" class="label"><tspan>3</tspan> Authorization: Bearer …</text>
+<g class="arrows " marker-end="url(#token-flow-head)"><path d="M298 224L66 224"/></g>
+<text x="72" y="216" class="label"><tspan>4</tspan> token fits: the data</text>
+<text x="72" y="246" class="label">expired: 401</text>
+</svg>

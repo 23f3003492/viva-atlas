@@ -1,0 +1,19 @@
+<svg viewBox="0 0 360 190" role="img" aria-label="CSS positions: relative moves a little, absolute sits in its parent, fixed stays in the window">
+<text x="58" y="18" text-anchor="middle" class="head-text">relative</text>
+<rect class="group " x="4" y="28" width="108" height="110" rx="14"/>
+<text x="180" y="18" text-anchor="middle" class="head-text">absolute</text>
+<rect class="group " x="126" y="28" width="108" height="110" rx="14"/>
+<text x="302" y="18" text-anchor="middle" class="head-text">fixed</text>
+<rect class="group " x="248" y="28" width="108" height="110" rx="14"/>
+<rect class="group" x="16" y="52" width="56" height="30" rx="6"/>
+<g class="blue"><rect x="30" y="64" width="56" height="30" rx="10"/></g>
+<g class="plain"><rect x="136" y="56" width="88" height="70" rx="10"/></g>
+<g class="green"><rect x="184" y="60" width="36" height="22" rx="7.33333"/></g>
+<g class="violet"><rect x="256" y="104" width="92" height="26" rx="8.66667"/></g>
+<text x="58" y="158" text-anchor="middle" class="label">moved a little,</text>
+<text x="58" y="177" text-anchor="middle" class="label">place stays</text>
+<text x="180" y="158" text-anchor="middle" class="label">pinned to</text>
+<text x="180" y="177" text-anchor="middle" class="label">its parent</text>
+<text x="302" y="158" text-anchor="middle" class="label">pinned to</text>
+<text x="302" y="177" text-anchor="middle" class="label">the window</text>
+</svg>

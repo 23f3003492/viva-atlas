@@ -1,0 +1,10 @@
+<svg viewBox="0 0 360 188" role="img" aria-label="After a jump the average with n = 3 follows quickly, with n = 19 slowly">
+<g class="axis"><path d="M14 14V142H346"/></g>
+<g class="dots plain"><circle cx="14" cy="94.6" r="3.2"/><circle cx="28.4" cy="125.5" r="3.2"/><circle cx="42.9" cy="105.5" r="3.2"/><circle cx="57.3" cy="112.1" r="3.2"/><circle cx="71.7" cy="111.4" r="3.2"/><circle cx="86.2" cy="109.8" r="3.2"/><circle cx="100.6" cy="121.9" r="3.2"/><circle cx="115" cy="109.9" r="3.2"/><circle cx="129.5" cy="46.8" r="3.2"/><circle cx="143.9" cy="18.6" r="3.2"/><circle cx="158.3" cy="39.4" r="3.2"/><circle cx="172.8" cy="43.3" r="3.2"/><circle cx="187.2" cy="42.8" r="3.2"/><circle cx="201.7" cy="45.4" r="3.2"/><circle cx="216.1" cy="48.1" r="3.2"/><circle cx="230.5" cy="43.6" r="3.2"/><circle cx="245" cy="37.7" r="3.2"/><circle cx="259.4" cy="42.6" r="3.2"/><circle cx="273.8" cy="34.5" r="3.2"/><circle cx="288.3" cy="42.3" r="3.2"/><circle cx="302.7" cy="40.8" r="3.2"/><circle cx="317.1" cy="30.5" r="3.2"/><circle cx="331.6" cy="37.3" r="3.2"/><circle cx="346" cy="44.4" r="3.2"/></g>
+<g class="curve green"><path d="M14 94.6L28.4 110L42.9 107.8L57.3 110L71.7 110.7L86.2 110.2L100.6 116.1L115 113L129.5 79.9L143.9 49.2L158.3 44.3L172.8 43.8L187.2 43.3L201.7 44.4L216.1 46.2L230.5 44.9L245 41.3L259.4 41.9L273.8 38.2L288.3 40.3L302.7 40.5L317.1 35.5L331.6 36.4L346 40.4"/></g>
+<g class="curve violet"><path d="M14 94.6L28.4 97.7L42.9 98.4L57.3 99.8L71.7 101L86.2 101.9L100.6 103.9L115 104.5L129.5 98.7L143.9 90.7L158.3 85.6L172.8 81.3L187.2 77.5L201.7 74.3L216.1 71.7L230.5 68.8L245 65.7L259.4 63.4L273.8 60.5L288.3 58.7L302.7 56.9L317.1 54.3L331.6 52.6L346 51.7"/></g>
+<text x="22" y="40" class="head-text green">n = 3: quick</text>
+<text x="214" y="122" class="head-text violet">n = 19: slow</text>
+<text x="180.0" y="160" text-anchor="middle" class="small">days</text>
+<text x="180" y="183" text-anchor="middle" class="note">dots: real sales, which jump on day 8</text>
+</svg>

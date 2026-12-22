@@ -1,0 +1,19 @@
+<svg viewBox="0 0 360 246" role="img" aria-label="The browser turns HTML into a tree: html, head and body, and inside body a heading and a list">
+<g class="plain"><rect x="135" y="6" width="90" height="32" rx="10"/><text class="name" x="180" y="27">html</text></g>
+<g class="plain"><rect x="30" y="72" width="90" height="32" rx="10"/><text class="name" x="75" y="93">head</text></g>
+<g class="blue"><rect x="200" y="72" width="90" height="32" rx="10"/><text class="name" x="245" y="93">body</text></g>
+<g class="plain"><rect x="30" y="138" width="90" height="32" rx="10"/><text class="name" x="75" y="159">title</text></g>
+<g class="blue"><rect x="150" y="138" width="80" height="32" rx="10"/><text class="name" x="190" y="159">h1</text></g>
+<g class="blue"><rect x="262" y="138" width="80" height="32" rx="10"/><text class="name" x="302" y="159">ul</text></g>
+<g class="green"><rect x="218" y="204" width="62" height="32" rx="10"/><text class="name" x="249" y="225">li</text></g>
+<g class="green"><rect x="290" y="204" width="62" height="32" rx="10"/><text class="name" x="321" y="225">li</text></g>
+<g class="arrows "><path d="M180 38L75 70"/></g>
+<g class="arrows "><path d="M180 38L245 70"/></g>
+<g class="arrows "><path d="M75 104L75 136"/></g>
+<g class="arrows "><path d="M245 104L190 136"/></g>
+<g class="arrows "><path d="M245 104L302 136"/></g>
+<g class="arrows "><path d="M302 170L249 202"/></g>
+<g class="arrows "><path d="M302 170L321 202"/></g>
+<text x="4" y="214" class="label">JavaScript changes</text>
+<text x="4" y="233" class="label">this tree</text>
+</svg>

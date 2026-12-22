@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 196" role="img" aria-label="The distances from the mean 6 are 2, 0 and 2. Their squares are 4, 0 and 4">
+<g class="curve plain"><path d="M20 100H340"/></g>
+<g class="dots blue"><circle cx="80" cy="100" r="6"/></g>
+<text x="80" y="124" text-anchor="middle" class="head-text">4</text>
+<g class="dots blue"><circle cx="180" cy="100" r="6"/></g>
+<text x="180" y="124" text-anchor="middle" class="head-text">6</text>
+<g class="dots blue"><circle cx="280" cy="100" r="6"/></g>
+<text x="280" y="124" text-anchor="middle" class="head-text">8</text>
+<g class="violet"><rect x="80" y="20" width="100" height="74" rx="10"/><text class="name" x="130" y="54">2 × 2</text><text class="sub" x="130" y="73">= 4</text></g>
+<g class="violet"><rect x="180" y="20" width="100" height="74" rx="10"/><text class="name" x="230" y="54">2 × 2</text><text class="sub" x="230" y="73">= 4</text></g>
+<text x="180" y="142" text-anchor="middle" class="small">mean</text>
+<text x="180" y="168" text-anchor="middle" class="head-text violet">variance = (4 + 0 + 4) / 3 = 2.67</text>
+<text x="180" y="190" text-anchor="middle" class="small">root of it = 1.63, the standard deviation</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg viewBox="0 0 360 184" role="img" aria-label="The sigmoid turns any number into a value between 0 and 1. At 0 it gives 0.5">
+<g class="axis"><path d="M30 14V140H340"/></g>
+<g class="axis"><path stroke-dasharray="4 4" d="M30 78.2H340"/></g>
+<g class="curve blue"><path d="M30 139.7L34.3 139.6L38.6 139.6L42.9 139.5L47.2 139.4L51.5 139.3L55.8 139.2L60.1 139L64.4 138.8L68.8 138.6L73.1 138.4L77.4 138.1L81.7 137.8L86 137.4L90.3 136.9L94.6 136.4L98.9 135.7L103.2 135L107.5 134.1L111.8 133.1L116.1 132L120.4 130.6L124.7 129.1L129 127.3L133.3 125.3L137.6 123L141.9 120.4L146.2 117.5L150.6 114.2L154.9 110.7L159.2 106.8L163.5 102.6L167.8 98.1L172.1 93.4L176.4 88.4L180.7 83.4L185 78.2L189.3 73.1L193.6 68L197.9 63.1L202.2 58.4L206.5 53.9L210.8 49.7L215.1 45.8L219.4 42.2L223.8 39L228.1 36.1L232.4 33.5L236.7 31.2L241 29.2L245.3 27.4L249.6 25.8L253.9 24.5L258.2 23.3L262.5 22.3L266.8 21.5L271.1 20.7L275.4 20.1L279.7 19.5L284 19.1L288.3 18.7L292.6 18.4L296.9 18.1L301.2 17.8L305.6 17.6L309.9 17.4L314.2 17.3L318.5 17.2L322.8 17.1L327.1 17L331.4 16.9L335.7 16.8L340 16.8"/></g>
+<g class="dots red"><circle cx="185" cy="78.2" r="5"/></g>
+<text x="24" y="24" text-anchor="end" class="small">1</text>
+<text x="24" y="82.2" text-anchor="end" class="small">0.5</text>
+<text x="24" y="140" text-anchor="end" class="small">0</text>
+<text x="185" y="158" text-anchor="middle" class="small">0</text>
+<text x="84" y="118" text-anchor="middle" class="label">surely no</text>
+<text x="290" y="40" text-anchor="middle" class="label">surely yes</text>
+<text x="185" y="178" text-anchor="middle" class="note">sum of all points</text>
+</svg>

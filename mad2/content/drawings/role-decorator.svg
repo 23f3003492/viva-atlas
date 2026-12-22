@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 236" role="img" aria-label="The layers around a route: the token check, the role check, and then the route">
+<defs><marker id="role-decorator-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="plain"><rect x="110" y="6" width="140" height="34" rx="10"/><text class="name" x="180" y="28">Request</text></g>
+<g class="arrows " marker-end="url(#role-decorator-head)"><path d="M180 42L180 58"/></g>
+<g class="blue"><rect x="60" y="62" width="240" height="38" rx="10"/><text class="name" x="180" y="86">Token valid?</text></g>
+<g class="arrows " marker-end="url(#role-decorator-head)"><path d="M150 102L150 118"/></g>
+<g class="arrows " marker-end="url(#role-decorator-head)"><path d="M304 81L328 81"/></g>
+<text x="334" y="86" class="small red">401</text>
+<g class="violet"><rect x="60" y="122" width="240" height="38" rx="10"/><text class="name" x="180" y="146">Role allowed?</text></g>
+<g class="arrows " marker-end="url(#role-decorator-head)"><path d="M150 162L150 178"/></g>
+<g class="arrows " marker-end="url(#role-decorator-head)"><path d="M304 141L328 141"/></g>
+<text x="334" y="146" class="small red">403</text>
+<g class="green"><rect x="60" y="182" width="240" height="38" rx="10"/><text class="name" x="180" y="206">your route</text></g>
+</svg>

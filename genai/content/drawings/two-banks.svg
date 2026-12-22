@@ -1,0 +1,16 @@
+<svg viewBox="0 0 360 200" role="img" aria-label="Word2Vec gives bank one vector. BERT gives a different one next to river and next to money">
+<defs><marker id="two-banks-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="18" class="head-text red">Word2Vec: one vector</text>
+<text x="4" y="48" class="label">river bank</text>
+<text x="4" y="74" class="label">money in the bank</text>
+<g class="arrows " marker-end="url(#two-banks-head)"><path d="M140 44L214 56"/></g>
+<g class="arrows " marker-end="url(#two-banks-head)"><path d="M140 70L214 60"/></g>
+<g class="red"><rect x="220" y="42" width="130" height="32" rx="10"/><text class="name" x="285" y="63">bank</text></g>
+<text x="4" y="120" class="head-text green">BERT: depends on the sentence</text>
+<text x="4" y="150" class="label">river bank</text>
+<text x="4" y="184" class="label">money in the bank</text>
+<g class="arrows " marker-end="url(#two-banks-head)"><path d="M140 146L214 146"/></g>
+<g class="arrows " marker-end="url(#two-banks-head)"><path d="M140 180L214 180"/></g>
+<g class="blue"><rect x="220" y="132" width="130" height="28" rx="9.33333"/><text class="name" x="285" y="151">bank (water)</text></g>
+<g class="green"><rect x="220" y="166" width="130" height="28" rx="9.33333"/><text class="name" x="285" y="185">bank (money)</text></g>
+</svg>

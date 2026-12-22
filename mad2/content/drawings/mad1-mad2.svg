@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 224" role="img" aria-label="In MAD1 the server sends a finished page. In MAD2 it sends JSON, and Vue builds the page">
+<defs><marker id="mad1-mad2-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="18" class="head-text green">MAD1: the server builds the page</text>
+<g class="green"><rect x="4" y="30" width="140" height="52" rx="10"/><text class="name" x="74" y="53">Flask + Jinja</text><text class="sub" x="74" y="72">data + HTML</text></g>
+<g class="arrows " marker-end="url(#mad1-mad2-head)"><path d="M148 56L222 56"/></g>
+<text x="185" y="46" text-anchor="middle" class="label">page</text>
+<g class="plain"><rect x="228" y="30" width="128" height="52" rx="10"/><text class="name" x="292" y="53">Browser</text><text class="sub" x="292" y="72">shows it</text></g>
+<text x="4" y="124" class="head-text blue">MAD2: the browser builds the page</text>
+<g class="green"><rect x="4" y="136" width="140" height="52" rx="10"/><text class="name" x="74" y="159">Flask</text><text class="sub" x="74" y="178">only data</text></g>
+<g class="arrows " marker-end="url(#mad1-mad2-head)"><path d="M148 162L222 162"/></g>
+<text x="185" y="152" text-anchor="middle" class="label">JSON</text>
+<g class="blue"><rect x="228" y="136" width="128" height="52" rx="10"/><text class="name" x="292" y="159">Vue</text><text class="sub" x="292" y="178">data + HTML</text></g>
+<text x="180" y="214" text-anchor="middle" class="note">So MAD2 needs an API and a token</text>
+</svg>

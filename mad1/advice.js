@@ -1,0 +1,95 @@
+// Checklist and advice. Edit freely: `text` shows as code; links are [name, chapter key].
+window.VIVA_ADVICE = {
+  lead: {
+    title: 'Know your own code, line by line',
+    text: 'This matters more than anything else. Examiners open a file, point at a line and ask why it is there. They are checking that you wrote it.',
+    test: 'Open `models.py` or your routes file, pick any line, and say what breaks if you delete it. Repeat until no line surprises you.',
+  },
+  checklist: [
+    { title: 'The day before', items: [
+      ['Run the submitted zip', 'Download it from the portal and run that copy, not your working folder. This is where missing files and wrong paths show up.'],
+      ['Practise the start twice', 'Extract, activate the environment, run the app. You get 10 minutes for this in the viva.'],
+      ['Install every package', 'The official rule is that nothing is installed during the viva. Some examiners do wait for it, but don\'t count on that.'],
+      ['Delete the database once and restart', 'The tables and the admin must come back by themselves. Examiners try this.'],
+      ['Save your commands in a text file', 'Activate, install, run. Copying is safer than typing under pressure.'],
+      ['Check the checksum', 'Use the file from the portal. Zipping your folder again gives a different value.'],
+      ['Click through every feature', 'Register, log in and complete the main action as each role.'],
+      ['Add sample data', 'Empty tables make a weak demo.'],
+    ], links: [['Viva day', 'c24']] },
+    { title: 'Just before you join', items: [
+      ['Keep your ID card ready', 'It is the first thing they ask for.'],
+      ['Open GitHub', 'Log in and open the collaborators page.'],
+      ['Test mic, camera and screen sharing', 'Share your entire screen, not one window.'],
+      ['Plug in the laptop', 'Some laptops slow down on battery.'],
+      ['Have a second connection ready', 'A phone hotspot is enough.'],
+      ['Open an empty Notepad', 'You will probably write code there. On a Mac, use TextEdit in plain text mode.'],
+      ['Close other tabs and notifications', 'Your whole screen will be visible.'],
+      ['Join early', 'Some examiners arrive before time. Others come 10 to 15 minutes late, so wait calmly.'],
+    ] },
+  ],
+  sections: [
+    { title: 'What to expect', type: 'table', items: [
+      ['The start', 'ID card, GitHub collaborators, download from the portal, run. Almost always in this order.'],
+      ['The demo', 'Often 15 to 20 minutes. The examiner may give the orders: create this, approve that, now book a place.'],
+      ['Level 1', 'Mostly 25 to 60 minutes. Basic theory, then one or two small tasks, often in an empty Notepad.'],
+      ['Level 2', 'Mostly 35 to 65 minutes. More of your own code, and changes in the running project.'],
+      ['The models file', 'Many examiners open it. Know every column, `nullable`, `cascade`, `lazy` and each relationship.'],
+    ], links: [['SQLAlchemy', 'c13'], ['Relationships', 'c14'], ['Dates, mails and rules', 'info']] },
+    { title: 'Know these best', type: 'list', items: [
+      ['Your models and tables', 'Every column, every key, and why it is there.'],
+      ['Authentication and authorization', 'Be ready to show both in your code.'],
+      ['Jinja: what it is, and write an if or a loop', 'Practise both without looking.'],
+      ['ORM', 'Say which one you used, and why.'],
+      ['A route that lists records', 'All items, only the open ones, or those of one parent.'],
+      ['The login route, line by line', 'Know the registration route equally well.'],
+      ['MVC in your own project', 'Name the file for each part.'],
+      ['Cascade and delete-orphan', 'Examiners point at the line and ask what it does.'],
+    ], links: [['Login and roles', 'c15'], ['Live queries', 'c21']] },
+    { title: 'During the demo', type: 'list', items: [
+      ['Follow one story', 'Admin creates something, a user acts on it, and the admin sees the result. This is easier to follow than page after page.'],
+      ['Go slowly and explain', 'A clear demo often answers questions before they are asked.'],
+      ['Point out the rules you built', 'Show a duplicate, a blocked user or an invalid entry being refused. Examiners often ask for these anyway.'],
+      ['Say when something is missing', 'Explain how you would build it. Don\'t pretend to search for it.'],
+    ], links: [['Demonstrate your project', 'c19']] },
+    { title: 'Practise writing these without help', type: 'chips', note: 'Live coding is the hardest part. Practise in Notepad, with no autocomplete.', items: [
+      'Hello World from an empty file', 'A static and a dynamic route', 'A page that finds a user by email', 'Login and register routes', 'A form that posts to a route', 'A table filled with a Jinja loop', 'Create, read, update, delete', 'A filtered SQLAlchemy query', 'A list of fully booked items', 'A list of blocked users', 'Adding a column and showing it', 'Button colour and navbar changes',
+    ], links: [['Flask and templates', 'c20'], ['Database queries', 'c21'], ['Look and layout', 'c22'], ['Fields and rules', 'c23']] },
+    { title: 'While you code', type: 'list', items: [
+      ['Say the logic first', 'Explain your plan, then type. A right approach counts more than perfect syntax.'],
+      ['Keep talking', 'Silence looks like being stuck.'],
+      ['Ask for a hint', 'Many examiners give one, and some let you look at a similar route in your project.'],
+      ['Say when you are done', 'Quiet examiners may not notice that you have finished.'],
+    ] },
+    { title: 'Theory to be sure of', type: 'chips', items: [
+      'GET and POST', 'MVC in your project', 'ORM', 'Primary and foreign keys', 'Relationships and backref', 'Cascade', 'Sessions', 'Authentication and authorization', 'Decorators', 'Jinja', 'REST', 'Types of CSS',
+    ], note: 'If you can\'t define a term, give an example from your app. Avoid words you can\'t explain, because the next question will be about them.' },
+    { title: 'If this happens', type: 'table', items: [
+      ['You don\'t know the answer', 'Say so and move on. Many examiners simply change the question, while a wrong guess leads to more of them.'],
+      ['The examiner says nothing', 'Carry on. Many are silent throughout, and it doesn\'t mean you are failing.'],
+      ['"Are you sure?"', 'Think once more, then give your reason. It is often a test of confidence, not a correction.'],
+      ['The app won\'t start', 'Stay calm and read the error aloud. Most examiners wait while you fix it.'],
+      ['Your internet drops', 'Join again with the same link, and go on where you stopped.'],
+      ['Something crashes in the demo', 'Read the error aloud and say what it means. Don\'t hide a bug you already know about.'],
+      ['You are told that the code isn\'t yours', 'Offer to explain or change any part of it. That is the only proof that counts.'],
+      ['You forgot your table\'s syntax', 'Ask whether you may look at your models. Many allow it, and others give you a different question.'],
+      ['You are asked about AI', 'Tell the truth and offer to explain that part. They will test your understanding either way.'],
+      ['The examiner sounds strict', 'Stay polite and calm. A strict voice says nothing about your marks.'],
+    ] },
+    { title: 'It can go either way', type: 'compare', items: [
+      ['Are known questions enough?', 'The basics come up in every viva.', 'The follow-ups depend on your code.', 'Learn the ideas, not the answers.'],
+      ['Theory or code?', 'It can be almost all theory.', 'It can also be only code and changes.', 'Prepare both. You can\'t predict which one you get.'],
+      ['Does the code have to run?', 'It may stay in Notepad, where only the logic counts.', 'You may also have to add it to the project until it works.', 'Practise both: writing on paper, and fixing your own errors.'],
+      ['Is a long demo better?', 'It leaves less time for questions.', 'It may be cut short or skipped.', 'Be thorough, but be ready to jump to any feature.'],
+    ] },
+    { title: 'Advice to ignore', type: 'avoid', items: [
+      ['"Bluff if you don\'t know"', 'Examiners follow up on everything you say.'],
+      ['"Level 1 has no code changes"', 'Small changes can come in Level 1 too.'],
+      ['"Remove your comments so it doesn\'t look like AI"', 'It hides nothing. If you can\'t explain the code, one small change shows it.'],
+      ['"I didn\'t write the frontend, so they can\'t ask"', 'They do ask. Forms, tables and button colours are among the most common tasks.'],
+    ] },
+    { title: 'Before you leave the call', type: 'list', items: [
+      ['Ask for feedback', 'After Level 1, it often tells you what to study for Level 2.'],
+      ['Write down the questions', 'You will forget them within an hour.'],
+    ] },
+  ],
+};

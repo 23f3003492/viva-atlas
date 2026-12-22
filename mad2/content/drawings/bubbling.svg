@@ -1,0 +1,12 @@
+<svg viewBox="0 0 360 190" role="img" aria-label="A click on the button also reaches the card and the page around it">
+<defs><marker id="bubbling-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="plain"><rect x="4" y="6" width="220" height="176" rx="10"/></g>
+<g class="violet"><rect x="26" y="40" width="176" height="118" rx="10"/></g>
+<g class="blue"><rect x="52" y="78" width="124" height="44" rx="10"/><text class="name" x="114" y="105">Button</text></g>
+<text x="16" y="28" class="label">Page</text>
+<text x="38" y="62" class="label">Card</text>
+<g class="arrows " marker-end="url(#bubbling-head)"><path d="M250 150L250 40"/></g>
+<text x="262" y="150" class="label"><tspan>1</tspan> button</text>
+<text x="262" y="104" class="label"><tspan>2</tspan> card</text>
+<text x="262" y="58" class="label"><tspan>3</tspan> page</text>
+</svg>

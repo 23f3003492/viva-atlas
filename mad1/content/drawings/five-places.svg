@@ -1,0 +1,17 @@
+<svg viewBox="0 0 360 262" role="img" aria-label="A new field passes through model, database, form, route and page">
+<defs><marker id="five-places-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="green"><rect x="4" y="6" width="104" height="38" rx="10"/><text class="name" x="56" y="30">Model</text></g>
+<text x="120" y="30" class="code-label">phone = db.Column(...)</text>
+<g class="arrows " marker-end="url(#five-places-head)"><path d="M56 45L56 55"/></g>
+<g class="green"><rect x="4" y="57" width="104" height="38" rx="10"/><text class="name" x="56" y="81">Database</text></g>
+<text x="120" y="81" class="label">the table gets the column</text>
+<g class="arrows " marker-end="url(#five-places-head)"><path d="M56 96L56 106"/></g>
+<g class="blue"><rect x="4" y="108" width="104" height="38" rx="10"/><text class="name" x="56" y="132">Form</text></g>
+<text x="120" y="132" class="code-label">&lt;input name=&quot;phone&quot;&gt;</text>
+<g class="arrows " marker-end="url(#five-places-head)"><path d="M56 147L56 157"/></g>
+<g class="violet"><rect x="4" y="159" width="104" height="38" rx="10"/><text class="name" x="56" y="183">Route</text></g>
+<text x="120" y="183" class="code-label">request.form.get(&quot;phone&quot;)</text>
+<g class="arrows " marker-end="url(#five-places-head)"><path d="M56 198L56 208"/></g>
+<g class="blue"><rect x="4" y="210" width="104" height="38" rx="10"/><text class="name" x="56" y="234">Page</text></g>
+<text x="120" y="234" class="code-label">{{ user.phone }}</text>
+</svg>

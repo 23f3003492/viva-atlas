@@ -1,0 +1,8 @@
+<svg viewBox="0 0 360 186" role="img" aria-label="Digits data: 21 of 64 components hold 90 percent of the spread">
+<g class="axis"><path d="M34 14V146H340"/></g>
+<g class="curve blue"><path d="M34 126.7L38.9 109.1L43.7 93.8L48.6 83L53.4 75.5L58.3 69.1L63.1 63.5L68 58.8L72.9 54.4L77.7 50.5L82.6 47.4L87.4 44.5L92.3 42.1L97.1 39.8L102 37.9L106.9 36.1L111.7 34.4L116.6 32.8L121.4 31.4L126.3 30.3L131.1 29.1L136 28.1L140.9 27.1L145.7 26.2L150.6 25.3L155.4 24.5L160.3 23.7L165.1 23.1L170 22.4L174.9 21.9L179.7 21.4L184.6 20.9L189.4 20.5L194.3 20.1L199.1 19.7L204 19.3L208.9 19L213.7 18.7L218.6 18.4L223.4 18.1L228.3 17.9L233.1 17.7L238 17.5L242.9 17.3L247.7 17.1L252.6 17L257.4 16.9L262.3 16.8L267.1 16.7L272 16.6L276.9 16.6L281.7 16.6L286.6 16.6L291.4 16.6L296.3 16.6L301.1 16.6L306 16.6L310.9 16.6L315.7 16.6L320.6 16.6L325.4 16.6L330.3 16.6L335.1 16.6L340 16.6"/></g>
+<g class="curve dashed red"><path d="M34 29.5H131.1V146"/></g>
+<text x="28" y="33.5" text-anchor="end" class="small">90%</text>
+<text x="137.1" y="138" class="head-text red">21 of 64 columns</text>
+<text x="187" y="166" text-anchor="middle" class="small">number of components (digits data)</text>
+</svg>

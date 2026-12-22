@@ -1,0 +1,38 @@
+<svg viewBox="0 0 360 336" role="img" aria-label="An inner join drops users without a booking. A left join keeps them with NULL">
+<text x="4" y="20" class="head-text blue">users</text>
+<g class="blue"><rect x="4" y="28" width="110" height="25" rx="5"/></g>
+<text x="12" y="45" class="cell-head">id</text>
+<text x="46" y="45" class="cell-head">name</text>
+<text x="12" y="70" class="cell">1</text>
+<text x="46" y="70" class="cell">Asha</text>
+<text x="12" y="95" class="cell">2</text>
+<text x="46" y="95" class="cell">Ravi</text>
+<rect class="outline" x="4" y="28" width="110" height="75" rx="5"/>
+<text x="196" y="20" class="head-text violet">bookings</text>
+<g class="violet"><rect x="196" y="28" width="160" height="25" rx="5"/></g>
+<text x="204" y="45" class="cell-head">user_id</text>
+<text x="274" y="45" class="cell-head">item</text>
+<text x="204" y="70" class="cell">1</text>
+<text x="274" y="70" class="cell">Yoga</text>
+<rect class="outline" x="196" y="28" width="160" height="50" rx="5"/>
+<text x="4" y="148" class="head-text green">INNER JOIN</text>
+<g class="green"><rect x="4" y="156" width="180" height="25" rx="5"/></g>
+<text x="12" y="173" class="cell-head">name</text>
+<text x="102" y="173" class="cell-head">item</text>
+<text x="12" y="198" class="cell">Asha</text>
+<text x="102" y="198" class="cell">Yoga</text>
+<rect class="outline" x="4" y="156" width="180" height="50" rx="5"/>
+<text x="200" y="178" class="label">Ravi has no booking,</text>
+<text x="200" y="197" class="label">so he is left out</text>
+<text x="4" y="244" class="head-text green">LEFT JOIN</text>
+<g class="green"><rect x="4" y="252" width="180" height="25" rx="5"/></g>
+<text x="12" y="269" class="cell-head">name</text>
+<text x="102" y="269" class="cell-head">item</text>
+<text x="12" y="294" class="cell">Asha</text>
+<text x="102" y="294" class="cell">Yoga</text>
+<g class="violet"><rect class="mark" x="4" y="302" width="180" height="25" rx="5"/></g>
+<text x="12" y="319" class="cell">Ravi</text>
+<text x="102" y="319" class="cell">NULL</text>
+<rect class="outline" x="4" y="252" width="180" height="75" rx="5"/>
+<text x="200" y="286" class="label">every user stays</text>
+</svg>

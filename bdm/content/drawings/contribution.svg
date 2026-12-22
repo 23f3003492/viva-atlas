@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 184" role="img" aria-label="A cake is sold for 50 and costs 30. The 20 left first pay the fixed costs, then become profit">
+<defs><marker id="contribution-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="plain"><rect x="4" y="30" width="210" height="40" rx="2"/></g>
+<g class="green"><rect x="214" y="30" width="140" height="40" rx="2"/></g>
+<text x="109" y="55" text-anchor="middle" class="label">costs of this cake: 30</text>
+<text x="284" y="55" text-anchor="middle" class="head-text">20</text>
+<text x="4" y="20" class="head-text">price: 50</text>
+<text x="354" y="20" text-anchor="end" class="head-text green">contribution</text>
+<g class="arrows " marker-end="url(#contribution-head)"><path d="M284 72L284 84L90 84L90 104"/></g>
+<g class="arrows " marker-end="url(#contribution-head)"><path d="M284 84L284 104"/></g>
+<g class="red"><rect x="10" y="108" width="160" height="44" rx="10"/><text class="name" x="90" y="127">Rent and wages</text><text class="sub" x="90" y="146">first</text></g>
+<g class="green"><rect x="204" y="108" width="150" height="44" rx="10"/><text class="name" x="279" y="127">Profit</text><text class="sub" x="279" y="146">afterwards</text></g>
+<text x="4" y="178" class="note">each cake helps with 20 rupees</text>
+</svg>

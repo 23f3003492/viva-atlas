@@ -1,0 +1,7 @@
+<svg viewBox="0 0 360 200" role="img" aria-label="The curve of x squared. At x = 3 the tangent has the slope 6">
+<g class="arrows"><path d="M20 180H240M30 190V10"/></g><g class="arrows blue"><path class="bold" d="M30 180Q120 180 200 20"/></g><g class="arrows red"><path class="bold" d="M112 156 208 40"/></g><g class="red"><circle cx="160" cy="98" r="5"/></g>
+<text x="250" y="40" class="head-text blue">x²</text>
+<text x="212" y="100" class="head-text red">slope at x = 3</text>
+<text x="212" y="121" class="label">2 · 3 = 6</text>
+<text x="212" y="160" class="label">how steep it is</text>
+</svg>

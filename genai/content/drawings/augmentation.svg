@@ -1,0 +1,13 @@
+<svg viewBox="0 0 360 146" role="img" aria-label="The same picture mirrored, turned, cropped and brighter. The label stays the same">
+<svg x="6" y="14" width="62" height="62" viewBox="0 0 60 60"><g class="blue"><rect x="0" y="0" width="60" height="60" style="fill-opacity:0.16"/></g><g class="red"><g transform=""><path d="M14 48V30l12-12 12 12v18zM38 48h10V22h-6" stroke-linejoin="round"/></g></g></svg>
+<text x="37" y="96" text-anchor="middle" class="small">original</text>
+<svg x="77" y="14" width="62" height="62" viewBox="0 0 60 60"><g class="blue"><rect x="0" y="0" width="60" height="60" style="fill-opacity:0.16"/></g><g class="red"><g transform="matrix(-1 0 0 1 60 0)"><path d="M14 48V30l12-12 12 12v18zM38 48h10V22h-6" stroke-linejoin="round"/></g></g></svg>
+<text x="108" y="96" text-anchor="middle" class="small">mirrored</text>
+<svg x="148" y="14" width="62" height="62" viewBox="0 0 60 60"><g class="blue"><rect x="0" y="0" width="60" height="60" style="fill-opacity:0.16"/></g><g class="red"><g transform="rotate(14 30 30)"><path d="M14 48V30l12-12 12 12v18zM38 48h10V22h-6" stroke-linejoin="round"/></g></g></svg>
+<text x="179" y="96" text-anchor="middle" class="small">turned</text>
+<svg x="219" y="14" width="62" height="62" viewBox="0 0 60 60"><g class="blue"><rect x="0" y="0" width="60" height="60" style="fill-opacity:0.16"/></g><g class="red"><g transform="translate(-14 -10) scale(1.4)"><path d="M14 48V30l12-12 12 12v18zM38 48h10V22h-6" stroke-linejoin="round"/></g></g></svg>
+<text x="250" y="96" text-anchor="middle" class="small">cropped</text>
+<svg x="290" y="14" width="62" height="62" viewBox="0 0 60 60"><g class="blue"><rect x="0" y="0" width="60" height="60" style="fill-opacity:0.5"/></g><g class="red"><g transform=""><path d="M14 48V30l12-12 12 12v18zM38 48h10V22h-6" stroke-linejoin="round"/></g></g></svg>
+<text x="321" y="96" text-anchor="middle" class="small">brighter</text>
+<text x="180" y="130" class="head-text green mid">always: house</text>
+</svg>

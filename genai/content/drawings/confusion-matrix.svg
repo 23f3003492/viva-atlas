@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 210" role="img" aria-label="Rows are the real classes, columns the predictions. The diagonal is right">
+<text x="228" y="18" text-anchor="middle" class="label">the model says</text>
+<text x="166" y="40" text-anchor="middle" class="head-text">yes</text>
+<text x="290" y="40" text-anchor="middle" class="head-text">no</text>
+<text x="4" y="84" class="label">really</text>
+<text x="4" y="104" class="head-text">yes</text>
+<text x="4" y="154" class="label">really</text>
+<text x="4" y="174" class="head-text">no</text>
+<g class="green"><rect x="106" y="50" width="120" height="64" rx="10"/><text class="name" x="166" y="79">TP  40</text><text class="sub" x="166" y="98">found</text></g>
+<g class="red"><rect x="232" y="50" width="120" height="64" rx="10"/><text class="name" x="292" y="79">FN  10</text><text class="sub" x="292" y="98">missed</text></g>
+<g class="red"><rect x="106" y="120" width="120" height="64" rx="10"/><text class="name" x="166" y="149">FP  20</text><text class="sub" x="166" y="168">false alarm</text></g>
+<g class="green"><rect x="232" y="120" width="120" height="64" rx="10"/><text class="name" x="292" y="149">TN  130</text><text class="sub" x="292" y="168">rightly no</text></g>
+<text x="180" y="204" text-anchor="middle" class="note">green diagonal: right</text>
+</svg>

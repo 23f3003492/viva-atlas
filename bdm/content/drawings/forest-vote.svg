@@ -1,0 +1,16 @@
+<svg viewBox="0 0 360 200" role="img" aria-label="Each tree sees other rows and features. Two of three say expensive, so the forest says expensive">
+<defs><marker id="forest-vote-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="6" width="108" height="44" rx="10"/><text class="name" x="58" y="25">Tree 1</text><text class="sub" x="58" y="44">rows 1,1,4</text></g>
+<g class="arrows " marker-end="url(#forest-vote-head)"><path d="M58 54L58 74"/></g>
+<g class="red"><rect x="4" y="78" width="108" height="34" rx="10"/><text class="name" x="58" y="100">expensive</text></g>
+<g class="arrows " marker-end="url(#forest-vote-head)"><path d="M58 116L146 144"/></g>
+<g class="blue"><rect x="126" y="6" width="108" height="44" rx="10"/><text class="name" x="180" y="25">Tree 2</text><text class="sub" x="180" y="44">rows 2,3,3</text></g>
+<g class="arrows " marker-end="url(#forest-vote-head)"><path d="M180 54L180 74"/></g>
+<g class="green"><rect x="126" y="78" width="108" height="34" rx="10"/><text class="name" x="180" y="100">cheap</text></g>
+<g class="arrows " marker-end="url(#forest-vote-head)"><path d="M180 116L180 144"/></g>
+<g class="blue"><rect x="248" y="6" width="108" height="44" rx="10"/><text class="name" x="302" y="25">Tree 3</text><text class="sub" x="302" y="44">rows 1,2,4</text></g>
+<g class="arrows " marker-end="url(#forest-vote-head)"><path d="M302 54L302 74"/></g>
+<g class="red"><rect x="248" y="78" width="108" height="34" rx="10"/><text class="name" x="302" y="100">expensive</text></g>
+<g class="arrows " marker-end="url(#forest-vote-head)"><path d="M302 116L214 144"/></g>
+<g class="red"><rect x="100" y="148" width="160" height="44" rx="10"/><text class="name" x="180" y="167">expensive</text><text class="sub" x="180" y="186">2 against 1</text></g>
+</svg>

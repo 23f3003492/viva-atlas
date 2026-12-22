@@ -1,0 +1,15 @@
+<svg viewBox="0 0 360 156" role="img" aria-label="Classification gives a word, detection a box, segmentation the exact pixels">
+<text x="58" y="16" text-anchor="middle" class="head-text">Classification</text>
+<g class="plain"><rect x="4" y="28" width="108" height="88" rx="10"/></g>
+<g class="plain"><path d="M30 92c-4-20 10-34 24-30 12-16 34-6 32 12 12 8 4 24-8 22z"/></g>
+<text x="58" y="138" text-anchor="middle" class="label">&quot;scratch&quot;</text>
+<text x="180" y="16" text-anchor="middle" class="head-text">Detection</text>
+<g class="plain"><rect x="126" y="28" width="108" height="88" rx="10"/></g>
+<g class="plain"><path d="M152 92c-4-20 10-34 24-30 12-16 34-6 32 12 12 8 4 24-8 22z"/></g>
+<g class="curve red"><path d="M146 46h72v52h-72z"/></g>
+<text x="180" y="138" text-anchor="middle" class="label">a box</text>
+<text x="302" y="16" text-anchor="middle" class="head-text">Segmentation</text>
+<g class="plain"><rect x="248" y="28" width="108" height="88" rx="10"/></g>
+<g class="red"><path d="M274 92c-4-20 10-34 24-30 12-16 34-6 32 12 12 8 4 24-8 22z" style="fill-opacity:.6"/></g>
+<text x="302" y="138" text-anchor="middle" class="label">every pixel</text>
+</svg>

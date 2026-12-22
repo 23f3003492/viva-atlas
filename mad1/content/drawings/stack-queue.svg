@@ -1,0 +1,17 @@
+<svg viewBox="0 0 360 210" role="img" aria-label="Stack: the last one in is the first one out. Queue: the first one in is the first one out">
+<defs><marker id="stack-queue-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="18" class="head-text blue">Stack</text>
+<g class="blue"><rect x="24" y="62" width="90" height="32" rx="10"/><text class="name" x="69" y="83">3</text></g>
+<g class="blue"><rect x="24" y="100" width="90" height="32" rx="10"/><text class="name" x="69" y="121">2</text></g>
+<g class="blue"><rect x="24" y="138" width="90" height="32" rx="10"/><text class="name" x="69" y="159">1</text></g>
+<g class="arrows " marker-end="url(#stack-queue-head)"><path d="M50 30L50 56"/></g>
+<g class="arrows " marker-end="url(#stack-queue-head)"><path d="M92 56L92 30"/></g>
+<text x="69" y="200" text-anchor="middle" class="label">last in, first out</text>
+<text x="176" y="18" class="head-text green">Queue</text>
+<g class="green"><rect x="206" y="98" width="32" height="38" rx="10"/><text class="name" x="222" y="122">3</text></g>
+<g class="green"><rect x="244" y="98" width="32" height="38" rx="10"/><text class="name" x="260" y="122">2</text></g>
+<g class="green"><rect x="282" y="98" width="32" height="38" rx="10"/><text class="name" x="298" y="122">1</text></g>
+<g class="arrows " marker-end="url(#stack-queue-head)"><path d="M176 117L200 117"/></g>
+<g class="arrows " marker-end="url(#stack-queue-head)"><path d="M320 117L346 117"/></g>
+<text x="263" y="200" text-anchor="middle" class="label">first in, first out</text>
+</svg>

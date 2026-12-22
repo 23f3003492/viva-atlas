@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 232" role="img" aria-label="base.html has the frame and an empty block. items.html fills only the block">
+<defs><marker id="template-inheritance-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="18" class="head-text blue">base.html</text>
+<rect class="group " x="4" y="28" width="150" height="150" rx="14"/>
+<g class="blue"><rect x="14" y="38" width="130" height="28" rx="9.33333"/><text class="name" x="79" y="57">navbar</text></g>
+<rect class="group" x="14" y="74" width="130" height="58" rx="8"/>
+<text x="79" y="108" text-anchor="middle" class="label">block content</text>
+<g class="blue"><rect x="14" y="140" width="130" height="28" rx="9.33333"/><text class="name" x="79" y="159">footer</text></g>
+<text x="206" y="18" class="head-text green">items.html</text>
+<g class="green"><rect x="206" y="74" width="150" height="58" rx="10"/><text class="name" x="281" y="100">the list</text><text class="sub" x="281" y="119">fills the block</text></g>
+<g class="arrows " marker-end="url(#template-inheritance-head)"><path d="M200 103L150 103"/></g>
+<text x="180" y="206" text-anchor="middle" class="label">Change base.html once,</text>
+<text x="180" y="225" text-anchor="middle" class="label">and every page changes</text>
+</svg>

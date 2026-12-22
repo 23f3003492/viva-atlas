@@ -1,0 +1,13 @@
+<svg viewBox="0 -8 360 222" role="img" aria-label="ROC curves of two models. The better one is nearer to the upper left corner">
+<g class="axis"><path d="M44 12V178H244"/></g>
+<g class="curve dashed plain"><path d="M44 178L244 13.6"/></g>
+<g class="curve green"><path d="M44 178L44 174.4L45.4 162.4L45.4 151.6L45.4 134.8L46.8 133.6L49.6 108.4L51 106L52.4 97.6L53.8 94L56.6 83.2L59.4 72.4L60.8 71.2L62.2 61.6L63.6 58L66.4 55.6L69.2 53.2L70.6 52L72 48.4L73.4 44.8L74.8 38.8L79 37.6L80.4 36.4L81.8 32.8L84.6 30.4L86 29.2L90.2 28L111.1 26.8L119.5 25.6L127.9 23.2L132.1 22L140.5 20.8L144.7 19.6L151.7 18.4L167.1 16L172.7 14.8L214.6 14.8L225.8 13.6L232.8 13.6L244 13.6"/></g>
+<g class="curve violet"><path d="M44 178L44 166L46.8 163.6L48.2 152.8L55.2 142L56.6 133.6L58 127.6L63.6 126.4L65 120.4L67.8 115.6L69.2 114.4L70.6 102.4L73.4 98.8L74.8 85.6L79 82L80.4 79.6L81.8 72.4L84.6 71.2L87.4 66.4L91.6 65.2L93 64L94.3 58L97.1 50.8L99.9 46L105.5 41.2L108.3 40L109.7 37.6L112.5 36.4L115.3 32.8L139.1 31.6L140.5 30.4L146.1 28L154.5 26.8L164.3 24.4L179.7 23.2L182.5 22L209 18.4L221.6 17.2L223 14.8L244 13.6"/></g>
+<text x="256" y="60" class="head-text green">boosting</text>
+<text x="256" y="80" class="label">AUC 0.90</text>
+<text x="256" y="110" class="head-text violet">linear</text>
+<text x="256" y="130" class="label">AUC 0.80</text>
+<text x="256" y="160" class="label">dashed: coin</text>
+<text x="144" y="196" text-anchor="middle" class="small">false alarms</text>
+<text x="48" y="8" class="small">found</text>
+</svg>

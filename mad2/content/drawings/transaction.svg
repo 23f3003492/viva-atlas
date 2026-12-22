@@ -1,0 +1,13 @@
+<svg viewBox="0 0 360 196" role="img" aria-label="Either both changes are saved, or none">
+<defs><marker id="transaction-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<rect class="group " x="4" y="6" width="352" height="86" rx="14"/>
+<text x="16" y="26" class="note">one transaction</text>
+<g class="blue"><rect x="20" y="36" width="146" height="40" rx="10"/><text class="name" x="93" y="61">save booking</text></g>
+<text x="180" y="61" text-anchor="middle" class="label">+</text>
+<g class="blue"><rect x="194" y="36" width="146" height="40" rx="10"/><text class="name" x="267" y="61">places minus 1</text></g>
+<g class="arrows " marker-end="url(#transaction-head)"><path d="M92 96L92 126"/></g>
+<g class="arrows " marker-end="url(#transaction-head)"><path d="M268 96L268 126"/></g>
+<g class="green"><rect x="20" y="130" width="146" height="36" rx="10"/><text class="name" x="93" y="153">commit: both</text></g>
+<g class="red"><rect x="194" y="130" width="146" height="36" rx="10"/><text class="name" x="267" y="153">rollback: none</text></g>
+<text x="180" y="188" text-anchor="middle" class="note">There is nothing in between</text>
+</svg>

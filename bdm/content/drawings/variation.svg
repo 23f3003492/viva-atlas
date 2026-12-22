@@ -1,0 +1,9 @@
+<svg viewBox="0 0 360 178" role="img" aria-label="The same wobble of 4 pieces is little for milk and a lot for cake">
+<text x="4" y="20" class="head-text green">Milk: 4 of 100 = 4%</text>
+<g class="green"><rect x="4" y="28" width="320" height="28" rx="2"/></g>
+<g class="curve plain"><path d="M311.2 42H336.8M336.8 34V50M311.2 34V50"/></g>
+<text x="4" y="98" class="head-text red">Cake: 4.3 of 4 = 108%</text>
+<g class="red"><rect x="4" y="106" width="12.8" height="28" rx="2"/></g>
+<g class="curve plain"><path d="M4.0 120H30.6M30.6 112V128"/></g>
+<text x="4" y="172" class="note">bar: mean, line: standard deviation</text>
+</svg>

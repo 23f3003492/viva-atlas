@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 150" role="img" aria-label="Sugar: 70 kg for a week plus 15 reserve minus 20 in stock is 65 kg">
+<g class="blue"><rect x="4" y="28" width="252" height="36" rx="2"/></g>
+<g class="violet"><rect x="256" y="28" width="54" height="36" rx="2"/></g>
+<g class="plain"><rect x="4" y="82" width="72" height="30" rx="2"/></g>
+<g class="green"><rect x="76" y="82" width="234" height="30" rx="2"/></g>
+<text x="4" y="20" class="small">7 days × 10 kg</text>
+<text x="130" y="51" text-anchor="middle" class="head-text">70</text>
+<text x="284" y="51" text-anchor="middle" class="head-text">15</text>
+<text x="310" y="20" text-anchor="end" class="small">reserve</text>
+<text x="40" y="102" text-anchor="middle" class="head-text">20</text>
+<text x="193" y="102" text-anchor="middle" class="head-text">order 65 kg</text>
+<text x="4" y="130" class="small">still there</text>
+<text x="180" y="148" text-anchor="middle" class="head-text">70 + 15 − 20 = 65</text>
+</svg>

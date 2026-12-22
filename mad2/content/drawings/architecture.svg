@@ -1,0 +1,16 @@
+<svg viewBox="0 0 360 314" role="img" aria-label="Vue talks to Flask. Flask uses SQLite and Redis. The Celery worker takes jobs from Redis">
+<defs><marker id="architecture-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="90" y="6" width="180" height="48" rx="10"/><text class="name" x="180" y="27">Vue</text><text class="sub" x="180" y="46">shows, in the browser</text></g>
+<g class="arrows " marker-end="url(#architecture-head)"><path d="M160 58L160 100"/></g>
+<g class="arrows " marker-end="url(#architecture-head)"><path d="M200 100L200 58"/></g>
+<text x="150" y="84" text-anchor="end" class="label">request</text>
+<text x="210" y="84" class="label">JSON</text>
+<g class="green"><rect x="90" y="106" width="180" height="48" rx="10"/><text class="name" x="180" y="127">Flask</text><text class="sub" x="180" y="146">decides, on the server</text></g>
+<g class="arrows " marker-end="url(#architecture-head)"><path d="M130 158L74 196"/></g>
+<g class="arrows " marker-end="url(#architecture-head)"><path d="M230 158L286 196"/></g>
+<g class="plain"><path d="M8 209c0-12 130-12 130 0v38c0 12-130 12-130 0z"/><path class="line" d="M8 209c0 12 130 12 130 0"/><text class="name" x="73" y="238">SQLite</text></g>
+<text x="73" y="278" text-anchor="middle" class="label">keeps the data</text>
+<g class="red"><rect x="222" y="200" width="130" height="44" rx="10"/><text class="name" x="287" y="219">Redis</text><text class="sub" x="287" y="238">jobs and copies</text></g>
+<g class="arrows " marker-end="url(#architecture-head)"><path d="M287 247L287 260"/></g>
+<g class="violet"><rect x="222" y="264" width="130" height="44" rx="10"/><text class="name" x="287" y="283">Celery</text><text class="sub" x="287" y="302">slow work</text></g>
+</svg>

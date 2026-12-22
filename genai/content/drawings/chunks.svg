@@ -1,0 +1,8 @@
+<svg viewBox="0 0 360 138" role="img" aria-label="Text is cut into pieces that overlap a little, so that no sentence is lost at the border">
+<g class="plain"><rect x="4" y="8" width="352" height="22" rx="7.33333"/><text class="name" x="180" y="24">a long text</text></g>
+<g class="blue"><rect x="4" y="46" width="112" height="24" rx="8"/><text class="name" x="60" y="63">piece 1</text></g>
+<g class="green"><rect x="84" y="76" width="112" height="24" rx="8"/><text class="name" x="140" y="93">piece 2</text></g>
+<g class="blue"><rect x="164" y="46" width="112" height="24" rx="8"/><text class="name" x="220" y="63">piece 3</text></g>
+<g class="green"><rect x="244" y="76" width="112" height="24" rx="8"/><text class="name" x="300" y="93">piece 4</text></g>
+<text x="180" y="130" text-anchor="middle" class="note">the overlap keeps the sentence at the cut</text>
+</svg>

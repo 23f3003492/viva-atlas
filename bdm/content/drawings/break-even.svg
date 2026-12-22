@@ -1,0 +1,15 @@
+<svg viewBox="0 0 360 218" role="img" aria-label="The income crosses the costs at 1500 cakes">
+<g class="axis"><path d="M14 20V166H346"/></g>
+<g class="curve dashed plain"><path d="M14 132.3L346 132.3"/></g>
+<g class="curve red"><path d="M14 132.3L346 44.7"/></g>
+<g class="curve green"><path d="M14 166L346 20"/></g>
+<g class="dots violet"><circle cx="205.5" cy="81.8" r="6"/></g>
+<g class="curve violet"><path d="M205.5 81.8V166"/></g>
+<text x="205.5" y="184" text-anchor="middle" class="head-text violet">1,500 cakes</text>
+<text x="279.6" y="33.5" text-anchor="end" class="head-text green">income</text>
+<text x="344.7" y="71.7" text-anchor="end" class="head-text red">costs</text>
+<text x="212" y="150.3" class="small">rent and wages: 30,000</text>
+<text x="85.5" y="87.4" text-anchor="middle" class="head-text red">loss</text>
+<text x="346" y="14" text-anchor="end" class="head-text green">profit</text>
+<text x="180" y="210" text-anchor="middle" class="head-text">30,000 / (50 − 30) = 1,500</text>
+</svg>

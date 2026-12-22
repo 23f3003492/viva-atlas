@@ -1,0 +1,17 @@
+<svg viewBox="0 0 360 168" role="img" aria-label="loc uses names and includes the end, iloc counts positions and stops before the end">
+<g class="blue"><rect x="4" y="8" width="126" height="25" rx="5"/></g>
+<text x="12" y="25" class="cell-head">name</text>
+<text x="68" y="25" class="cell-head">price</text>
+<text x="12" y="50" class="cell">a</text>
+<text x="68" y="50" class="cell">10</text>
+<text x="12" y="75" class="cell">b</text>
+<text x="68" y="75" class="cell">20</text>
+<text x="12" y="100" class="cell">c</text>
+<text x="68" y="100" class="cell">30</text>
+<rect class="outline" x="4" y="8" width="126" height="100" rx="5"/>
+<text x="150" y="40" class="code-label">loc[&#x27;a&#x27;:&#x27;b&#x27;]</text>
+<text x="150" y="60" class="label">names, b is included</text>
+<text x="150" y="98" class="code-label">iloc[0:2]</text>
+<text x="150" y="118" class="label">positions 0 and 1, not 2</text>
+<text x="4" y="154" class="note">Both give the rows a and b</text>
+</svg>

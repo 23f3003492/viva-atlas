@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 218" role="img" aria-label="With sessions the server remembers. With tokens the browser carries the proof">
+<defs><marker id="session-or-token-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="18" class="head-text green">Session: the server remembers</text>
+<g class="blue"><rect x="4" y="30" width="120" height="44" rx="10"/><text class="name" x="64" y="49">Browser</text><text class="sub" x="64" y="68">number 81</text></g>
+<g class="arrows " marker-end="url(#session-or-token-head)"><path d="M128 52L212 52"/></g>
+<text x="170" y="42" text-anchor="middle" class="label">cookie</text>
+<g class="green"><rect x="218" y="30" width="138" height="44" rx="10"/><text class="name" x="287" y="49">Server</text><text class="sub" x="287" y="68">81 is Asha</text></g>
+<text x="4" y="114" class="head-text blue">Token: the browser has the proof</text>
+<g class="blue"><rect x="4" y="126" width="120" height="44" rx="10"/><text class="name" x="64" y="145">Browser</text><text class="sub" x="64" y="164">I am Asha + sign</text></g>
+<g class="arrows " marker-end="url(#session-or-token-head)"><path d="M128 148L212 148"/></g>
+<text x="170" y="138" text-anchor="middle" class="label">header</text>
+<g class="green"><rect x="218" y="126" width="138" height="44" rx="10"/><text class="name" x="287" y="145">Server</text><text class="sub" x="287" y="164">checks the sign</text></g>
+<text x="180" y="204" text-anchor="middle" class="note">The first is easy to cancel, the second scales</text>
+</svg>

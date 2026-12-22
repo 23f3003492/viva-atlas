@@ -1,0 +1,11 @@
+<svg viewBox="0 0 360 170" role="img" aria-label="One computer, two programs: Vue at port 5173 and Flask at port 5000. For the browser these are two origins">
+<defs><marker id="ports-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<rect class="group " x="4" y="6" width="352" height="128" rx="14"/>
+<text x="16" y="26" class="note">localhost: one computer</text>
+<g class="blue"><rect x="20" y="42" width="140" height="56" rx="10"/><text class="name" x="90" y="67">Vue</text><text class="sub" x="90" y="86">port 5173</text></g>
+<g class="green"><rect x="200" y="42" width="140" height="56" rx="10"/><text class="name" x="270" y="67">Flask</text><text class="sub" x="270" y="86">port 5000</text></g>
+<g class="arrows " marker-end="url(#ports-head)"><path d="M164 62L196 62"/></g>
+<g class="arrows " marker-end="url(#ports-head)"><path d="M196 80L164 80"/></g>
+<text x="180" y="122" text-anchor="middle" class="label">two ports = two origins</text>
+<text x="180" y="158" class="head-text blue mid">That is why CORS is needed</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg viewBox="0 0 360 188" role="img" aria-label="Cosine similarity compares directions: a long and a short text on the same topic point the same way">
+<defs><marker id="cosine-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="axis"><path d="M40 160H230M40 160V10"/></g>
+<g class="arrows blue" marker-end="url(#cosine-head)"><path d="M40 160L190 50"/></g>
+<g class="arrows green" marker-end="url(#cosine-head)"><path d="M40 160L104 113"/></g>
+<g class="arrows red" marker-end="url(#cosine-head)"><path d="M40 160L70 22"/></g>
+<text x="196" y="48" class="head-text blue">long text, football</text>
+<text x="110" y="126" class="head-text green">short text, football</text>
+<text x="80" y="24" class="head-text red">cooking</text>
+<text x="230" y="84" class="label">alike: near 1</text>
+<text x="4" y="184" class="note">The length does not matter, only the angle</text>
+</svg>

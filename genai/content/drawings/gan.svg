@@ -1,0 +1,12 @@
+<svg viewBox="0 0 360 172" role="img" aria-label="The forger makes fakes, the detective tries to recognise them, and both get better">
+<defs><marker id="gan-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker><marker id="gan-skip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head skip" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="red"><rect x="4" y="60" width="88" height="48" rx="10"/><text class="name" x="48" y="81">Forger</text><text class="sub" x="48" y="100">generator</text></g>
+<g class="arrows " marker-end="url(#gan-head)"><path d="M96 84L120 84"/></g>
+<g class="red"><rect x="126" y="66" width="56" height="36" rx="10"/><text class="name" x="154" y="89">fake</text></g>
+<g class="arrows " marker-end="url(#gan-head)"><path d="M186 84L210 84"/></g>
+<g class="green"><rect x="126" y="14" width="56" height="36" rx="10"/><text class="name" x="154" y="37">real</text></g>
+<g class="arrows " marker-end="url(#gan-head)"><path d="M186 36L212 66"/></g>
+<g class="blue"><rect x="216" y="56" width="140" height="56" rx="10"/><text class="name" x="286" y="81">Detective</text><text class="sub" x="286" y="100">real or fake?</text></g>
+<g class="skips " marker-end="url(#gan-skip)"><path d="M286 116L286 140L48 140L48 112"/></g>
+<text x="168" y="158" text-anchor="middle" class="small">both learn from the result</text>
+</svg>

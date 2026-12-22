@@ -1,0 +1,23 @@
+<svg viewBox="0 0 360 168" role="img" aria-label="MAP@3: right answer at place 1 gives 1, place 2 gives a half, place 3 a third">
+<defs><marker id="map-at-3-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="49" class="label">right: B</text>
+<g class="green"><rect x="84" y="28" width="40" height="32" rx="10"/><text class="name" x="104" y="49">B</text></g>
+<g class="plain"><rect x="130" y="28" width="40" height="32" rx="10"/><text class="name" x="150" y="49">D</text></g>
+<g class="plain"><rect x="176" y="28" width="40" height="32" rx="10"/><text class="name" x="196" y="49">A</text></g>
+<g class="arrows " marker-end="url(#map-at-3-head)"><path d="M228 44L256 44"/></g>
+<text x="268" y="49" class="head-text">1</text>
+<text x="4" y="89" class="label">right: C</text>
+<g class="plain"><rect x="84" y="68" width="40" height="32" rx="10"/><text class="name" x="104" y="89">A</text></g>
+<g class="green"><rect x="130" y="68" width="40" height="32" rx="10"/><text class="name" x="150" y="89">C</text></g>
+<g class="plain"><rect x="176" y="68" width="40" height="32" rx="10"/><text class="name" x="196" y="89">D</text></g>
+<g class="arrows " marker-end="url(#map-at-3-head)"><path d="M228 84L256 84"/></g>
+<text x="268" y="89" class="head-text">1/2</text>
+<text x="4" y="129" class="label">right: B</text>
+<g class="plain"><rect x="84" y="108" width="40" height="32" rx="10"/><text class="name" x="104" y="129">D</text></g>
+<g class="plain"><rect x="130" y="108" width="40" height="32" rx="10"/><text class="name" x="150" y="129">A</text></g>
+<g class="plain"><rect x="176" y="108" width="40" height="32" rx="10"/><text class="name" x="196" y="129">E</text></g>
+<g class="arrows " marker-end="url(#map-at-3-head)"><path d="M228 124L256 124"/></g>
+<text x="268" y="129" class="head-text">0</text>
+<text x="155" y="18" text-anchor="middle" class="small">1st   2nd   3rd</text>
+<text x="4" y="164" class="head-text green">average: (1 + 0.5 + 0) / 3 = 0.5</text>
+</svg>

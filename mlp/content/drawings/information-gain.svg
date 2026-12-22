@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 190" role="img" aria-label="A good question turns a mixed group into two nearly pure ones">
+<defs><marker id="information-gain-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<rect class="group " x="92" y="4" width="176" height="52" rx="14"/>
+<g class="red"><circle cx="108" cy="21" r="6"/></g><g class="blue"><circle cx="125" cy="21" r="6"/></g><g class="red"><circle cx="142" cy="21" r="6"/></g><g class="red"><circle cx="159" cy="21" r="6"/></g><g class="blue"><circle cx="176" cy="21" r="6"/></g><g class="blue"><circle cx="193" cy="21" r="6"/></g><g class="red"><circle cx="210" cy="21" r="6"/></g><g class="blue"><circle cx="227" cy="21" r="6"/></g><g class="blue"><circle cx="244" cy="21" r="6"/></g><g class="red"><circle cx="108" cy="38" r="6"/></g><g class="blue"><circle cx="125" cy="38" r="6"/></g><g class="red"><circle cx="142" cy="38" r="6"/></g>
+<g class="arrows " marker-end="url(#information-gain-head)"><path d="M140 60L90 104"/></g>
+<g class="arrows " marker-end="url(#information-gain-head)"><path d="M220 60L270 104"/></g>
+<text x="180" y="86" text-anchor="middle" class="head-text">area ≤ 80?</text>
+<rect class="group " x="4" y="108" width="166" height="40" rx="14"/>
+<rect class="group " x="190" y="108" width="166" height="40" rx="14"/>
+<g class="blue"><circle cx="21" cy="128" r="6"/></g><g class="blue"><circle cx="38" cy="128" r="6"/></g><g class="blue"><circle cx="55" cy="128" r="6"/></g><g class="red"><circle cx="72" cy="128" r="6"/></g><g class="blue"><circle cx="89" cy="128" r="6"/></g><g class="blue"><circle cx="106" cy="128" r="6"/></g><g class="red"><circle cx="207" cy="128" r="6"/></g><g class="red"><circle cx="224" cy="128" r="6"/></g><g class="red"><circle cx="241" cy="128" r="6"/></g><g class="blue"><circle cx="258" cy="128" r="6"/></g><g class="red"><circle cx="275" cy="128" r="6"/></g><g class="red"><circle cx="292" cy="128" r="6"/></g>
+<text x="284" y="34" class="label">mixed</text>
+<text x="87" y="170" text-anchor="middle" class="label">nearly blue</text>
+<text x="273" y="170" text-anchor="middle" class="label">nearly red</text>
+</svg>

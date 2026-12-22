@@ -1,0 +1,15 @@
+<svg viewBox="0 0 360 210" role="img" aria-label="A JWT has a header, a payload that everyone can read, and a signature made with the secret key">
+<g class="red"><rect x="4" y="8" width="104" height="40" rx="10"/><text class="name code" x="56" y="33">header</text></g>
+<text x="114" y="34" class="head-text">.</text>
+<g class="violet"><rect x="124" y="8" width="108" height="40" rx="10"/><text class="name code" x="178" y="33">payload</text></g>
+<text x="238" y="34" class="head-text">.</text>
+<g class="blue"><rect x="248" y="8" width="108" height="40" rx="10"/><text class="name code" x="302" y="33">signature</text></g>
+<text x="4" y="84" class="head-text red">header</text>
+<text x="92" y="84" class="label">how it was signed</text>
+<text x="4" y="114" class="head-text violet">payload</text>
+<text x="92" y="114" class="label">user 5, valid until 18:00</text>
+<text x="4" y="144" class="head-text blue">signature</text>
+<text x="92" y="144" class="label">made with the secret key</text>
+<text x="4" y="180" class="label">Everyone can read it. Nobody can change it,</text>
+<text x="4" y="199" class="label">because the signature would no longer fit</text>
+</svg>

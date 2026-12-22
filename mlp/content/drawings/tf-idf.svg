@@ -1,0 +1,24 @@
+<svg viewBox="0 0 360 176" role="img" aria-label="A word is important if it is often in this text and rare in the others">
+<g class="blue"><rect x="4" y="8" width="340" height="25" rx="5"/></g>
+<text x="12" y="25" class="cell-head">word</text>
+<text x="82" y="25" class="cell-head">in this text</text>
+<text x="166" y="25" class="cell-head">in other texts</text>
+<text x="262" y="25" class="cell-head">TF-IDF</text>
+<text x="12" y="50" class="cell">the</text>
+<text x="82" y="50" class="cell">often</text>
+<text x="166" y="50" class="cell">in all</text>
+<text x="262" y="50" class="cell">0</text>
+<g class="green"><rect class="mark" x="4" y="58" width="340" height="25" rx="5"/></g>
+<text x="12" y="75" class="cell">battery</text>
+<text x="82" y="75" class="cell">often</text>
+<text x="166" y="75" class="cell">in few</text>
+<text x="262" y="75" class="cell">high</text>
+<text x="12" y="100" class="cell">phone</text>
+<text x="82" y="100" class="cell">often</text>
+<text x="166" y="100" class="cell">in many</text>
+<text x="262" y="100" class="cell">low</text>
+<rect class="outline" x="4" y="8" width="340" height="100" rx="5"/>
+<text x="4" y="134" class="head-text blue">TF: how often here?</text>
+<text x="190" y="134" class="head-text violet">IDF: how rare?</text>
+<text x="180" y="166" text-anchor="middle" class="label">often here and rare elsewhere = typical</text>
+</svg>

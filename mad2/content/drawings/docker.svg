@@ -1,0 +1,9 @@
+<svg viewBox="0 0 360 150" role="img" aria-label="An image is the package, containers are running copies of it">
+<defs><marker id="docker-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="26" width="140" height="84" rx="10"/><text class="name" x="74" y="65">Image</text><text class="sub" x="74" y="84">with all it needs</text></g>
+<g class="arrows " marker-end="url(#docker-head)"><path d="M148 50L212 36"/></g>
+<g class="arrows " marker-end="url(#docker-head)"><path d="M148 86L212 100"/></g>
+<g class="green"><rect x="218" y="10" width="138" height="48" rx="10"/><text class="name" x="287" y="31">Container</text><text class="sub" x="287" y="50">running</text></g>
+<g class="green"><rect x="218" y="76" width="138" height="48" rx="10"/><text class="name" x="287" y="97">Container</text><text class="sub" x="287" y="116">running</text></g>
+<text x="4" y="140" class="note">It runs the same on every computer</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg viewBox="0 0 360 146" role="img" aria-label="Four small batches add up their gradients, then there is one update">
+<defs><marker id="accumulation-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="10" width="58" height="38" rx="10"/><text class="name" x="33" y="34">8</text></g>
+<g class="arrows " marker-end="url(#accumulation-head)"><path d="M33 50L33 66"/></g>
+<g class="blue"><rect x="70" y="10" width="58" height="38" rx="10"/><text class="name" x="99" y="34">8</text></g>
+<g class="arrows " marker-end="url(#accumulation-head)"><path d="M99 50L99 66"/></g>
+<g class="blue"><rect x="136" y="10" width="58" height="38" rx="10"/><text class="name" x="165" y="34">8</text></g>
+<g class="arrows " marker-end="url(#accumulation-head)"><path d="M165 50L165 66"/></g>
+<g class="blue"><rect x="202" y="10" width="58" height="38" rx="10"/><text class="name" x="231" y="34">8</text></g>
+<g class="arrows " marker-end="url(#accumulation-head)"><path d="M231 50L231 66"/></g>
+<g class="violet"><rect x="4" y="70" width="256" height="34" rx="10"/><text class="name" x="132" y="92">gradients are added up</text></g>
+<g class="arrows " marker-end="url(#accumulation-head)"><path d="M264 87L284 87"/></g>
+<g class="green"><rect x="290" y="66" width="66" height="42" rx="10"/><text class="name" x="323" y="92">1 step</text></g>
+<text x="272" y="34" class="small">8 images each</text>
+<text x="4" y="134" class="head-text green">acts like one batch of 32</text>
+</svg>

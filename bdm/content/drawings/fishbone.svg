@@ -1,0 +1,13 @@
+<svg viewBox="0 0 360 208" role="img" aria-label="A fishbone diagram: people, material, method and place are possible causes of the problem">
+<defs><marker id="fishbone-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="arrows " marker-end="url(#fishbone-head)"><path d="M8 104L264 104"/></g>
+<g class="red"><rect x="268" y="80" width="88" height="48" rx="10"/><text class="name" x="312" y="101">Bread</text><text class="sub" x="312" y="120">thrown away</text></g>
+<g class="blue"><rect x="4" y="4" width="116" height="44" rx="10"/><text class="name" x="62" y="23">People</text><text class="sub" x="62" y="42">nobody counts</text></g>
+<g class="arrows " marker-end="url(#fishbone-head)"><path d="M74 50L104 100"/></g>
+<g class="violet"><rect x="130" y="4" width="116" height="44" rx="10"/><text class="name" x="188" y="23">Material</text><text class="sub" x="188" y="42">goes stale fast</text></g>
+<g class="arrows " marker-end="url(#fishbone-head)"><path d="M200 50L230 100"/></g>
+<g class="green"><rect x="4" y="160" width="116" height="44" rx="10"/><text class="name" x="62" y="179">Method</text><text class="sub" x="62" y="198">always bakes 80</text></g>
+<g class="arrows " marker-end="url(#fishbone-head)"><path d="M74 158L104 108"/></g>
+<g class="plain"><rect x="130" y="160" width="116" height="44" rx="10"/><text class="name" x="188" y="179">Place</text><text class="sub" x="188" y="198">hidden shelf</text></g>
+<g class="arrows " marker-end="url(#fishbone-head)"><path d="M200 158L230 108"/></g>
+</svg>

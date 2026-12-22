@@ -1,0 +1,13 @@
+<svg viewBox="0 0 360 208" role="img" aria-label="The router guard in the browser can be avoided. The check in the API cannot">
+<defs><marker id="real-wall-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker><marker id="real-wall-skip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head skip" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="plain"><rect x="4" y="60" width="74" height="44" rx="10"/><text class="name" x="41" y="87">User</text></g>
+<g class="arrows " marker-end="url(#real-wall-head)"><path d="M82 82L104 82"/></g>
+<g class="plain"><rect x="110" y="56" width="104" height="52" rx="10"/><text class="name" x="162" y="79">Router</text><text class="sub" x="162" y="98">polite sign</text></g>
+<g class="arrows " marker-end="url(#real-wall-head)"><path d="M218 82L246 82"/></g>
+<g class="green"><rect x="252" y="56" width="104" height="52" rx="10"/><text class="name" x="304" y="79">API</text><text class="sub" x="304" y="98">real wall</text></g>
+<g class="skips " marker-end="url(#real-wall-skip)"><path d="M41 56L41 24L304 24L304 50"/></g>
+<text x="172" y="16" text-anchor="middle" class="label">calls the address directly</text>
+<text x="304" y="134" class="head-text red mid">403</text>
+<text x="4" y="170" class="label">The browser belongs to the user.</text>
+<text x="4" y="189" class="label">Only the server can really refuse</text>
+</svg>

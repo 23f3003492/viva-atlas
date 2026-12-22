@@ -1,0 +1,129 @@
+<svg viewBox="0 0 360 178" role="img" aria-label="One value after two 3 by 3 convolutions has seen 5 by 5 pixels">
+<defs><marker id="receptive-field-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="plain"><rect x="4" y="30" width="16" height="16"/></g>
+<g class="plain"><rect x="20" y="30" width="16" height="16"/></g>
+<g class="plain"><rect x="36" y="30" width="16" height="16"/></g>
+<g class="plain"><rect x="52" y="30" width="16" height="16"/></g>
+<g class="plain"><rect x="68" y="30" width="16" height="16"/></g>
+<g class="plain"><rect x="84" y="30" width="16" height="16"/></g>
+<g class="plain"><rect x="100" y="30" width="16" height="16"/></g>
+<g class="plain"><rect x="4" y="46" width="16" height="16"/></g>
+<g class="plain"><rect x="20" y="46" width="16" height="16"/></g>
+<g class="plain"><rect x="36" y="46" width="16" height="16"/></g>
+<g class="plain"><rect x="52" y="46" width="16" height="16"/></g>
+<g class="plain"><rect x="68" y="46" width="16" height="16"/></g>
+<g class="plain"><rect x="84" y="46" width="16" height="16"/></g>
+<g class="plain"><rect x="100" y="46" width="16" height="16"/></g>
+<g class="plain"><rect x="4" y="62" width="16" height="16"/></g>
+<g class="plain"><rect x="20" y="62" width="16" height="16"/></g>
+<g class="plain"><rect x="36" y="62" width="16" height="16"/></g>
+<g class="plain"><rect x="52" y="62" width="16" height="16"/></g>
+<g class="plain"><rect x="68" y="62" width="16" height="16"/></g>
+<g class="plain"><rect x="84" y="62" width="16" height="16"/></g>
+<g class="plain"><rect x="100" y="62" width="16" height="16"/></g>
+<g class="plain"><rect x="4" y="78" width="16" height="16"/></g>
+<g class="plain"><rect x="20" y="78" width="16" height="16"/></g>
+<g class="plain"><rect x="36" y="78" width="16" height="16"/></g>
+<g class="plain"><rect x="52" y="78" width="16" height="16"/></g>
+<g class="plain"><rect x="68" y="78" width="16" height="16"/></g>
+<g class="plain"><rect x="84" y="78" width="16" height="16"/></g>
+<g class="plain"><rect x="100" y="78" width="16" height="16"/></g>
+<g class="plain"><rect x="4" y="94" width="16" height="16"/></g>
+<g class="plain"><rect x="20" y="94" width="16" height="16"/></g>
+<g class="plain"><rect x="36" y="94" width="16" height="16"/></g>
+<g class="plain"><rect x="52" y="94" width="16" height="16"/></g>
+<g class="plain"><rect x="68" y="94" width="16" height="16"/></g>
+<g class="plain"><rect x="84" y="94" width="16" height="16"/></g>
+<g class="plain"><rect x="100" y="94" width="16" height="16"/></g>
+<g class="plain"><rect x="4" y="110" width="16" height="16"/></g>
+<g class="plain"><rect x="20" y="110" width="16" height="16"/></g>
+<g class="plain"><rect x="36" y="110" width="16" height="16"/></g>
+<g class="plain"><rect x="52" y="110" width="16" height="16"/></g>
+<g class="plain"><rect x="68" y="110" width="16" height="16"/></g>
+<g class="plain"><rect x="84" y="110" width="16" height="16"/></g>
+<g class="plain"><rect x="100" y="110" width="16" height="16"/></g>
+<g class="plain"><rect x="4" y="126" width="16" height="16"/></g>
+<g class="plain"><rect x="20" y="126" width="16" height="16"/></g>
+<g class="plain"><rect x="36" y="126" width="16" height="16"/></g>
+<g class="plain"><rect x="52" y="126" width="16" height="16"/></g>
+<g class="plain"><rect x="68" y="126" width="16" height="16"/></g>
+<g class="plain"><rect x="84" y="126" width="16" height="16"/></g>
+<g class="plain"><rect x="100" y="126" width="16" height="16"/></g>
+<g class="blue"><rect x="20" y="46" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="36" y="46" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="52" y="46" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="68" y="46" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="84" y="46" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="20" y="62" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="36" y="62" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="52" y="62" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="68" y="62" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="84" y="62" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="20" y="78" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="36" y="78" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="52" y="78" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="68" y="78" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="84" y="78" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="20" y="94" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="36" y="94" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="52" y="94" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="68" y="94" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="84" y="94" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="20" y="110" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="36" y="110" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="52" y="110" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="68" y="110" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="blue"><rect x="84" y="110" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="plain"><rect x="150" y="46" width="16" height="16"/></g>
+<g class="plain"><rect x="166" y="46" width="16" height="16"/></g>
+<g class="plain"><rect x="182" y="46" width="16" height="16"/></g>
+<g class="plain"><rect x="198" y="46" width="16" height="16"/></g>
+<g class="plain"><rect x="214" y="46" width="16" height="16"/></g>
+<g class="plain"><rect x="150" y="62" width="16" height="16"/></g>
+<g class="plain"><rect x="166" y="62" width="16" height="16"/></g>
+<g class="plain"><rect x="182" y="62" width="16" height="16"/></g>
+<g class="plain"><rect x="198" y="62" width="16" height="16"/></g>
+<g class="plain"><rect x="214" y="62" width="16" height="16"/></g>
+<g class="plain"><rect x="150" y="78" width="16" height="16"/></g>
+<g class="plain"><rect x="166" y="78" width="16" height="16"/></g>
+<g class="plain"><rect x="182" y="78" width="16" height="16"/></g>
+<g class="plain"><rect x="198" y="78" width="16" height="16"/></g>
+<g class="plain"><rect x="214" y="78" width="16" height="16"/></g>
+<g class="plain"><rect x="150" y="94" width="16" height="16"/></g>
+<g class="plain"><rect x="166" y="94" width="16" height="16"/></g>
+<g class="plain"><rect x="182" y="94" width="16" height="16"/></g>
+<g class="plain"><rect x="198" y="94" width="16" height="16"/></g>
+<g class="plain"><rect x="214" y="94" width="16" height="16"/></g>
+<g class="plain"><rect x="150" y="110" width="16" height="16"/></g>
+<g class="plain"><rect x="166" y="110" width="16" height="16"/></g>
+<g class="plain"><rect x="182" y="110" width="16" height="16"/></g>
+<g class="plain"><rect x="198" y="110" width="16" height="16"/></g>
+<g class="plain"><rect x="214" y="110" width="16" height="16"/></g>
+<g class="violet"><rect x="166" y="62" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="violet"><rect x="182" y="62" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="violet"><rect x="198" y="62" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="violet"><rect x="166" y="78" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="violet"><rect x="182" y="78" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="violet"><rect x="198" y="78" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="violet"><rect x="166" y="94" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="violet"><rect x="182" y="94" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="violet"><rect x="198" y="94" width="16" height="16" style="fill-opacity:0.40"/></g>
+<g class="plain"><rect x="268" y="62" width="16" height="16"/></g>
+<g class="plain"><rect x="284" y="62" width="16" height="16"/></g>
+<g class="plain"><rect x="300" y="62" width="16" height="16"/></g>
+<g class="plain"><rect x="268" y="78" width="16" height="16"/></g>
+<g class="plain"><rect x="284" y="78" width="16" height="16"/></g>
+<g class="plain"><rect x="300" y="78" width="16" height="16"/></g>
+<g class="plain"><rect x="268" y="94" width="16" height="16"/></g>
+<g class="plain"><rect x="284" y="94" width="16" height="16"/></g>
+<g class="plain"><rect x="300" y="94" width="16" height="16"/></g>
+<g class="green"><rect x="284" y="78" width="16" height="16" style="fill-opacity:0.70"/></g>
+<text x="60" y="18" text-anchor="middle" class="head-text">image</text>
+<text x="190" y="18" text-anchor="middle" class="head-text">layer 1</text>
+<text x="292" y="18" text-anchor="middle" class="head-text">layer 2</text>
+<g class="arrows " marker-end="url(#receptive-field-head)"><path d="M120 86L146 86"/></g>
+<g class="arrows " marker-end="url(#receptive-field-head)"><path d="M234 86L264 86"/></g>
+<text x="60" y="164" class="head-text blue mid">sees 5 × 5</text>
+<text x="190" y="164" class="head-text violet mid">3 × 3</text>
+<text x="292" y="164" class="head-text green mid">one value</text>
+</svg>

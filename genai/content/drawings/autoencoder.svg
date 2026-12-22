@@ -1,0 +1,12 @@
+<svg viewBox="0 0 360 156" role="img" aria-label="An autoencoder presses the input into a short code and rebuilds it">
+<g class="blue"><path d="M70 22 150 56v32L70 122z"/></g><g class="green"><path d="M290 22 210 56v32l80 34z"/></g>
+<g class="plain"><rect x="4" y="22" width="54" height="100" rx="10"/></g>
+<g class="red"><rect x="164" y="50" width="32" height="44" rx="10"/></g>
+<g class="plain"><rect x="302" y="22" width="54" height="100" rx="10"/></g>
+<text x="31" y="78" text-anchor="middle" class="small">input</text>
+<text x="329" y="78" text-anchor="middle" class="small">copy</text>
+<text x="110" y="77" text-anchor="middle" class="small">encoder</text>
+<text x="250" y="77" text-anchor="middle" class="small">decoder</text>
+<text x="180" y="40" class="head-text red mid">code</text>
+<text x="180" y="148" text-anchor="middle" class="note">Only what matters fits through the middle</text>
+</svg>

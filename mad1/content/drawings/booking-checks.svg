@@ -1,0 +1,29 @@
+<svg viewBox="0 0 360 292" role="img" aria-label="The checks before a booking is saved, in order: logged in, exists, open, not booked yet, space left">
+<defs><marker id="booking-checks-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="4" width="170" height="36" rx="10"/><text class="name" x="89" y="27">Logged in?</text></g>
+<g class="arrows " marker-end="url(#booking-checks-head)"><path d="M178 22L226 22"/></g>
+<text x="202" y="14" text-anchor="middle" class="label">no</text>
+<text x="234" y="27" class="label">go to login</text>
+<g class="arrows " marker-end="url(#booking-checks-head)"><path d="M89 41L89 50"/></g>
+<g class="blue"><rect x="4" y="52" width="170" height="36" rx="10"/><text class="name" x="89" y="75">Does it exist?</text></g>
+<g class="arrows " marker-end="url(#booking-checks-head)"><path d="M178 70L226 70"/></g>
+<text x="202" y="62" text-anchor="middle" class="label">no</text>
+<text x="234" y="75" class="label">404</text>
+<g class="arrows " marker-end="url(#booking-checks-head)"><path d="M89 89L89 98"/></g>
+<g class="blue"><rect x="4" y="100" width="170" height="36" rx="10"/><text class="name" x="89" y="123">Is it open?</text></g>
+<g class="arrows " marker-end="url(#booking-checks-head)"><path d="M178 118L226 118"/></g>
+<text x="202" y="110" text-anchor="middle" class="label">no</text>
+<text x="234" y="123" class="label">message</text>
+<g class="arrows " marker-end="url(#booking-checks-head)"><path d="M89 137L89 146"/></g>
+<g class="blue"><rect x="4" y="148" width="170" height="36" rx="10"/><text class="name" x="89" y="171">Not booked yet?</text></g>
+<g class="arrows " marker-end="url(#booking-checks-head)"><path d="M178 166L226 166"/></g>
+<text x="202" y="158" text-anchor="middle" class="label">no</text>
+<text x="234" y="171" class="label">message</text>
+<g class="arrows " marker-end="url(#booking-checks-head)"><path d="M89 185L89 194"/></g>
+<g class="blue"><rect x="4" y="196" width="170" height="36" rx="10"/><text class="name" x="89" y="219">Space left?</text></g>
+<g class="arrows " marker-end="url(#booking-checks-head)"><path d="M178 214L226 214"/></g>
+<text x="202" y="206" text-anchor="middle" class="label">no</text>
+<text x="234" y="219" class="label">message</text>
+<g class="arrows " marker-end="url(#booking-checks-head)"><path d="M89 233L89 242"/></g>
+<g class="green"><rect x="4" y="246" width="170" height="40" rx="10"/><text class="name" x="89" y="271">Save and commit</text></g>
+</svg>

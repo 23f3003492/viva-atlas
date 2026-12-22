@@ -1,0 +1,8 @@
+<svg viewBox="0 0 360 184" role="img" aria-label="The regression line and the errors: vertical distances from each point to the line">
+<g class="axis"><path d="M20 12V150H340"/></g>
+<g class="curve red thin"><path d="M36.0 125.9V118.5"/><path d="M58.2 106.6V113.3"/><path d="M80.3 104.1V108.1"/><path d="M102.5 98.1V102.9"/><path d="M124.6 80.8V97.6"/><path d="M146.8 109.3V92.4"/><path d="M168.9 96.0V87.2"/><path d="M191.1 98.3V82.0"/><path d="M213.2 77.1V76.8"/><path d="M235.4 57.2V71.6"/><path d="M257.5 63.5V66.4"/><path d="M279.7 50.8V61.1"/><path d="M301.8 74.2V55.9"/><path d="M324.0 42.6V50.7"/></g>
+<g class="curve green"><path d="M20 122.3L340 46.9"/></g>
+<g class="dots blue"><circle cx="36" cy="125.9" r="4"/><circle cx="58.2" cy="106.6" r="4"/><circle cx="80.3" cy="104.1" r="4"/><circle cx="102.5" cy="98.1" r="4"/><circle cx="124.6" cy="80.8" r="4"/><circle cx="146.8" cy="109.3" r="4"/><circle cx="168.9" cy="96" r="4"/><circle cx="191.1" cy="98.3" r="4"/><circle cx="213.2" cy="77.1" r="4"/><circle cx="235.4" cy="57.2" r="4"/><circle cx="257.5" cy="63.5" r="4"/><circle cx="279.7" cy="50.8" r="4"/><circle cx="301.8" cy="74.2" r="4"/><circle cx="324" cy="42.6" r="4"/></g>
+<text x="36" y="32" class="small">line: price = 3,000 × area + …</text>
+<text x="180" y="174" text-anchor="middle" class="label">Training makes the red distances small</text>
+</svg>

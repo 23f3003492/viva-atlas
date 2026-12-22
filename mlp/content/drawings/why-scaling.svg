@@ -1,0 +1,15 @@
+<svg viewBox="0 0 360 186" role="img" aria-label="Without scaling the income decides alone, because its numbers are much larger">
+<text x="4" y="18" class="head-text red">Without scaling</text>
+<text x="4" y="42" class="cell">age</text>
+<text x="4" y="68" class="cell">income</text>
+<g class="blue"><rect x="70" y="30" width="4" height="16" rx="5.33333"/></g>
+<g class="red"><rect x="70" y="56" width="280" height="16" rx="5.33333"/></g>
+<text x="88" y="43" class="label">difference 30</text>
+<text x="4" y="94" class="label">only the income counts</text>
+<text x="4" y="128" class="head-text green">With scaling</text>
+<text x="4" y="152" class="cell">age</text>
+<text x="4" y="176" class="cell">income</text>
+<g class="blue"><rect x="70" y="140" width="180" height="16" rx="5.33333"/></g>
+<g class="green"><rect x="70" y="164" width="150" height="16" rx="5.33333"/></g>
+<text x="262" y="160" class="label">both count</text>
+</svg>

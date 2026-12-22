@@ -1,0 +1,27 @@
+<svg viewBox="0 0 360 172" role="img" aria-label="The feature columns are X, the column to predict is y, one row is one example">
+<defs><marker id="x-and-y-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="26" class="head-text blue">Features: X</text>
+<g class="blue"><rect x="4" y="34" width="154" height="25" rx="5"/></g>
+<text x="12" y="51" class="cell-head">area</text>
+<text x="82" y="51" class="cell-head">city</text>
+<text x="12" y="76" class="cell">80</text>
+<text x="82" y="76" class="cell">Pune</text>
+<g class="blue"><rect class="mark" x="4" y="84" width="154" height="25" rx="5"/></g>
+<text x="12" y="101" class="cell">120</text>
+<text x="82" y="101" class="cell">Delhi</text>
+<text x="12" y="126" class="cell">60</text>
+<text x="82" y="126" class="cell">Pune</text>
+<rect class="outline" x="4" y="34" width="154" height="100" rx="5"/>
+<text x="196" y="26" class="head-text green">Target: y</text>
+<g class="green"><rect x="196" y="34" width="90" height="25" rx="5"/></g>
+<text x="204" y="51" class="cell-head">price</text>
+<text x="204" y="76" class="cell">40</text>
+<g class="green"><rect class="mark" x="196" y="84" width="90" height="25" rx="5"/></g>
+<text x="204" y="101" class="cell">75</text>
+<text x="204" y="126" class="cell">31</text>
+<rect class="outline" x="196" y="34" width="90" height="100" rx="5"/>
+<g class="arrows " marker-end="url(#x-and-y-head)"><path d="M162 97L190 97"/></g>
+<text x="296" y="101" class="label">one row</text>
+<text x="4" y="160" class="label">Known before</text>
+<text x="196" y="160" class="label">wanted</text>
+</svg>

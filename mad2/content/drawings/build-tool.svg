@@ -1,0 +1,15 @@
+<svg viewBox="0 0 360 164" role="img" aria-label="The build tool turns .vue files into normal files that a browser understands">
+<defs><marker id="build-tool-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="8" width="92" height="34" rx="10"/><text class="name code" x="50" y="30">App.vue</text></g>
+<g class="arrows " marker-end="url(#build-tool-head)"><path d="M100 25L128 60"/></g>
+<g class="blue"><rect x="4" y="50" width="92" height="34" rx="10"/><text class="name code" x="50" y="72">List.vue</text></g>
+<g class="arrows " marker-end="url(#build-tool-head)"><path d="M100 67L128 65"/></g>
+<g class="blue"><rect x="4" y="92" width="92" height="34" rx="10"/><text class="name code" x="50" y="114">main.js</text></g>
+<g class="arrows " marker-end="url(#build-tool-head)"><path d="M100 109L128 70"/></g>
+<g class="violet"><rect x="134" y="36" width="92" height="60" rx="10"/><text class="name" x="180" y="63">Vite</text><text class="sub" x="180" y="82">npm run build</text></g>
+<g class="arrows " marker-end="url(#build-tool-head)"><path d="M230 66L258 66"/></g>
+<g class="green"><rect x="264" y="28" width="92" height="32" rx="10"/><text class="name code" x="310" y="49">app.js</text></g>
+<g class="green"><rect x="264" y="68" width="92" height="32" rx="10"/><text class="name code" x="310" y="89">app.css</text></g>
+<text x="310" y="124" text-anchor="middle" class="label">folder dist</text>
+<text x="4" y="156" class="note">Browsers do not understand .vue files</text>
+</svg>

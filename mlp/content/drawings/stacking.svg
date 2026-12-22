@@ -1,0 +1,16 @@
+<svg viewBox="0 0 360 196" role="img" aria-label="Three models make predictions, and a last model learns whom to trust">
+<defs><marker id="stacking-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="6" width="104" height="38" rx="10"/><text class="name" x="56" y="30">Forest</text></g>
+<g class="arrows " marker-end="url(#stacking-head)"><path d="M112 25L156 62"/></g>
+<text x="136" y="34" class="small">0.8</text>
+<g class="violet"><rect x="4" y="58" width="104" height="38" rx="10"/><text class="name" x="56" y="82">Boosting</text></g>
+<g class="arrows " marker-end="url(#stacking-head)"><path d="M112 77L156 77"/></g>
+<text x="114" y="70" class="small">0.7</text>
+<g class="red"><rect x="4" y="110" width="104" height="38" rx="10"/><text class="name" x="56" y="134">Linear</text></g>
+<g class="arrows " marker-end="url(#stacking-head)"><path d="M112 129L156 92"/></g>
+<text x="136" y="126" class="small">0.4</text>
+<g class="green"><rect x="162" y="54" width="104" height="46" rx="10"/><text class="name" x="214" y="74">Boss</text><text class="sub" x="214" y="93">e.g. Ridge</text></g>
+<g class="arrows " marker-end="url(#stacking-head)"><path d="M270 77L292 77"/></g>
+<g class="green"><rect x="298" y="58" width="58" height="38" rx="10"/><text class="name" x="327" y="82">0.74</text></g>
+<text x="4" y="186" class="note">The boss learns from rows the others did not know</text>
+</svg>

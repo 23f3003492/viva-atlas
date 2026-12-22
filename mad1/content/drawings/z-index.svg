@@ -1,0 +1,9 @@
+<svg viewBox="0 0 360 172" role="img" aria-label="Overlapping boxes: the one with the higher z-index lies in front">
+<g class="plain"><rect x="20" y="14" width="170" height="80" rx="10"/></g>
+<text x="32" y="36" class="cell">z-index: 1</text>
+<rect class="solid" x="90" y="46" width="170" height="80" rx="10"/>
+<g class="blue"><rect x="90" y="46" width="170" height="80" rx="10"/></g>
+<text x="102" y="68" class="cell">z-index: 2</text>
+<rect class="solid" x="160" y="78" width="180" height="80" rx="10"/>
+<g class="green"><rect x="160" y="78" width="180" height="80" rx="10"/><text class="name" x="250" y="115">z-index: 3</text><text class="sub" x="250" y="134">in front</text></g>
+</svg>

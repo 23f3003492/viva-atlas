@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 156" role="img" aria-label="Collect, clean, analyse, show, decide, and then again">
+<defs><marker id="bdm-cycle-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker><marker id="bdm-cycle-skip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head skip" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="10" width="98" height="40" rx="10"/><text class="name" x="53" y="35">Collect</text></g>
+<g class="blue"><rect x="131" y="10" width="98" height="40" rx="10"/><text class="name" x="180" y="35">Clean</text></g>
+<g class="violet"><rect x="258" y="10" width="98" height="40" rx="10"/><text class="name" x="307" y="35">Analyse</text></g>
+<g class="violet"><rect x="258" y="90" width="98" height="40" rx="10"/><text class="name" x="307" y="115">Show</text></g>
+<g class="green"><rect x="131" y="90" width="98" height="40" rx="10"/><text class="name" x="180" y="115">Decide</text></g>
+<g class="arrows " marker-end="url(#bdm-cycle-head)"><path d="M103 30L127 30"/></g>
+<g class="arrows " marker-end="url(#bdm-cycle-head)"><path d="M230 30L254 30"/></g>
+<g class="arrows " marker-end="url(#bdm-cycle-head)"><path d="M307 51L307 86"/></g>
+<g class="arrows " marker-end="url(#bdm-cycle-head)"><path d="M257 110L233 110"/></g>
+<g class="skips " marker-end="url(#bdm-cycle-skip)"><path d="M130 110L53 110L53 54"/></g>
+<text x="180" y="150" text-anchor="middle" class="note">the decision is the aim</text>
+</svg>

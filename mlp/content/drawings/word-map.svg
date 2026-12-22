@@ -1,0 +1,18 @@
+<svg viewBox="0 0 360 180" role="img" aria-label="Words with a similar meaning lie close together">
+<rect class="group " x="4" y="4" width="352" height="150" rx="14"/>
+<g class="dots blue"><circle cx="60" cy="40" r="4"/></g>
+<text x="68" y="45" class="head-text blue">film</text>
+<g class="dots blue"><circle cx="104" cy="60" r="4"/></g>
+<text x="112" y="65" class="head-text blue">movie</text>
+<g class="dots blue"><circle cx="64" cy="78" r="4"/></g>
+<text x="72" y="83" class="head-text blue">cinema</text>
+<g class="dots green"><circle cx="270" cy="44" r="4"/></g>
+<text x="278" y="49" class="head-text green">banana</text>
+<g class="dots green"><circle cx="300" cy="68" r="4"/></g>
+<text x="308" y="73" class="head-text green">apple</text>
+<g class="dots violet"><circle cx="196" cy="122" r="4"/></g>
+<text x="204" y="127" class="head-text violet">good</text>
+<g class="dots violet"><circle cx="246" cy="136" r="4"/></g>
+<text x="254" y="141" class="head-text violet">great</text>
+<text x="180" y="174" text-anchor="middle" class="note">near = similar meaning</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg viewBox="0 0 360 176" role="img" aria-label="hstack puts arrays side by side, vstack on top of each other">
+<text x="4" y="18" class="head-text blue">hstack: wider</text>
+<g class="blue"><rect x="4" y="30" width="70" height="56" rx="10"/><text class="name" x="39" y="63">A</text></g>
+<g class="green"><rect x="76" y="30" width="70" height="56" rx="10"/><text class="name" x="111" y="63">B</text></g>
+<text x="75" y="108" text-anchor="middle" class="label">same height</text>
+<text x="210" y="18" class="head-text violet">vstack: longer</text>
+<g class="blue"><rect x="226" y="30" width="84" height="50" rx="10"/><text class="name" x="268" y="60">A</text></g>
+<g class="green"><rect x="226" y="82" width="84" height="50" rx="10"/><text class="name" x="268" y="112">B</text></g>
+<text x="268" y="156" text-anchor="middle" class="label">same width</text>
+</svg>

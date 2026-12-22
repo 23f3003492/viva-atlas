@@ -1,0 +1,18 @@
+<svg viewBox="0 0 360 128" role="img" aria-label="Of 10 customers 7 come back and 3 do not">
+<g class="green"><circle cx="22" cy="24" r="8"/><rect x="10" y="35" width="24" height="26" rx="9"/></g>
+<g class="green"><circle cx="57" cy="24" r="8"/><rect x="45" y="35" width="24" height="26" rx="9"/></g>
+<g class="green"><circle cx="92" cy="24" r="8"/><rect x="80" y="35" width="24" height="26" rx="9"/></g>
+<g class="green"><circle cx="127" cy="24" r="8"/><rect x="115" y="35" width="24" height="26" rx="9"/></g>
+<g class="green"><circle cx="162" cy="24" r="8"/><rect x="150" y="35" width="24" height="26" rx="9"/></g>
+<g class="green"><circle cx="197" cy="24" r="8"/><rect x="185" y="35" width="24" height="26" rx="9"/></g>
+<g class="green"><circle cx="232" cy="24" r="8"/><rect x="220" y="35" width="24" height="26" rx="9"/></g>
+<g class="red"><circle cx="267" cy="24" r="8"/><rect x="255" y="35" width="24" height="26" rx="9"/></g>
+<g class="red"><circle cx="302" cy="24" r="8"/><rect x="290" y="35" width="24" height="26" rx="9"/></g>
+<g class="red"><circle cx="337" cy="24" r="8"/><rect x="325" y="35" width="24" height="26" rx="9"/></g>
+<g class="curve green"><path d="M10 72V80H244V72"/></g>
+<g class="curve red"><path d="M255 72V80H349V72"/></g>
+<text x="127" y="100" text-anchor="middle" class="head-text green">retention 70%</text>
+<text x="302" y="100" text-anchor="middle" class="head-text red">churn 30%</text>
+<text x="127" y="119" text-anchor="middle" class="small">came back</text>
+<text x="302" y="119" text-anchor="middle" class="small">did not</text>
+</svg>

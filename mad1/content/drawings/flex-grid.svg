@@ -1,0 +1,13 @@
+<svg viewBox="0 0 360 170" role="img" aria-label="Flexbox arranges in one direction, Grid in rows and columns">
+<text x="4" y="18" class="head-text blue">Flexbox: one direction</text>
+<g class="blue"><rect x="4" y="34" width="44" height="34" rx="10"/><text class="name" x="26" y="56">1</text></g>
+<g class="blue"><rect x="54" y="34" width="62" height="34" rx="10"/><text class="name" x="85" y="56">2</text></g>
+<g class="blue"><rect x="122" y="34" width="38" height="34" rx="10"/><text class="name" x="141" y="56">3</text></g>
+<text x="196" y="18" class="head-text green">Grid: two directions</text>
+<g class="green"><rect x="196" y="34" width="160" height="28" rx="9.33333"/><text class="name" x="276" y="53">header</text></g>
+<g class="green"><rect x="196" y="68" width="48" height="60" rx="10"/><text class="name" x="220" y="103">nav</text></g>
+<g class="green"><rect x="250" y="68" width="106" height="60" rx="10"/><text class="name" x="303" y="103">content</text></g>
+<text x="82" y="96" text-anchor="middle" class="label">navigation bar,</text>
+<text x="82" y="116" text-anchor="middle" class="label">centring</text>
+<text x="276" y="154" text-anchor="middle" class="label">whole page, gallery</text>
+</svg>

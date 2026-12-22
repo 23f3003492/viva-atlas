@@ -1,0 +1,23 @@
+<svg viewBox="0 0 360 316" role="img" aria-label="One-to-one, one-to-many and many-to-many">
+<text x="4" y="18" class="head-text blue">One to one</text>
+<g class="blue"><rect x="4" y="28" width="110" height="36" rx="10"/><text class="name" x="59" y="51">User</text></g>
+<g class="arrows "><path d="M118 46L240 46"/></g>
+<g class="green"><rect x="246" y="28" width="110" height="36" rx="10"/><text class="name" x="301" y="51">Profile</text></g>
+<text x="4" y="98" class="head-text blue">One to many</text>
+<g class="blue"><rect x="4" y="142" width="110" height="36" rx="10"/><text class="name" x="59" y="165">Item</text></g>
+<g class="arrows "><path d="M118 160L240 122"/></g>
+<g class="green"><rect x="246" y="106" width="110" height="32" rx="10"/><text class="name" x="301" y="127">Booking</text></g>
+<g class="arrows "><path d="M118 160L240 160"/></g>
+<g class="green"><rect x="246" y="144" width="110" height="32" rx="10"/><text class="name" x="301" y="165">Booking</text></g>
+<g class="arrows "><path d="M118 160L240 198"/></g>
+<g class="green"><rect x="246" y="182" width="110" height="32" rx="10"/><text class="name" x="301" y="203">Booking</text></g>
+<text x="4" y="242" class="head-text blue">Many to many</text>
+<g class="blue"><rect x="4" y="252" width="80" height="28" rx="9.33333"/><text class="name" x="44" y="271">Asha</text></g>
+<g class="green"><rect x="276" y="252" width="80" height="28" rx="9.33333"/><text class="name" x="316" y="271">Yoga</text></g>
+<g class="blue"><rect x="4" y="284" width="80" height="28" rx="9.33333"/><text class="name" x="44" y="303">Ravi</text></g>
+<g class="green"><rect x="276" y="284" width="80" height="28" rx="9.33333"/><text class="name" x="316" y="303">Art</text></g>
+<g class="arrows "><path d="M88 266L272 266"/></g>
+<g class="arrows "><path d="M88 298L272 298"/></g>
+<g class="arrows "><path d="M88 266L272 298"/></g>
+<text x="180" y="256" text-anchor="middle" class="label">table in between</text>
+</svg>

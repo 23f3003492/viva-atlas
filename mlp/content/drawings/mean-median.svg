@@ -1,0 +1,9 @@
+<svg viewBox="0 0 360 196" role="img" aria-label="A long tail on the right pulls the mean away from the median">
+<g class="axis"><path d="M20 40V158H340"/></g>
+<g class="blue"><rect x="20" y="137.3" width="15.0" height="20.7"/><rect x="36" y="57.6" width="15.0" height="100.4"/><rect x="52" y="40.0" width="15.0" height="118.0"/><rect x="68" y="58.4" width="15.0" height="99.6"/><rect x="84" y="66.1" width="15.0" height="91.9"/><rect x="100" y="99.8" width="15.0" height="58.2"/><rect x="116" y="110.5" width="15.0" height="47.5"/><rect x="132" y="123.5" width="15.0" height="34.5"/><rect x="148" y="120.5" width="15.0" height="37.5"/><rect x="164" y="146.5" width="15.0" height="11.5"/><rect x="180" y="143.4" width="15.0" height="14.6"/><rect x="196" y="149.6" width="15.0" height="8.4"/><rect x="212" y="150.3" width="15.0" height="7.7"/><rect x="228" y="152.6" width="15.0" height="5.4"/><rect x="244" y="154.2" width="15.0" height="3.8"/><rect x="260" y="150.3" width="15.0" height="7.7"/><rect x="276" y="151.9" width="15.0" height="6.1"/><rect x="292" y="156.5" width="15.0" height="1.5"/><rect x="308" y="154.9" width="15.0" height="3.1"/><rect x="324" y="157.2" width="15.0" height="0.8"/></g>
+<g class="curve green"><path d="M84.5 30V158"/></g>
+<text x="78.5" y="24" class="head-text green end">median</text>
+<g class="curve red"><path d="M98.3 30V158"/></g>
+<text x="104.3" y="24" class="head-text red ">mean</text>
+<text x="180" y="184" text-anchor="middle" class="label">a few large values pull the mean to the right</text>
+</svg>

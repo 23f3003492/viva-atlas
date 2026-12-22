@@ -1,0 +1,12 @@
+<svg viewBox="0 0 360 158" role="img" aria-label="Bars compare, a line shows change over time, a pie shows shares of a whole">
+<g class="blue"><rect x="12" y="46" width="22" height="40" rx="3"/></g>
+<g class="blue"><rect x="42" y="20" width="22" height="66" rx="3"/></g>
+<g class="blue"><rect x="72" y="58" width="22" height="28" rx="3"/></g>
+<g class="arrows green"><path d="M136 74 160 50 184 60 208 26 226 34"/></g><g class="violet"><circle cx="304" cy="54" r="34"/><path class="line" d="M304 54V20M304 54 334 70M304 54 280 78"/></g>
+<text x="53" y="118" class="head-text blue mid">Bar</text>
+<text x="53" y="138" text-anchor="middle" class="label">compare</text>
+<text x="181" y="118" class="head-text green mid">Line</text>
+<text x="181" y="138" text-anchor="middle" class="label">over time</text>
+<text x="304" y="118" class="head-text violet mid">Pie</text>
+<text x="304" y="138" text-anchor="middle" class="label">shares</text>
+</svg>

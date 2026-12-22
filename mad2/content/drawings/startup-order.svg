@@ -1,0 +1,17 @@
+<svg viewBox="0 0 360 252" role="img" aria-label="Start Redis first, then Flask, the worker and beat, and Vue last">
+<defs><marker id="startup-order-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="red"><rect x="4" y="6" width="104" height="36" rx="10"/><text class="name" x="56" y="29">Redis</text></g>
+<text x="122" y="29" class="label"><tspan>1</tspan> the others need it</text>
+<g class="arrows " marker-end="url(#startup-order-head)"><path d="M56 44L56 52"/></g>
+<g class="green"><rect x="4" y="55" width="104" height="36" rx="10"/><text class="name" x="56" y="78">Flask</text></g>
+<text x="122" y="78" class="label"><tspan>2</tspan> the API</text>
+<g class="arrows " marker-end="url(#startup-order-head)"><path d="M56 93L56 101"/></g>
+<g class="violet"><rect x="4" y="104" width="104" height="36" rx="10"/><text class="name" x="56" y="127">Worker</text></g>
+<text x="122" y="127" class="label"><tspan>3</tspan> without it: jobs wait</text>
+<g class="arrows " marker-end="url(#startup-order-head)"><path d="M56 142L56 150"/></g>
+<g class="blue"><rect x="4" y="153" width="104" height="36" rx="10"/><text class="name" x="56" y="176">Beat</text></g>
+<text x="122" y="176" class="label"><tspan>4</tspan> without it: no planned jobs</text>
+<g class="arrows " marker-end="url(#startup-order-head)"><path d="M56 191L56 199"/></g>
+<g class="blue"><rect x="4" y="202" width="104" height="36" rx="10"/><text class="name" x="56" y="225">Vue</text></g>
+<text x="122" y="225" class="label"><tspan>5</tspan> needs Flask</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg viewBox="0 0 360 132" role="img" aria-label="Training for learning, validation for choosing, test for the final check">
+<g class="blue"><rect x="4" y="8" width="200" height="48" rx="10"/><text class="name" x="104" y="37">Training</text></g>
+<g class="violet"><rect x="210" y="8" width="70" height="48" rx="10"/><text class="name" x="245" y="37">Valid.</text></g>
+<g class="green"><rect x="286" y="8" width="70" height="48" rx="10"/><text class="name" x="321" y="37">Test</text></g>
+<text x="104" y="82" text-anchor="middle" class="head-text">learn</text>
+<text x="104" y="102" text-anchor="middle" class="small">the exercise book</text>
+<text x="245" y="82" text-anchor="middle" class="head-text">choose</text>
+<text x="245" y="102" text-anchor="middle" class="small">mock exam</text>
+<text x="321" y="82" text-anchor="middle" class="head-text">prove</text>
+<text x="321" y="102" text-anchor="middle" class="small">final</text>
+<text x="180" y="126" text-anchor="middle" class="note">The test part is used only once</text>
+</svg>

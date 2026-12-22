@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 172" role="img" aria-label="The price rises by 10 percent: salt loses 1 percent of its sales, chocolate 20 percent">
+<text x="4" y="18" class="head-text">The price rises by 10%</text>
+<text x="4" y="50" class="head-text">Salt</text>
+<text x="4" y="69" class="head-text green">−1%</text>
+<g class="green"><rect x="90" y="36" width="257.4" height="28" rx="2"/></g>
+<rect class="group" x="90" y="36" width="260" height="28" rx="2"/>
+<text x="90" y="82" class="small">elasticity 0.1: hardly react</text>
+<text x="4" y="114" class="head-text">Chocolate</text>
+<text x="4" y="133" class="head-text red">−20%</text>
+<g class="red"><rect x="90" y="100" width="208" height="28" rx="2"/></g>
+<rect class="group" x="90" y="100" width="260" height="28" rx="2"/>
+<text x="90" y="146" class="small">elasticity 2: react strongly</text>
+<text x="4" y="168" class="note">dashed: quantity before</text>
+</svg>

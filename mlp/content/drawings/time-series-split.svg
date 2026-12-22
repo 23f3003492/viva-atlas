@@ -1,0 +1,27 @@
+<svg viewBox="0 0 360 178" role="img" aria-label="The test part always lies after the training part, and the training part grows">
+<text x="4" y="30" class="head-text">1</text>
+<g class="blue"><rect x="24" y="12" width="63" height="26" rx="8.66667"/><text class="name" x="55.5" y="30">learn</text></g>
+<g class="green"><rect x="91" y="12" width="63" height="26" rx="8.66667"/><text class="name" x="122.5" y="30">test</text></g>
+<g class="plain"><rect x="158" y="12" width="63" height="26" rx="8.66667"/></g>
+<g class="plain"><rect x="225" y="12" width="63" height="26" rx="8.66667"/></g>
+<g class="plain"><rect x="292" y="12" width="63" height="26" rx="8.66667"/></g>
+<text x="4" y="62" class="head-text">2</text>
+<g class="blue"><rect x="24" y="44" width="63" height="26" rx="8.66667"/><text class="name" x="55.5" y="62">learn</text></g>
+<g class="blue"><rect x="91" y="44" width="63" height="26" rx="8.66667"/><text class="name" x="122.5" y="62">learn</text></g>
+<g class="green"><rect x="158" y="44" width="63" height="26" rx="8.66667"/><text class="name" x="189.5" y="62">test</text></g>
+<g class="plain"><rect x="225" y="44" width="63" height="26" rx="8.66667"/></g>
+<g class="plain"><rect x="292" y="44" width="63" height="26" rx="8.66667"/></g>
+<text x="4" y="94" class="head-text">3</text>
+<g class="blue"><rect x="24" y="76" width="63" height="26" rx="8.66667"/><text class="name" x="55.5" y="94">learn</text></g>
+<g class="blue"><rect x="91" y="76" width="63" height="26" rx="8.66667"/><text class="name" x="122.5" y="94">learn</text></g>
+<g class="blue"><rect x="158" y="76" width="63" height="26" rx="8.66667"/><text class="name" x="189.5" y="94">learn</text></g>
+<g class="green"><rect x="225" y="76" width="63" height="26" rx="8.66667"/><text class="name" x="256.5" y="94">test</text></g>
+<g class="plain"><rect x="292" y="76" width="63" height="26" rx="8.66667"/></g>
+<text x="4" y="126" class="head-text">4</text>
+<g class="blue"><rect x="24" y="108" width="63" height="26" rx="8.66667"/><text class="name" x="55.5" y="126">learn</text></g>
+<g class="blue"><rect x="91" y="108" width="63" height="26" rx="8.66667"/><text class="name" x="122.5" y="126">learn</text></g>
+<g class="blue"><rect x="158" y="108" width="63" height="26" rx="8.66667"/><text class="name" x="189.5" y="126">learn</text></g>
+<g class="blue"><rect x="225" y="108" width="63" height="26" rx="8.66667"/><text class="name" x="256.5" y="126">learn</text></g>
+<g class="green"><rect x="292" y="108" width="63" height="26" rx="8.66667"/><text class="name" x="323.5" y="126">test</text></g>
+<text x="180" y="168" text-anchor="middle" class="note">time goes to the right: never test on the past</text>
+</svg>

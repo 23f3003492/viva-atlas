@@ -1,0 +1,13 @@
+<svg viewBox="0 0 360 252" role="img" aria-label="Precision looks at the column of yes answers, recall at the row of real cases">
+<text x="4" y="18" class="head-text blue">Precision: can you trust a yes?</text>
+<g class="green"><rect x="4" y="30" width="130" height="38" rx="10"/><text class="name" x="69" y="54">TP 40</text></g>
+<g class="red"><rect x="140" y="30" width="66" height="38" rx="10"/><text class="name" x="173" y="54">FP 20</text></g>
+<text x="220" y="54" class="head-text">40 / 60 = 67%</text>
+<text x="4" y="90" class="label">all that the model called yes</text>
+<text x="4" y="142" class="head-text violet">Recall: did you find them all?</text>
+<g class="green"><rect x="4" y="154" width="130" height="38" rx="10"/><text class="name" x="69" y="178">TP 40</text></g>
+<g class="red"><rect x="140" y="154" width="34" height="38" rx="10"/><text class="name" x="157" y="178">10</text></g>
+<text x="220" y="178" class="head-text">40 / 50 = 80%</text>
+<text x="4" y="214" class="label">all that really are yes, 10 were missed</text>
+<text x="180" y="244" text-anchor="middle" class="note">F1 = 73%, between the two</text>
+</svg>

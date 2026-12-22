@@ -1,0 +1,28 @@
+<svg viewBox="0 0 360 176" role="img" aria-label="A BiLSTM reads forwards and backwards and joins both views of each word">
+<defs><marker id="bilstm-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="plain"><rect x="4" y="112" width="74" height="30" rx="10"/><text class="name" x="41" y="132">river</text></g>
+<g class="blue"><rect x="4" y="62" width="74" height="26" rx="8.66667"/></g>
+<g class="red"><rect x="4" y="28" width="74" height="26" rx="8.66667"/></g>
+<g class="arrows " marker-end="url(#bilstm-head)"><path d="M80 75L93 75"/></g>
+<g class="arrows " marker-end="url(#bilstm-head)"><path d="M93 41L80 41"/></g>
+<g class="plain"><rect x="95" y="112" width="74" height="30" rx="10"/><text class="name" x="132" y="132">bank</text></g>
+<g class="blue"><rect x="95" y="62" width="74" height="26" rx="8.66667"/></g>
+<g class="red"><rect x="95" y="28" width="74" height="26" rx="8.66667"/></g>
+<g class="arrows " marker-end="url(#bilstm-head)"><path d="M171 75L184 75"/></g>
+<g class="arrows " marker-end="url(#bilstm-head)"><path d="M184 41L171 41"/></g>
+<g class="plain"><rect x="186" y="112" width="74" height="30" rx="10"/><text class="name" x="223" y="132">was</text></g>
+<g class="blue"><rect x="186" y="62" width="74" height="26" rx="8.66667"/></g>
+<g class="red"><rect x="186" y="28" width="74" height="26" rx="8.66667"/></g>
+<g class="arrows " marker-end="url(#bilstm-head)"><path d="M262 75L275 75"/></g>
+<g class="arrows " marker-end="url(#bilstm-head)"><path d="M275 41L262 41"/></g>
+<g class="plain"><rect x="277" y="112" width="74" height="30" rx="10"/><text class="name" x="314" y="132">steep</text></g>
+<g class="blue"><rect x="277" y="62" width="74" height="26" rx="8.66667"/></g>
+<g class="red"><rect x="277" y="28" width="74" height="26" rx="8.66667"/></g>
+<text x="41" y="80" text-anchor="middle" class="small">forward</text>
+<text x="314" y="46" text-anchor="middle" class="small">backward</text>
+<text x="180" y="168" text-anchor="middle" class="note">each word knows both sides</text>
+<g class="arrows " marker-end="url(#bilstm-head)"><path d="M41 110L41 92"/></g>
+<g class="arrows " marker-end="url(#bilstm-head)"><path d="M132 110L132 92"/></g>
+<g class="arrows " marker-end="url(#bilstm-head)"><path d="M223 110L223 92"/></g>
+<g class="arrows " marker-end="url(#bilstm-head)"><path d="M314 110L314 92"/></g>
+</svg>

@@ -1,0 +1,17 @@
+<svg viewBox="0 0 360 262" role="img" aria-label="A new field passes through the model, the table, the API, the form and the list">
+<defs><marker id="new-field-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="green"><rect x="4" y="6" width="104" height="38" rx="10"/><text class="name" x="56" y="30">Model</text></g>
+<text x="122" y="30" class="code-label">phone = db.Column(…)</text>
+<g class="arrows " marker-end="url(#new-field-head)"><path d="M56 46L56 54"/></g>
+<g class="green"><rect x="4" y="57" width="104" height="38" rx="10"/><text class="name" x="56" y="81">Table</text></g>
+<text x="122" y="81" class="label">migration, old rows too</text>
+<g class="arrows " marker-end="url(#new-field-head)"><path d="M56 97L56 105"/></g>
+<g class="violet"><rect x="4" y="108" width="104" height="38" rx="10"/><text class="name" x="56" y="132">API</text></g>
+<text x="122" y="132" class="label">read it, send it</text>
+<g class="arrows " marker-end="url(#new-field-head)"><path d="M56 148L56 156"/></g>
+<g class="blue"><rect x="4" y="159" width="104" height="38" rx="10"/><text class="name" x="56" y="183">Form</text></g>
+<text x="122" y="183" class="code-label">v-model=&quot;form.phone&quot;</text>
+<g class="arrows " marker-end="url(#new-field-head)"><path d="M56 199L56 207"/></g>
+<g class="blue"><rect x="4" y="210" width="104" height="38" rx="10"/><text class="name" x="56" y="234">List</text></g>
+<text x="122" y="234" class="code-label">{{ user.phone }}</text>
+</svg>

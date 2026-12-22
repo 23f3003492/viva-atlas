@@ -1,0 +1,16 @@
+<svg viewBox="0 0 360 268" role="img" aria-label="The same sales by day, by week and by month">
+<text x="4" y="36" class="head-text red">By day</text>
+<text x="4" y="56" class="small">jumps too much</text>
+<g class="axis"><path d="M116 6V78H354"/></g>
+<g class="curve red"><path d="M116 52.9L118.6 49.1L121.3 48.3L123.9 45.3L126.6 34.6L129.2 30.8L131.9 34.6L134.5 56.7L137.2 52.1L139.8 46.8L142.4 46.8L145.1 36.9L147.7 31.6L150.4 31.6L153 54.4L155.7 45.3L158.3 46.8L161 43L163.6 37.7L166.2 22.4L168.9 29.3L171.5 52.1L174.2 52.1L176.8 49.1L179.5 46.8L182.1 38.4L184.8 24L187.4 32.3L190 48.3L192.7 54.4L195.3 45.3L198 46L200.6 37.7L203.3 26.2L205.9 29.3L208.6 50.6L211.2 48.3L213.8 49.1L216.5 43.8L219.1 29.3L221.8 20.2L224.4 29.3L227.1 46.8L229.7 49.1L232.4 44.5L235 41.5L237.6 35.4L240.3 25.5L242.9 27.8L245.6 46.8L248.2 49.1L250.9 44.5L253.5 39.2L256.2 34.6L258.8 14.8L261.4 20.9L264.1 45.3L266.7 43.8L269.4 42.2L272 34.6L274.7 31.6L277.3 17.9L280 23.2L282.6 50.6L285.2 51.4L287.9 47.6L290.5 39.9L293.2 30.1L295.8 20.9L298.5 29.3L301.1 48.3L303.8 46.8L306.4 44.5L309 38.4L311.7 27L314.3 14.8L317 20.9L319.6 49.8L322.3 49.1L324.9 43L327.6 37.7L330.2 27.8L332.8 12.5L335.5 19.4L338.1 43.8L340.8 49.8L343.4 45.3L346.1 37.7L348.7 27L351.4 17.9L354 17.1"/></g>
+<text x="4" y="124" class="head-text green">By week</text>
+<text x="4" y="144" class="small">the direction</text>
+<text x="4" y="160" class="small">is clear</text>
+<g class="axis"><path d="M116 94V166H354"/></g>
+<g class="curve green"><path d="M116 112.7L135.8 114.2L155.7 109.1L175.5 112.5L195.3 110.9L215.2 107.4L235 107.4L254.8 103L274.7 100.5L294.5 107.2L314.3 101L334.2 100.7L354 100.5"/></g>
+<text x="4" y="212" class="head-text blue">By month</text>
+<text x="4" y="232" class="small">the weeks</text>
+<text x="4" y="248" class="small">are gone</text>
+<g class="axis"><path d="M116 182V254H354"/></g>
+<g class="curve blue"><path d="M116 200.2L235 193.5L354 188.5"/></g>
+</svg>

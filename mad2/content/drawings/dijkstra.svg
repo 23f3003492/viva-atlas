@@ -1,0 +1,12 @@
+<svg viewBox="0 0 360 176" role="img" aria-label="The direct way from A to C costs 7. The way through B costs 2 + 3 = 5 and is shorter">
+<g class="arrows "><path d="M88 100L272 100"/></g>
+<g class="arrows green"><path d="M88 86L152 50"/></g>
+<g class="arrows green"><path d="M208 50L272 86"/></g>
+<g class="blue"><rect x="34" y="80" width="52" height="40" rx="10"/><text class="name" x="60" y="105">A</text></g>
+<g class="violet"><rect x="154" y="14" width="52" height="40" rx="10"/><text class="name" x="180" y="39">B</text></g>
+<g class="green"><rect x="274" y="80" width="52" height="40" rx="10"/><text class="name" x="300" y="105">C</text></g>
+<text x="108" y="62" text-anchor="end" class="head-text">2</text>
+<text x="252" y="62" class="head-text">3</text>
+<text x="180" y="120" text-anchor="middle" class="head-text">7</text>
+<text x="180" y="156" text-anchor="middle" class="label">through B: 2 + 3 = 5, so shorter than 7</text>
+</svg>

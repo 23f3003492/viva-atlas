@@ -1,0 +1,19 @@
+<svg viewBox="0 0 360 176" role="img" aria-label="Point to point: one receiver takes the job. Publish and subscribe: everyone gets a copy">
+<defs><marker id="pub-sub-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="18" class="head-text violet">One receiver</text>
+<g class="violet"><rect x="4" y="66" width="60" height="36" rx="10"/><text class="name" x="34" y="89">Job</text></g>
+<g class="plain"><rect x="112" y="30" width="60" height="32" rx="10"/><text class="name" x="142" y="51">A</text></g>
+<g class="green"><rect x="112" y="68" width="60" height="32" rx="10"/><text class="name" x="142" y="89">B</text></g>
+<g class="plain"><rect x="112" y="106" width="60" height="32" rx="10"/><text class="name" x="142" y="127">C</text></g>
+<g class="arrows " marker-end="url(#pub-sub-head)"><path d="M68 84L108 84"/></g>
+<text x="196" y="18" class="head-text blue">Everyone</text>
+<g class="blue"><rect x="196" y="66" width="60" height="36" rx="10"/><text class="name" x="226" y="89">News</text></g>
+<g class="green"><rect x="296" y="30" width="60" height="32" rx="10"/><text class="name" x="326" y="51">A</text></g>
+<g class="arrows " marker-end="url(#pub-sub-head)"><path d="M260 84L292 46"/></g>
+<g class="green"><rect x="296" y="68" width="60" height="32" rx="10"/><text class="name" x="326" y="89">B</text></g>
+<g class="arrows " marker-end="url(#pub-sub-head)"><path d="M260 84L292 84"/></g>
+<g class="green"><rect x="296" y="106" width="60" height="32" rx="10"/><text class="name" x="326" y="127">C</text></g>
+<g class="arrows " marker-end="url(#pub-sub-head)"><path d="M260 84L292 122"/></g>
+<text x="88" y="164" text-anchor="middle" class="label">Celery</text>
+<text x="276" y="164" text-anchor="middle" class="label">like a radio station</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg viewBox="0 0 360 196" role="img" aria-label="By units biscuits win, by revenue rice, by profit shampoo">
+<text x="84" y="18" class="head-text">Units</text>
+<g class="green"><rect x="84" y="32" width="80" height="22" rx="2"/></g>
+<text x="84" y="70" class="small">400</text>
+<text x="4" y="49" class="head-text">Biscuits</text>
+<g class="plain"><rect x="84" y="84" width="24" height="22" rx="2"/></g>
+<text x="84" y="122" class="small">120</text>
+<text x="4" y="101" class="head-text">Rice</text>
+<g class="plain"><rect x="84" y="136" width="8" height="22" rx="2"/></g>
+<text x="84" y="174" class="small">40</text>
+<text x="4" y="153" class="head-text">Shampoo</text>
+<text x="178" y="18" class="head-text">Revenue</text>
+<g class="plain"><rect x="178" y="32" width="44.4444" height="22" rx="2"/></g>
+<text x="178" y="70" class="small">4,000</text>
+<g class="green"><rect x="178" y="84" width="80" height="22" rx="2"/></g>
+<text x="178" y="122" class="small">7,200</text>
+<g class="plain"><rect x="178" y="136" width="53.3333" height="22" rx="2"/></g>
+<text x="178" y="174" class="small">4,800</text>
+<text x="272" y="18" class="head-text">Profit</text>
+<g class="plain"><rect x="272" y="32" width="22.8571" height="22" rx="2"/></g>
+<text x="272" y="70" class="small">400</text>
+<g class="plain"><rect x="272" y="84" width="40" height="22" rx="2"/></g>
+<text x="272" y="122" class="small">700</text>
+<g class="green"><rect x="272" y="136" width="80" height="22" rx="2"/></g>
+<text x="272" y="174" class="small">1,400</text>
+<text x="180" y="192" text-anchor="middle" class="note">three rulers, three winners</text>
+</svg>

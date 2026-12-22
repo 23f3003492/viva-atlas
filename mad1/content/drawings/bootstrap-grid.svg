@@ -1,0 +1,24 @@
+<svg viewBox="0 0 360 208" role="img" aria-label="Three columns with col-md-4 stand side by side on a laptop and below each other on a phone">
+<text x="4" y="18" class="head-text blue">Laptop: three col-md-4</text>
+<rect class="outline" x="4" y="30" width="17" height="12" rx="3"/>
+<rect class="outline" x="23" y="30" width="17" height="12" rx="3"/>
+<rect class="outline" x="42" y="30" width="17" height="12" rx="3"/>
+<rect class="outline" x="61" y="30" width="17" height="12" rx="3"/>
+<rect class="outline" x="80" y="30" width="17" height="12" rx="3"/>
+<rect class="outline" x="99" y="30" width="17" height="12" rx="3"/>
+<rect class="outline" x="118" y="30" width="17" height="12" rx="3"/>
+<rect class="outline" x="137" y="30" width="17" height="12" rx="3"/>
+<rect class="outline" x="156" y="30" width="17" height="12" rx="3"/>
+<rect class="outline" x="175" y="30" width="17" height="12" rx="3"/>
+<rect class="outline" x="194" y="30" width="17" height="12" rx="3"/>
+<rect class="outline" x="213" y="30" width="17" height="12" rx="3"/>
+<g class="blue"><rect x="4" y="50" width="72" height="60" rx="10"/><text class="name" x="40" y="77">4</text><text class="sub" x="40" y="96">units</text></g>
+<g class="blue"><rect x="80" y="50" width="72" height="60" rx="10"/><text class="name" x="116" y="77">4</text><text class="sub" x="116" y="96">units</text></g>
+<g class="blue"><rect x="156" y="50" width="72" height="60" rx="10"/><text class="name" x="192" y="77">4</text><text class="sub" x="192" y="96">units</text></g>
+<text x="262" y="18" class="head-text green">Phone</text>
+<g class="green"><rect x="262" y="30" width="94" height="38" rx="10"/><text class="name" x="309" y="54">col-md-4</text></g>
+<g class="green"><rect x="262" y="76" width="94" height="38" rx="10"/><text class="name" x="309" y="100">col-md-4</text></g>
+<g class="green"><rect x="262" y="122" width="94" height="38" rx="10"/><text class="name" x="309" y="146">col-md-4</text></g>
+<text x="116" y="140" text-anchor="middle" class="label">every row has 12 units</text>
+<text x="309" y="194" text-anchor="middle" class="label">they stack</text>
+</svg>

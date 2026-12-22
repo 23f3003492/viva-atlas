@@ -1,0 +1,12 @@
+<svg viewBox="0 0 360 216" role="img" aria-label="The browser blocks reading from another origin unless that server allows it">
+<defs><marker id="cors-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="8" width="140" height="50" rx="10"/><text class="name" x="74" y="30">Your page</text><text class="sub" x="74" y="49">localhost:5173</text></g>
+<g class="green"><rect x="216" y="8" width="140" height="50" rx="10"/><text class="name" x="286" y="30">Other server</text><text class="sub" x="286" y="49">localhost:5000</text></g>
+<g class="arrows " marker-end="url(#cors-head)"><path d="M148 24L212 24"/></g>
+<g class="arrows " marker-end="url(#cors-head)"><path d="M212 44L148 44"/></g>
+<text x="4" y="98" class="head-text red">Without a CORS header</text>
+<text x="4" y="118" class="label">the browser hides the answer from the script</text>
+<text x="4" y="158" class="head-text green">With &quot;allow localhost:5173&quot;</text>
+<text x="4" y="178" class="label">the script may read it</text>
+<text x="4" y="208" class="note">The other server decides, not you</text>
+</svg>

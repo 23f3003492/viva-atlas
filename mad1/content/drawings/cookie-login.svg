@@ -1,0 +1,15 @@
+<svg viewBox="0 0 360 236" role="img" aria-label="After login the browser stores a cookie and sends it with every request, so the server recognises the user">
+<defs><marker id="cookie-login-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="8" y="8" width="120" height="40" rx="10"/><text class="name" x="68" y="33">Browser</text></g>
+<g class="green"><rect x="232" y="8" width="120" height="40" rx="10"/><text class="name" x="292" y="33">Server</text></g>
+<g class="arrows life"><path d="M68 48L68 228"/></g>
+<g class="arrows life"><path d="M292 48L292 228"/></g>
+<g class="arrows " marker-end="url(#cookie-login-head)"><path d="M68 88L288 88"/></g>
+<text x="78" y="80" class="label"><tspan>1</tspan> email and password</text>
+<g class="arrows " marker-end="url(#cookie-login-head)"><path d="M292 124L72 124"/></g>
+<text x="78" y="116" class="label"><tspan>2</tspan> here is your cookie</text>
+<g class="arrows " marker-end="url(#cookie-login-head)"><path d="M68 172L288 172"/></g>
+<text x="78" y="164" class="label"><tspan>3</tspan> GET /bookings + cookie</text>
+<g class="arrows " marker-end="url(#cookie-login-head)"><path d="M292 208L72 208"/></g>
+<text x="78" y="200" class="label"><tspan>4</tspan> Asha&#x27;s bookings</text>
+</svg>

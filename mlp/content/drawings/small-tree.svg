@@ -1,0 +1,18 @@
+<svg viewBox="0 0 360 210" role="img" aria-label="A decision tree: area at most 80? City Pune? The leaves give the answer">
+<defs><marker id="small-tree-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="100" y="6" width="160" height="40" rx="10"/><text class="name" x="180" y="31">area ≤ 80?</text></g>
+<g class="arrows " marker-end="url(#small-tree-head)"><path d="M140 50L84 82"/></g>
+<g class="arrows " marker-end="url(#small-tree-head)"><path d="M220 50L276 82"/></g>
+<text x="98" y="66" text-anchor="end" class="label">yes</text>
+<text x="262" y="66" class="label">no</text>
+<g class="green"><rect x="24" y="86" width="120" height="38" rx="10"/><text class="name" x="84" y="110">cheap</text></g>
+<g class="blue"><rect x="204" y="86" width="148" height="38" rx="10"/><text class="name" x="278" y="110">in the city?</text></g>
+<g class="arrows " marker-end="url(#small-tree-head)"><path d="M240 128L206 160"/></g>
+<g class="arrows " marker-end="url(#small-tree-head)"><path d="M316 128L326 160"/></g>
+<text x="214" y="146" text-anchor="end" class="label">no</text>
+<text x="330" y="146" class="label">yes</text>
+<g class="violet"><rect x="140" y="164" width="104" height="38" rx="10"/><text class="name" x="192" y="188">medium</text></g>
+<g class="red"><rect x="254" y="164" width="102" height="38" rx="10"/><text class="name" x="305" y="188">expensive</text></g>
+<text x="4" y="160" class="label">question: node</text>
+<text x="4" y="180" class="label">answer: leaf</text>
+</svg>

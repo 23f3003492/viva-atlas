@@ -1,0 +1,13 @@
+<svg viewBox="0 0 360 222" role="img" aria-label="Two products with the same mean of 50: one steady, one jumping">
+<text x="4" y="20" class="head-text green">Milk: mean 50, standard deviation 1</text>
+<g class="axis"><path d="M14 28V94H350"/></g>
+<g class="curve dashed plain"><path d="M14 61L350 61"/></g>
+<g class="curve green"><path d="M30.8 61L64.4 62.3L98 60.3L131.6 59.7L165.2 61.7L198.8 61L232.4 60.3L266 62.3L299.6 61L333.2 60.3"/></g>
+<g class="dots green"><circle cx="30.8" cy="61" r="3.2"/><circle cx="64.4" cy="62.3" r="3.2"/><circle cx="98" cy="60.3" r="3.2"/><circle cx="131.6" cy="59.7" r="3.2"/><circle cx="165.2" cy="61.7" r="3.2"/><circle cx="198.8" cy="61" r="3.2"/><circle cx="232.4" cy="60.3" r="3.2"/><circle cx="266" cy="62.3" r="3.2"/><circle cx="299.6" cy="61" r="3.2"/><circle cx="333.2" cy="60.3" r="3.2"/></g>
+<text x="4" y="124" class="head-text red">Cake: mean 50, standard deviation 29</text>
+<g class="axis"><path d="M14 132V198H350"/></g>
+<g class="curve dashed plain"><path d="M14 165L350 165"/></g>
+<g class="curve red"><path d="M30.8 190.1L64.4 142.6L98 171.6L131.6 138.6L165.2 183.5L198.8 154.4L232.4 191.4L266 146.5L299.6 178.2L333.2 153.1"/></g>
+<g class="dots red"><circle cx="30.8" cy="190.1" r="3.2"/><circle cx="64.4" cy="142.6" r="3.2"/><circle cx="98" cy="171.6" r="3.2"/><circle cx="131.6" cy="138.6" r="3.2"/><circle cx="165.2" cy="183.5" r="3.2"/><circle cx="198.8" cy="154.4" r="3.2"/><circle cx="232.4" cy="191.4" r="3.2"/><circle cx="266" cy="146.5" r="3.2"/><circle cx="299.6" cy="178.2" r="3.2"/><circle cx="333.2" cy="153.1" r="3.2"/></g>
+<text x="180" y="218" text-anchor="middle" class="note">ten days, dashed: the mean</text>
+</svg>

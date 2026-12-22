@@ -1,0 +1,18 @@
+<svg viewBox="0 0 360 254" role="img" aria-label="When a parent is deleted, its children can lose the link, be deleted too, or the parent is only marked inactive">
+<defs><marker id="delete-parent-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="red"><rect x="105" y="4" width="150" height="36" rx="10"/><text class="name" x="180" y="27">Item is deleted</text></g>
+<g class="arrows " marker-end="url(#delete-parent-head)"><path d="M180 42L59 74"/></g>
+<g class="plain"><rect x="4" y="80" width="110" height="40" rx="10"/><text class="name" x="59" y="105">Default</text></g>
+<text x="59" y="144" text-anchor="middle" class="label">link becomes</text>
+<text x="59" y="163" text-anchor="middle" class="label">NULL</text>
+<g class="arrows " marker-end="url(#delete-parent-head)"><path d="M180 42L180 74"/></g>
+<g class="red"><rect x="125" y="80" width="110" height="40" rx="10"/><text class="name" x="180" y="105">cascade</text></g>
+<text x="180" y="144" text-anchor="middle" class="label">bookings are</text>
+<text x="180" y="163" text-anchor="middle" class="label">deleted too</text>
+<g class="arrows " marker-end="url(#delete-parent-head)"><path d="M180 42L301 74"/></g>
+<g class="green"><rect x="246" y="80" width="110" height="40" rx="10"/><text class="name" x="301" y="105">Inactive</text></g>
+<text x="301" y="144" text-anchor="middle" class="label">nothing deleted,</text>
+<text x="301" y="163" text-anchor="middle" class="label">history stays</text>
+<text x="180" y="204" text-anchor="middle" class="head-text">What should happen to the bookings?</text>
+<text x="180" y="228" text-anchor="middle" class="note">You decide with cascade, or with a status</text>
+</svg>

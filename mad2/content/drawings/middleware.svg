@@ -1,0 +1,9 @@
+<svg viewBox="0 0 360 130" role="img" aria-label="Every request passes the middleware before the route, and every answer passes it on the way back">
+<defs><marker id="middleware-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="plain"><rect x="4" y="34" width="84" height="44" rx="10"/><text class="name" x="46" y="61">Request</text></g>
+<g class="arrows " marker-end="url(#middleware-head)"><path d="M92 56L118 56"/></g>
+<g class="violet"><rect x="124" y="14" width="112" height="84" rx="10"/><text class="name" x="180" y="53">Middleware</text><text class="sub" x="180" y="72">log, token</text></g>
+<g class="arrows " marker-end="url(#middleware-head)"><path d="M240 56L266 56"/></g>
+<g class="green"><rect x="272" y="34" width="84" height="44" rx="10"/><text class="name" x="314" y="61">Route</text></g>
+<text x="180" y="122" text-anchor="middle" class="note">one place for what all requests need</text>
+</svg>

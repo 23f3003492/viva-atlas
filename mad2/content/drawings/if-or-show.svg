@@ -1,0 +1,13 @@
+<svg viewBox="0 0 360 160" role="img" aria-label="v-if false: the element does not exist. v-show false: it exists but is invisible">
+<text x="4" y="18" class="head-text blue">v-if = false</text>
+<rect class="group " x="4" y="28" width="166" height="78" rx="14"/>
+<g class="plain"><rect x="16" y="38" width="142" height="26" rx="8.66667"/><text class="name" x="87" y="56">title</text></g>
+<text x="87" y="90" text-anchor="middle" class="note">nothing here</text>
+<text x="190" y="18" class="head-text violet">v-show = false</text>
+<rect class="group " x="190" y="28" width="166" height="78" rx="14"/>
+<g class="plain"><rect x="202" y="38" width="142" height="26" rx="8.66667"/><text class="name" x="273" y="56">title</text></g>
+<rect class="group" x="202" y="70" width="142" height="28" rx="8"/>
+<text x="273" y="89" text-anchor="middle" class="note">there, but hidden</text>
+<text x="87" y="132" text-anchor="middle" class="label">built when needed</text>
+<text x="273" y="132" text-anchor="middle" class="label">quick to switch</text>
+</svg>

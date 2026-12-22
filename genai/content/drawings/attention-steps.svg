@@ -1,0 +1,17 @@
+<svg viewBox="0 0 360 258" role="img" aria-label="Attention in four steps: compare queries with keys, scale, softmax, mix the values">
+<defs><marker id="attention-steps-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="44" width="104" height="40" rx="10"/><text class="name" x="56" y="69">Q × Kᵀ</text></g>
+<text x="124" y="69" class="label">compare question and label</text>
+<g class="arrows " marker-end="url(#attention-steps-head)"><path d="M56 86L56 96"/></g>
+<g class="plain"><rect x="4" y="98" width="104" height="40" rx="10"/><text class="name" x="56" y="123">÷ √d</text></g>
+<text x="124" y="123" class="label">keep the numbers calm</text>
+<g class="arrows " marker-end="url(#attention-steps-head)"><path d="M56 140L56 150"/></g>
+<g class="violet"><rect x="4" y="152" width="104" height="40" rx="10"/><text class="name" x="56" y="177">softmax</text></g>
+<text x="124" y="177" class="label">make shares of 100%</text>
+<g class="arrows " marker-end="url(#attention-steps-head)"><path d="M56 194L56 204"/></g>
+<g class="green"><rect x="4" y="206" width="104" height="40" rx="10"/><text class="name" x="56" y="231">× V</text></g>
+<text x="124" y="231" class="label">mix the contents</text>
+<text x="4" y="20" class="head-text">Q: question</text>
+<text x="124" y="20" class="head-text">K: label</text>
+<text x="228" y="20" class="head-text">V: content</text>
+</svg>

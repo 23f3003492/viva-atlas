@@ -1,0 +1,15 @@
+<svg viewBox="0 0 360 206" role="img" aria-label="A static file is sent as it is. A dynamic page is built from a template and data for each user">
+<defs><marker id="static-dynamic-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="8" y="20" class="head-text blue">Static: the same for everyone</text>
+<g class="blue"><rect x="8" y="32" width="120" height="44" rx="10"/><text class="name" x="68" y="59">logo.png</text></g>
+<g class="arrows " marker-end="url(#static-dynamic-head)"><path d="M134 54L224 54"/></g>
+<g class="plain"><rect x="230" y="32" width="122" height="44" rx="10"/><text class="name" x="291" y="59">Browser</text></g>
+<text x="8" y="116" class="head-text green">Dynamic: built for each request</text>
+<g class="green"><rect x="8" y="128" width="90" height="32" rx="10"/><text class="name" x="53" y="149">Template</text></g>
+<g class="green"><rect x="8" y="168" width="90" height="32" rx="10"/><text class="name" x="53" y="189">Data</text></g>
+<g class="arrows " marker-end="url(#static-dynamic-head)"><path d="M102 144L130 158"/></g>
+<g class="arrows " marker-end="url(#static-dynamic-head)"><path d="M102 184L130 170"/></g>
+<g class="green"><rect x="136" y="144" width="76" height="40" rx="10"/><text class="name" x="174" y="169">Flask</text></g>
+<g class="arrows " marker-end="url(#static-dynamic-head)"><path d="M216 164L240 164"/></g>
+<g class="plain"><rect x="246" y="144" width="106" height="40" rx="10"/><text class="name" x="299" y="169">Asha&#x27;s page</text></g>
+</svg>

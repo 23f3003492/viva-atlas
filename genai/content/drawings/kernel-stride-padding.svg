@@ -1,0 +1,185 @@
+<svg viewBox="0 0 360 192" role="img" aria-label="Kernel, stride and padding: with padding 1 a 3 by 3 kernel keeps the size, stride 2 halves it">
+<text x="57" y="16" text-anchor="middle" class="head-text">kernel 3</text>
+<g class="blue"><rect x="22" y="42" width="14" height="14"/></g>
+<g class="blue"><rect x="36" y="42" width="14" height="14"/></g>
+<g class="blue"><rect x="50" y="42" width="14" height="14"/></g>
+<g class="blue"><rect x="64" y="42" width="14" height="14"/></g>
+<g class="blue"><rect x="78" y="42" width="14" height="14"/></g>
+<g class="blue"><rect x="22" y="56" width="14" height="14"/></g>
+<g class="blue"><rect x="36" y="56" width="14" height="14"/></g>
+<g class="blue"><rect x="50" y="56" width="14" height="14"/></g>
+<g class="blue"><rect x="64" y="56" width="14" height="14"/></g>
+<g class="blue"><rect x="78" y="56" width="14" height="14"/></g>
+<g class="blue"><rect x="22" y="70" width="14" height="14"/></g>
+<g class="blue"><rect x="36" y="70" width="14" height="14"/></g>
+<g class="blue"><rect x="50" y="70" width="14" height="14"/></g>
+<g class="blue"><rect x="64" y="70" width="14" height="14"/></g>
+<g class="blue"><rect x="78" y="70" width="14" height="14"/></g>
+<g class="blue"><rect x="22" y="84" width="14" height="14"/></g>
+<g class="blue"><rect x="36" y="84" width="14" height="14"/></g>
+<g class="blue"><rect x="50" y="84" width="14" height="14"/></g>
+<g class="blue"><rect x="64" y="84" width="14" height="14"/></g>
+<g class="blue"><rect x="78" y="84" width="14" height="14"/></g>
+<g class="blue"><rect x="22" y="98" width="14" height="14"/></g>
+<g class="blue"><rect x="36" y="98" width="14" height="14"/></g>
+<g class="blue"><rect x="50" y="98" width="14" height="14"/></g>
+<g class="blue"><rect x="64" y="98" width="14" height="14"/></g>
+<g class="blue"><rect x="78" y="98" width="14" height="14"/></g>
+<g class="curve red"><path d="M22 42h42v42h-42z"/></g><g class="curve green dashed"><path d="M36 42h42v42h-42z"/></g>
+<text x="57" y="152" class="head-text blue mid">5 → 3</text>
+<text x="179" y="16" text-anchor="middle" class="head-text">padding 1</text>
+<g class="plain"><rect x="130" y="28" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="144" y="28" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="158" y="28" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="172" y="28" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="186" y="28" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="200" y="28" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="214" y="28" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="130" y="42" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="144" y="42" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="158" y="42" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="172" y="42" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="186" y="42" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="200" y="42" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="214" y="42" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="130" y="56" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="144" y="56" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="158" y="56" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="172" y="56" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="186" y="56" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="200" y="56" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="214" y="56" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="130" y="70" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="144" y="70" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="158" y="70" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="172" y="70" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="186" y="70" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="200" y="70" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="214" y="70" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="130" y="84" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="144" y="84" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="158" y="84" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="172" y="84" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="186" y="84" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="200" y="84" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="214" y="84" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="130" y="98" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="144" y="98" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="158" y="98" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="172" y="98" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="186" y="98" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="200" y="98" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="214" y="98" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="130" y="112" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="144" y="112" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="158" y="112" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="172" y="112" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="186" y="112" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="200" y="112" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="214" y="112" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="blue"><rect x="144" y="42" width="14" height="14"/></g>
+<g class="blue"><rect x="158" y="42" width="14" height="14"/></g>
+<g class="blue"><rect x="172" y="42" width="14" height="14"/></g>
+<g class="blue"><rect x="186" y="42" width="14" height="14"/></g>
+<g class="blue"><rect x="200" y="42" width="14" height="14"/></g>
+<g class="blue"><rect x="144" y="56" width="14" height="14"/></g>
+<g class="blue"><rect x="158" y="56" width="14" height="14"/></g>
+<g class="blue"><rect x="172" y="56" width="14" height="14"/></g>
+<g class="blue"><rect x="186" y="56" width="14" height="14"/></g>
+<g class="blue"><rect x="200" y="56" width="14" height="14"/></g>
+<g class="blue"><rect x="144" y="70" width="14" height="14"/></g>
+<g class="blue"><rect x="158" y="70" width="14" height="14"/></g>
+<g class="blue"><rect x="172" y="70" width="14" height="14"/></g>
+<g class="blue"><rect x="186" y="70" width="14" height="14"/></g>
+<g class="blue"><rect x="200" y="70" width="14" height="14"/></g>
+<g class="blue"><rect x="144" y="84" width="14" height="14"/></g>
+<g class="blue"><rect x="158" y="84" width="14" height="14"/></g>
+<g class="blue"><rect x="172" y="84" width="14" height="14"/></g>
+<g class="blue"><rect x="186" y="84" width="14" height="14"/></g>
+<g class="blue"><rect x="200" y="84" width="14" height="14"/></g>
+<g class="blue"><rect x="144" y="98" width="14" height="14"/></g>
+<g class="blue"><rect x="158" y="98" width="14" height="14"/></g>
+<g class="blue"><rect x="172" y="98" width="14" height="14"/></g>
+<g class="blue"><rect x="186" y="98" width="14" height="14"/></g>
+<g class="blue"><rect x="200" y="98" width="14" height="14"/></g>
+<g class="curve red"><path d="M130 28h42v42h-42z"/></g><g class="curve green dashed"><path d="M144 28h42v42h-42z"/></g>
+<text x="179" y="152" class="head-text blue mid">5 → 5</text>
+<text x="301" y="16" text-anchor="middle" class="head-text">stride 2</text>
+<g class="plain"><rect x="252" y="28" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="266" y="28" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="280" y="28" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="294" y="28" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="308" y="28" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="322" y="28" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="336" y="28" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="252" y="42" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="266" y="42" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="280" y="42" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="294" y="42" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="308" y="42" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="322" y="42" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="336" y="42" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="252" y="56" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="266" y="56" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="280" y="56" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="294" y="56" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="308" y="56" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="322" y="56" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="336" y="56" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="252" y="70" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="266" y="70" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="280" y="70" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="294" y="70" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="308" y="70" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="322" y="70" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="336" y="70" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="252" y="84" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="266" y="84" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="280" y="84" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="294" y="84" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="308" y="84" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="322" y="84" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="336" y="84" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="252" y="98" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="266" y="98" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="280" y="98" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="294" y="98" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="308" y="98" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="322" y="98" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="336" y="98" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="252" y="112" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="266" y="112" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="280" y="112" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="294" y="112" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="308" y="112" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="322" y="112" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="plain"><rect x="336" y="112" width="14" height="14" style="fill-opacity:0.03"/></g>
+<g class="blue"><rect x="266" y="42" width="14" height="14"/></g>
+<g class="blue"><rect x="280" y="42" width="14" height="14"/></g>
+<g class="blue"><rect x="294" y="42" width="14" height="14"/></g>
+<g class="blue"><rect x="308" y="42" width="14" height="14"/></g>
+<g class="blue"><rect x="322" y="42" width="14" height="14"/></g>
+<g class="blue"><rect x="266" y="56" width="14" height="14"/></g>
+<g class="blue"><rect x="280" y="56" width="14" height="14"/></g>
+<g class="blue"><rect x="294" y="56" width="14" height="14"/></g>
+<g class="blue"><rect x="308" y="56" width="14" height="14"/></g>
+<g class="blue"><rect x="322" y="56" width="14" height="14"/></g>
+<g class="blue"><rect x="266" y="70" width="14" height="14"/></g>
+<g class="blue"><rect x="280" y="70" width="14" height="14"/></g>
+<g class="blue"><rect x="294" y="70" width="14" height="14"/></g>
+<g class="blue"><rect x="308" y="70" width="14" height="14"/></g>
+<g class="blue"><rect x="322" y="70" width="14" height="14"/></g>
+<g class="blue"><rect x="266" y="84" width="14" height="14"/></g>
+<g class="blue"><rect x="280" y="84" width="14" height="14"/></g>
+<g class="blue"><rect x="294" y="84" width="14" height="14"/></g>
+<g class="blue"><rect x="308" y="84" width="14" height="14"/></g>
+<g class="blue"><rect x="322" y="84" width="14" height="14"/></g>
+<g class="blue"><rect x="266" y="98" width="14" height="14"/></g>
+<g class="blue"><rect x="280" y="98" width="14" height="14"/></g>
+<g class="blue"><rect x="294" y="98" width="14" height="14"/></g>
+<g class="blue"><rect x="308" y="98" width="14" height="14"/></g>
+<g class="blue"><rect x="322" y="98" width="14" height="14"/></g>
+<g class="curve red"><path d="M252 28h42v42h-42z"/></g><g class="curve green dashed"><path d="M280 28h42v42h-42z"/></g>
+<text x="301" y="152" class="head-text blue mid">5 → 3</text>
+<text x="180" y="182" text-anchor="middle" class="note">red: first position, green: the next one</text>
+</svg>

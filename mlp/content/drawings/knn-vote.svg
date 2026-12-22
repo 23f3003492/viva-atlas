@@ -1,0 +1,11 @@
+<svg viewBox="0 0 360 190" role="img" aria-label="The new point asks its five nearest neighbours: three red, two blue, so red">
+<g class="axis"><path d="M141.4 82.1L164.5 70.6"/><path d="M141.4 82.1L115.3 90.8"/><path d="M141.4 82.1L129.8 47.5"/><path d="M141.4 82.1L170.3 105.2"/><path d="M141.4 82.1L103.7 125.4"/></g>
+<g class="dots blue"><circle cx="48.7" cy="119.6" r="7"/><circle cx="71.9" cy="56.2" r="7"/><circle cx="54.5" cy="85" r="7"/><circle cx="103.7" cy="125.4" r="7"/><circle cx="115.3" cy="90.8" r="7"/></g>
+<g class="dots red"><circle cx="129.8" cy="47.5" r="7"/><circle cx="164.5" cy="70.6" r="7"/><circle cx="170.3" cy="105.2" r="7"/><circle cx="199.3" cy="61.9" r="7"/><circle cx="213.7" cy="113.8" r="7"/></g>
+<g class="dots green"><circle cx="141.4" cy="82.1" r="9"/></g>
+<text x="141.4" y="87.1" text-anchor="middle" class="head-text">?</text>
+<text x="248" y="58" class="head-text">K = 5</text>
+<text x="248" y="82" class="head-text red">3 red</text>
+<text x="248" y="104" class="head-text blue">2 blue</text>
+<text x="248" y="134" class="label">So: red</text>
+</svg>

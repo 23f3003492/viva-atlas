@@ -1,0 +1,20 @@
+<svg viewBox="0 0 360 252" role="img" aria-label="The five steps of a training loop: clear, predict, measure, find the causes, improve">
+<defs><marker id="training-loop-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker><marker id="training-loop-skip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head skip" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="plain"><rect x="4" y="4" width="100" height="36" rx="10"/><text class="name" x="54" y="27">Clear</text></g>
+<text x="118" y="27" class="code-label">optimizer.zero_grad()</text>
+<g class="arrows " marker-end="url(#training-loop-head)"><path d="M54 42L54 51"/></g>
+<g class="blue"><rect x="4" y="53" width="100" height="36" rx="10"/><text class="name" x="54" y="76">Predict</text></g>
+<text x="118" y="76" class="code-label">scores = model(x)</text>
+<g class="arrows " marker-end="url(#training-loop-head)"><path d="M54 91L54 100"/></g>
+<g class="red"><rect x="4" y="102" width="100" height="36" rx="10"/><text class="name" x="54" y="125">Measure</text></g>
+<text x="118" y="125" class="code-label">loss = loss_fn(scores, y)</text>
+<g class="arrows " marker-end="url(#training-loop-head)"><path d="M54 140L54 149"/></g>
+<g class="violet"><rect x="4" y="151" width="100" height="36" rx="10"/><text class="name" x="54" y="174">Causes</text></g>
+<text x="118" y="174" class="code-label">loss.backward()</text>
+<g class="arrows " marker-end="url(#training-loop-head)"><path d="M54 189L54 198"/></g>
+<g class="green"><rect x="4" y="200" width="100" height="36" rx="10"/><text class="name" x="54" y="223">Improve</text></g>
+<text x="118" y="223" class="code-label">optimizer.step()</text>
+<g class="skips " marker-end="url(#training-loop-skip)"><path d="M290 218L344 218L344 22L300 22"/></g>
+<text x="334" y="166" text-anchor="end" class="small">next</text>
+<text x="334" y="182" text-anchor="end" class="small">batch</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg viewBox="0 0 360 176" role="img" aria-label="Cookie, localStorage and sessionStorage: how long they stay and whether they are sent">
+<g class="blue"><rect x="4" y="8" width="352" height="25" rx="5"/></g>
+<text x="12" y="25" class="cell-head"></text>
+<text x="124" y="25" class="cell-head">stays until</text>
+<text x="246" y="25" class="cell-head">sent to server</text>
+<text x="12" y="50" class="cell">cookie</text>
+<text x="124" y="50" class="cell">its expiry date</text>
+<text x="246" y="50" class="cell">always</text>
+<text x="12" y="75" class="cell">localStorage</text>
+<text x="124" y="75" class="cell">you delete it</text>
+<text x="246" y="75" class="cell">never</text>
+<text x="12" y="100" class="cell">sessionStorage</text>
+<text x="124" y="100" class="cell">the tab closes</text>
+<text x="246" y="100" class="cell">never</text>
+<rect class="outline" x="4" y="8" width="352" height="100" rx="5"/>
+<text x="4" y="134" class="label">Survive a refresh: all three</text>
+<text x="4" y="158" class="label">Hidden from JavaScript: only a cookie (HttpOnly)</text>
+</svg>

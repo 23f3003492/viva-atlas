@@ -1,0 +1,15 @@
+<svg viewBox="0 0 360 186" role="img" aria-label="An agent thinks, calls a tool through your program, gets the result and thinks again">
+<defs><marker id="agent-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="violet"><rect x="4" y="30" width="120" height="52" rx="10"/><text class="name" x="64" y="53">LLM</text><text class="sub" x="64" y="72">decides</text></g>
+<g class="blue"><rect x="236" y="30" width="120" height="52" rx="10"/><text class="name" x="296" y="53">Your code</text><text class="sub" x="296" y="72">checks, calls</text></g>
+<g class="green"><rect x="236" y="122" width="120" height="44" rx="10"/><text class="name" x="296" y="149">Tool, API</text></g>
+<g class="arrows " marker-end="url(#agent-head)"><path d="M128 44L232 44"/></g>
+<text x="180" y="36" text-anchor="middle" class="small">&quot;weather, Pune&quot;</text>
+<g class="arrows " marker-end="url(#agent-head)"><path d="M232 68L128 68"/></g>
+<text x="180" y="86" text-anchor="middle" class="small">&quot;31 degrees&quot;</text>
+<g class="arrows " marker-end="url(#agent-head)"><path d="M280 86L280 118"/></g>
+<g class="arrows " marker-end="url(#agent-head)"><path d="M312 118L312 86"/></g>
+<g class="arrows " marker-end="url(#agent-head)"><path d="M64 86L64 122"/></g>
+<g class="red"><rect x="4" y="126" width="120" height="40" rx="10"/><text class="name" x="64" y="151">Answer</text></g>
+<text x="74" y="108" class="small">when done</text>
+</svg>

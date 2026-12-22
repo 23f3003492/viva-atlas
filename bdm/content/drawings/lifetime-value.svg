@@ -1,0 +1,12 @@
+<svg viewBox="0 0 360 118" role="img" aria-label="200 rupees times 50 visits times 3 years times 20 percent margin is 6000 rupees">
+<defs><marker id="lifetime-value-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="6" width="76" height="50" rx="10"/><text class="name" x="42" y="28">200</text><text class="sub" x="42" y="47">per visit</text></g>
+<text x="88" y="36" text-anchor="middle" class="head-text">×</text>
+<g class="blue"><rect x="96" y="6" width="76" height="50" rx="10"/><text class="name" x="134" y="28">50</text><text class="sub" x="134" y="47">visits</text></g>
+<text x="180" y="36" text-anchor="middle" class="head-text">×</text>
+<g class="violet"><rect x="188" y="6" width="76" height="50" rx="10"/><text class="name" x="226" y="28">3</text><text class="sub" x="226" y="47">years</text></g>
+<text x="272" y="36" text-anchor="middle" class="head-text">×</text>
+<g class="violet"><rect x="280" y="6" width="76" height="50" rx="10"/><text class="name" x="318" y="28">20%</text><text class="sub" x="318" y="47">margin</text></g>
+<g class="arrows " marker-end="url(#lifetime-value-head)"><path d="M180 60L180 76"/></g>
+<g class="green"><rect x="90" y="80" width="180" height="34" rx="10"/><text class="name" x="180" y="102">= 6,000 rupees</text></g>
+</svg>

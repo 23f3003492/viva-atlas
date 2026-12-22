@@ -1,0 +1,35 @@
+<svg viewBox="0 0 360 190" role="img" aria-label="A tensor can be a number, a row, a table or a stack of tables">
+<g class="blue"><rect x="10" y="40" width="24" height="24" rx="8"/></g>
+<text x="22" y="104" text-anchor="middle" class="small">number</text>
+<text x="22" y="124" text-anchor="middle" class="code-label">()</text>
+<g class="green"><rect x="62" y="40" width="20" height="20"/></g>
+<g class="green"><rect x="82" y="40" width="20" height="20"/></g>
+<g class="green"><rect x="102" y="40" width="20" height="20"/></g>
+<g class="green"><rect x="122" y="40" width="20" height="20"/></g>
+<text x="102" y="104" text-anchor="middle" class="small">row</text>
+<text x="102" y="124" text-anchor="middle" class="code-label">(4,)</text>
+<g class="violet"><rect x="170" y="22" width="20" height="20"/></g>
+<g class="violet"><rect x="190" y="22" width="20" height="20"/></g>
+<g class="violet"><rect x="210" y="22" width="20" height="20"/></g>
+<g class="violet"><rect x="230" y="22" width="20" height="20"/></g>
+<g class="violet"><rect x="170" y="42" width="20" height="20"/></g>
+<g class="violet"><rect x="190" y="42" width="20" height="20"/></g>
+<g class="violet"><rect x="210" y="42" width="20" height="20"/></g>
+<g class="violet"><rect x="230" y="42" width="20" height="20"/></g>
+<g class="violet"><rect x="170" y="62" width="20" height="20"/></g>
+<g class="violet"><rect x="190" y="62" width="20" height="20"/></g>
+<g class="violet"><rect x="210" y="62" width="20" height="20"/></g>
+<g class="violet"><rect x="230" y="62" width="20" height="20"/></g>
+<text x="210" y="104" text-anchor="middle" class="small">table</text>
+<text x="210" y="124" text-anchor="middle" class="code-label">(3, 4)</text>
+<rect class="solid" x="282" y="30" width="66" height="54"/>
+<g class="red"><rect x="282" y="30" width="66" height="54" rx="10"/></g>
+<rect class="solid" x="274" y="22" width="66" height="54"/>
+<g class="red"><rect x="274" y="22" width="66" height="54" rx="10"/></g>
+<rect class="solid" x="266" y="14" width="66" height="54"/>
+<g class="red"><rect x="266" y="14" width="66" height="54" rx="10"/></g>
+<text x="306" y="104" text-anchor="middle" class="small">stack</text>
+<text x="306" y="124" text-anchor="middle" class="code-label">(3, 3, 4)</text>
+<text x="180" y="158" text-anchor="middle" class="label">(32, 3, 224, 224) = 32 images, 3 colours,</text>
+<text x="180" y="178" text-anchor="middle" class="label">224 high, 224 wide</text>
+</svg>

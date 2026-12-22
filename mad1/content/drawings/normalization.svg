@@ -1,0 +1,41 @@
+<svg viewBox="0 0 360 304" role="img" aria-label="Before: the phone number is stored three times. After: it is stored once and linked">
+<defs><marker id="normalization-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="22" class="head-text red">Before: the same fact three times</text>
+<g class="red"><rect x="4" y="30" width="300" height="25" rx="5"/></g>
+<text x="12" y="47" class="cell-head">course</text>
+<text x="104" y="47" class="cell-head">teacher</text>
+<text x="194" y="47" class="cell-head">phone</text>
+<text x="12" y="72" class="cell">Yoga</text>
+<text x="104" y="72" class="cell">Meera</text>
+<text x="194" y="72" class="cell">555 01</text>
+<text x="12" y="97" class="cell">Art</text>
+<text x="104" y="97" class="cell">Meera</text>
+<text x="194" y="97" class="cell">555 01</text>
+<text x="12" y="122" class="cell">Dance</text>
+<text x="104" y="122" class="cell">Meera</text>
+<text x="194" y="122" class="cell">555 01</text>
+<rect class="outline" x="4" y="30" width="300" height="100" rx="5"/>
+<g class="arrows " marker-end="url(#normalization-head)"><path d="M150 138L150 160"/></g>
+<text x="4" y="186" class="head-text green">After: courses</text>
+<g class="green"><rect x="4" y="194" width="172" height="25" rx="5"/></g>
+<text x="12" y="211" class="cell-head">course</text>
+<text x="92" y="211" class="cell-head">teacher_id</text>
+<text x="12" y="236" class="cell">Yoga</text>
+<text x="92" y="236" class="cell">4</text>
+<text x="12" y="261" class="cell">Art</text>
+<text x="92" y="261" class="cell">4</text>
+<text x="12" y="286" class="cell">Dance</text>
+<text x="92" y="286" class="cell">4</text>
+<rect class="outline" x="4" y="194" width="172" height="100" rx="5"/>
+<text x="196" y="186" class="head-text green">and teachers</text>
+<g class="green"><rect x="196" y="194" width="160" height="25" rx="5"/></g>
+<text x="204" y="211" class="cell-head">id</text>
+<text x="234" y="211" class="cell-head">name</text>
+<text x="298" y="211" class="cell-head">phone</text>
+<text x="204" y="236" class="cell">4</text>
+<text x="234" y="236" class="cell">Meera</text>
+<text x="298" y="236" class="cell">555 01</text>
+<rect class="outline" x="196" y="194" width="160" height="50" rx="5"/>
+<text x="196" y="274" class="label">stored once,</text>
+<text x="196" y="292" class="label">changed once</text>
+</svg>

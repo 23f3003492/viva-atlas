@@ -1,0 +1,20 @@
+<svg viewBox="0 0 360 226" role="img" aria-label="map changes each element, filter keeps some, find returns the first match, reduce makes one value">
+<defs><marker id="array-methods-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="24" class="code-label">[1, 2, 3, 4]</text>
+<g class="blue"><rect x="4" y="40" width="76" height="34" rx="10"/><text class="name code" x="42" y="62">map</text></g>
+<g class="arrows " marker-end="url(#array-methods-head)"><path d="M84 57L108 57"/></g>
+<text x="116" y="62" class="code-label">[2, 4, 6, 8]</text>
+<text x="232" y="62" class="label">each one changed</text>
+<g class="green"><rect x="4" y="86" width="76" height="34" rx="10"/><text class="name code" x="42" y="108">filter</text></g>
+<g class="arrows " marker-end="url(#array-methods-head)"><path d="M84 103L108 103"/></g>
+<text x="116" y="108" class="code-label">[2, 4]</text>
+<text x="232" y="108" class="label">some of them</text>
+<g class="violet"><rect x="4" y="132" width="76" height="34" rx="10"/><text class="name code" x="42" y="154">find</text></g>
+<g class="arrows " marker-end="url(#array-methods-head)"><path d="M84 149L108 149"/></g>
+<text x="116" y="154" class="code-label">2</text>
+<text x="232" y="154" class="label">the first match</text>
+<g class="red"><rect x="4" y="178" width="76" height="34" rx="10"/><text class="name code" x="42" y="200">reduce</text></g>
+<g class="arrows " marker-end="url(#array-methods-head)"><path d="M84 195L108 195"/></g>
+<text x="116" y="200" class="code-label">10</text>
+<text x="232" y="200" class="label">one value of all</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg viewBox="0 0 360 200" role="img" aria-label="5000 random divisions: a gap of 5.0 is rare">
+<g class="axis"><path d="M14 34V144H346"/></g>
+<g class="plain"><rect x="53.8" y="143.4" width="12.3" height="0.6"/><rect x="67.1" y="142.0" width="12.3" height="2.0"/><rect x="80.4" y="137.2" width="12.3" height="6.8"/><rect x="93.7" y="131.1" width="12.3" height="12.9"/><rect x="107" y="114.6" width="12.2" height="29.4"/><rect x="120.2" y="98.2" width="12.3" height="45.8"/><rect x="133.5" y="82.5" width="12.3" height="61.5"/><rect x="146.8" y="62.8" width="12.3" height="81.2"/><rect x="160.1" y="42.5" width="12.3" height="101.5"/><rect x="173.4" y="34.0" width="12.2" height="110.0"/><rect x="186.6" y="49.9" width="12.3" height="94.1"/><rect x="199.9" y="59.3" width="12.3" height="84.7"/><rect x="213.2" y="85.0" width="12.3" height="59.0"/><rect x="226.5" y="97.3" width="12.3" height="46.7"/><rect x="239.8" y="117.7" width="12.2" height="26.3"/><rect x="253" y="130.0" width="12.3" height="14.0"/><rect x="266.3" y="138.8" width="12.3" height="5.2"/><rect x="279.6" y="140.1" width="12.3" height="3.9"/><rect x="292.9" y="143.1" width="12.3" height="0.9"/><rect x="319.4" y="143.8" width="12.3" height="0.2"/></g>
+<g class="curve red"><path d="M263.0 28V144"/></g>
+<text x="263.0" y="20" text-anchor="middle" class="head-text red">your gap: 5.0</text>
+<text x="14" y="20" class="head-text">only chance</text>
+<text x="180.0" y="162" text-anchor="middle" class="small">difference in pieces per day</text>
+<text x="180" y="190" text-anchor="middle" class="head-text">chance does this in 3.2% of the cases</text>
+</svg>

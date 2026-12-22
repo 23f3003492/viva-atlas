@@ -1,0 +1,15 @@
+<svg viewBox="0 0 360 236" role="img" aria-label="With one outlier, MinMax squeezes the normal values together, RobustScaler keeps their spread">
+<text x="4" y="18" class="head-text plain">Original</text>
+<g class="axis"><path d="M10 32H346"/></g>
+<g class="dots plain"><circle cx="42" cy="32" r="4"/><circle cx="58" cy="32" r="4"/><circle cx="66" cy="32" r="4"/><circle cx="74" cy="32" r="4"/><circle cx="90" cy="32" r="4"/><circle cx="98" cy="32" r="4"/><circle cx="106" cy="32" r="4"/><circle cx="330" cy="32" r="4"/></g>
+<text x="4" y="74" class="head-text red">MinMax: 0 to 1</text>
+<g class="axis"><path d="M10 88H346"/></g>
+<g class="dots red"><circle cx="10" cy="88" r="4"/><circle cx="28.7" cy="88" r="4"/><circle cx="38" cy="88" r="4"/><circle cx="47.3" cy="88" r="4"/><circle cx="66" cy="88" r="4"/><circle cx="75.3" cy="88" r="4"/><circle cx="84.7" cy="88" r="4"/><circle cx="346" cy="88" r="4"/></g>
+<text x="4" y="130" class="head-text blue">Standard: mean 0</text>
+<g class="axis"><path d="M10 144H346"/></g>
+<g class="dots blue"><circle cx="46.5" cy="144" r="4"/><circle cx="62.1" cy="144" r="4"/><circle cx="69.9" cy="144" r="4"/><circle cx="77.7" cy="144" r="4"/><circle cx="93.3" cy="144" r="4"/><circle cx="101.1" cy="144" r="4"/><circle cx="108.9" cy="144" r="4"/><circle cx="327.1" cy="144" r="4"/></g>
+<text x="4" y="186" class="head-text green">Robust: median 0</text>
+<g class="axis"><path d="M10 200H346"/></g>
+<g class="dots green"><circle cx="49.3" cy="200" r="4"/><circle cx="68.9" cy="200" r="4"/><circle cx="78.8" cy="200" r="4"/><circle cx="88.6" cy="200" r="4"/><circle cx="108.2" cy="200" r="4"/><circle cx="118.1" cy="200" r="4"/><circle cx="127.9" cy="200" r="4"/><circle cx="346" cy="200" r="4"/></g>
+<text x="346" y="186" text-anchor="end" class="small">outlier: 6.9</text>
+</svg>

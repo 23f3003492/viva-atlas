@@ -1,0 +1,21 @@
+<svg viewBox="0 0 360 196" role="img" aria-label="Polling asks again and again, server-sent events flow one way, WebSockets flow both ways">
+<defs><marker id="live-updates-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="18" class="head-text red">Polling</text>
+<text x="4" y="39" class="label">ask again and again</text>
+<g class="plain"><rect x="196" y="6" width="54" height="38" rx="10"/><text class="name" x="223" y="30">You</text></g>
+<g class="plain"><rect x="300" y="6" width="56" height="38" rx="10"/><text class="name" x="328" y="30">Server</text></g>
+<g class="arrows " marker-end="url(#live-updates-head)"><path d="M254 18L296 18"/></g>
+<g class="arrows " marker-end="url(#live-updates-head)"><path d="M254 26L296 26"/></g>
+<g class="arrows " marker-end="url(#live-updates-head)"><path d="M254 34L296 34"/></g>
+<text x="4" y="82" class="head-text blue">Server-sent events</text>
+<text x="4" y="103" class="label">only the server speaks</text>
+<g class="plain"><rect x="196" y="70" width="54" height="38" rx="10"/><text class="name" x="223" y="94">You</text></g>
+<g class="plain"><rect x="300" y="70" width="56" height="38" rx="10"/><text class="name" x="328" y="94">Server</text></g>
+<g class="arrows " marker-end="url(#live-updates-head)"><path d="M296 89L254 89"/></g>
+<text x="4" y="146" class="head-text green">WebSocket</text>
+<text x="4" y="167" class="label">both speak</text>
+<g class="plain"><rect x="196" y="134" width="54" height="38" rx="10"/><text class="name" x="223" y="158">You</text></g>
+<g class="plain"><rect x="300" y="134" width="56" height="38" rx="10"/><text class="name" x="328" y="158">Server</text></g>
+<g class="arrows " marker-end="url(#live-updates-head)"><path d="M254 147L296 147"/></g>
+<g class="arrows " marker-end="url(#live-updates-head)"><path d="M296 160L254 160"/></g>
+</svg>

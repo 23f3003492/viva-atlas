@@ -1,0 +1,16 @@
+<svg viewBox="0 0 360 226" role="img" aria-label="Before a request with a token, the browser asks with OPTIONS if it is allowed">
+<defs><marker id="preflight-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="6" y="6" width="112" height="38" rx="10"/><text class="name" x="62" y="30">Browser</text></g>
+<g class="arrows life"><path d="M62 44L62 190"/></g>
+<g class="green"><rect x="242" y="6" width="112" height="38" rx="10"/><text class="name" x="298" y="30">Flask</text></g>
+<g class="arrows life"><path d="M298 44L298 190"/></g>
+<g class="arrows " marker-end="url(#preflight-head)"><path d="M62 82L294 82"/></g>
+<text x="72" y="74" class="label"><tspan>1</tspan> OPTIONS: may I?</text>
+<g class="arrows " marker-end="url(#preflight-head)"><path d="M298 116L66 116"/></g>
+<text x="72" y="108" class="label"><tspan>2</tspan> yes, 5173 may</text>
+<g class="arrows " marker-end="url(#preflight-head)"><path d="M62 156L294 156"/></g>
+<text x="72" y="148" class="label"><tspan>3</tspan> the real POST</text>
+<g class="arrows " marker-end="url(#preflight-head)"><path d="M298 184L66 184"/></g>
+<text x="72" y="176" class="label"><tspan>4</tspan> the answer</text>
+<text x="180" y="216" text-anchor="middle" class="note">Steps 1 and 2 are the preflight</text>
+</svg>

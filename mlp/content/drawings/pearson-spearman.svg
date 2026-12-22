@@ -1,0 +1,8 @@
+<svg viewBox="0 0 360 172" role="img" aria-label="A curve that always rises: Pearson is lower, Spearman is exactly 1">
+<g class="axis"><path d="M20 14V146H210"/></g>
+<g class="dots blue"><circle cx="20" cy="145.3" r="3.2"/><circle cx="28.3" cy="145.1" r="3.2"/><circle cx="36.5" cy="144.9" r="3.2"/><circle cx="44.8" cy="144.6" r="3.2"/><circle cx="53" cy="144.3" r="3.2"/><circle cx="61.3" cy="143.8" r="3.2"/><circle cx="69.6" cy="143.3" r="3.2"/><circle cx="77.8" cy="142.6" r="3.2"/><circle cx="86.1" cy="141.7" r="3.2"/><circle cx="94.3" cy="140.7" r="3.2"/><circle cx="102.6" cy="139.3" r="3.2"/><circle cx="110.9" cy="137.6" r="3.2"/><circle cx="119.1" cy="135.5" r="3.2"/><circle cx="127.4" cy="132.8" r="3.2"/><circle cx="135.7" cy="129.5" r="3.2"/><circle cx="143.9" cy="125.3" r="3.2"/><circle cx="152.2" cy="120" r="3.2"/><circle cx="160.4" cy="113.4" r="3.2"/><circle cx="168.7" cy="105.1" r="3.2"/><circle cx="177" cy="94.8" r="3.2"/><circle cx="185.2" cy="81.7" r="3.2"/><circle cx="193.5" cy="65.4" r="3.2"/><circle cx="201.7" cy="45" r="3.2"/><circle cx="210" cy="19.4" r="3.2"/></g>
+<text x="224" y="50" class="head-text blue">Pearson 0.84</text>
+<text x="224" y="70" class="label">not a line</text>
+<text x="224" y="112" class="head-text green">Spearman 1.00</text>
+<text x="224" y="132" class="label">always rises</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg viewBox="0 0 360 184" role="img" aria-label="Props go down from the parent to the child, events go up">
+<defs><marker id="props-emit-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="60" y="6" width="240" height="48" rx="10"/><text class="name" x="180" y="27">Parent</text><text class="sub" x="180" y="46">owns the data</text></g>
+<g class="green"><rect x="60" y="128" width="240" height="48" rx="10"/><text class="name" x="180" y="149">Child</text><text class="sub" x="180" y="168">shows it, asks for changes</text></g>
+<g class="arrows " marker-end="url(#props-emit-head)"><path d="M120 58L120 122"/></g>
+<text x="110" y="95" text-anchor="end" class="head-text blue">props</text>
+<g class="arrows " marker-end="url(#props-emit-head)"><path d="M240 122L240 58"/></g>
+<text x="250" y="95" class="head-text green">emit</text>
+</svg>

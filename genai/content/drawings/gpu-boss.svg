@@ -1,0 +1,17 @@
+<svg viewBox="0 0 360 180" role="img" aria-label="DataParallel has a boss GPU that collects everything. DistributedDataParallel has equal partners">
+<defs><marker id="gpu-boss-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="18" class="head-text red">DataParallel</text>
+<g class="red"><rect x="44" y="30" width="84" height="36" rx="10"/><text class="name" x="86" y="53">GPU 0</text></g>
+<g class="plain"><rect x="4" y="104" width="76" height="36" rx="10"/><text class="name" x="42" y="127">GPU 1</text></g>
+<g class="plain"><rect x="92" y="104" width="76" height="36" rx="10"/><text class="name" x="130" y="127">GPU 2</text></g>
+<g class="arrows " marker-end="url(#gpu-boss-head)"><path d="M66 100L78 70"/></g>
+<g class="arrows " marker-end="url(#gpu-boss-head)"><path d="M110 100L98 70"/></g>
+<text x="87" y="166" text-anchor="middle" class="small">all wait for the boss</text>
+<text x="190" y="18" class="head-text green">Distributed</text>
+<g class="green"><rect x="190" y="60" width="70" height="44" rx="10"/><text class="name" x="225" y="87">GPU 0</text></g>
+<g class="green"><rect x="286" y="60" width="70" height="44" rx="10"/><text class="name" x="321" y="87">GPU 1</text></g>
+<g class="arrows " marker-end="url(#gpu-boss-head)"><path d="M264 74L282 74"/></g>
+<g class="arrows " marker-end="url(#gpu-boss-head)"><path d="M282 90L264 90"/></g>
+<text x="273" y="128" text-anchor="middle" class="small">only the gradients</text>
+<text x="273" y="144" text-anchor="middle" class="small">are exchanged</text>
+</svg>

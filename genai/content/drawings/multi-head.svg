@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 196" role="img" aria-label="Several heads look at the same sentence with different questions, then their notes are joined">
+<defs><marker id="multi-head-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="74" width="66" height="40" rx="10"/><text class="name" x="37" y="99">words</text></g>
+<g class="arrows " marker-end="url(#multi-head-head)"><path d="M74 94L100 30"/></g>
+<g class="violet"><rect x="106" y="10" width="116" height="42" rx="10"/><text class="name" x="164" y="28">Head 1</text><text class="sub" x="164" y="47">who does it?</text></g>
+<g class="arrows " marker-end="url(#multi-head-head)"><path d="M226 31L256 80"/></g>
+<g class="arrows " marker-end="url(#multi-head-head)"><path d="M74 94L100 92"/></g>
+<g class="red"><rect x="106" y="72" width="116" height="42" rx="10"/><text class="name" x="164" y="90">Head 2</text><text class="sub" x="164" y="109">to whom?</text></g>
+<g class="arrows " marker-end="url(#multi-head-head)"><path d="M226 93L256 94"/></g>
+<g class="arrows " marker-end="url(#multi-head-head)"><path d="M74 94L100 154"/></g>
+<g class="green"><rect x="106" y="134" width="116" height="42" rx="10"/><text class="name" x="164" y="152">Head 3</text><text class="sub" x="164" y="171">what tone?</text></g>
+<g class="arrows " marker-end="url(#multi-head-head)"><path d="M226 155L256 108"/></g>
+<g class="blue"><rect x="262" y="70" width="94" height="48" rx="10"/><text class="name" x="309" y="91">join</text><text class="sub" x="309" y="110">and mix</text></g>
+</svg>

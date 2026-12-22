@@ -1,0 +1,16 @@
+<svg viewBox="0 0 360 176" role="img" aria-label="Greedy takes the best first word and ends worse. Beam search keeps two beginnings">
+<defs><marker id="beam-search-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="plain"><rect x="4" y="70" width="58" height="32" rx="10"/><text class="name" x="33" y="91">A</text></g>
+<g class="arrows " marker-end="url(#beam-search-head)"><path d="M66 80L100 42"/></g>
+<g class="arrows " marker-end="url(#beam-search-head)"><path d="M66 92L100 130"/></g>
+<g class="red"><rect x="106" y="22" width="76" height="34" rx="10"/><text class="name" x="144" y="44">nice 0.6</text></g>
+<g class="green"><rect x="106" y="116" width="76" height="34" rx="10"/><text class="name" x="144" y="138">red 0.4</text></g>
+<g class="arrows " marker-end="url(#beam-search-head)"><path d="M186 39L220 39"/></g>
+<g class="arrows " marker-end="url(#beam-search-head)"><path d="M186 133L220 133"/></g>
+<g class="red"><rect x="226" y="22" width="76" height="34" rx="10"/><text class="name" x="264" y="44">one 0.3</text></g>
+<g class="green"><rect x="226" y="116" width="76" height="34" rx="10"/><text class="name" x="264" y="138">car 0.9</text></g>
+<text x="310" y="44" class="head-text red">0.18</text>
+<text x="310" y="138" class="head-text green">0.36</text>
+<text x="4" y="14" class="head-text red">greedy</text>
+<text x="4" y="170" class="head-text green">beam search finds this one</text>
+</svg>

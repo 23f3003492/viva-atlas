@@ -1,0 +1,22 @@
+<svg viewBox="0 0 360 230" role="img" aria-label="Bagging: trees next to each other, then a vote. Boosting: one after the other, each corrects">
+<defs><marker id="bagging-boosting-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="18" class="head-text blue">Bagging: a jury</text>
+<g class="blue"><rect x="4" y="30" width="68" height="40" rx="10"/><text class="name" x="38" y="55">Tree 1</text></g>
+<g class="arrows " marker-end="url(#bagging-boosting-head)"><path d="M38 72L38 84"/></g>
+<g class="blue"><rect x="80" y="30" width="68" height="40" rx="10"/><text class="name" x="114" y="55">Tree 2</text></g>
+<g class="arrows " marker-end="url(#bagging-boosting-head)"><path d="M114 72L114 84"/></g>
+<g class="blue"><rect x="156" y="30" width="68" height="40" rx="10"/><text class="name" x="190" y="55">Tree 3</text></g>
+<g class="arrows " marker-end="url(#bagging-boosting-head)"><path d="M190 72L190 84"/></g>
+<g class="green"><rect x="4" y="88" width="220" height="32" rx="10"/><text class="name" x="114" y="109">they vote</text></g>
+<text x="238" y="56" class="label">at the same</text>
+<text x="238" y="75" class="label">time</text>
+<text x="4" y="154" class="head-text violet">Boosting: a relay race</text>
+<g class="violet"><rect x="4" y="166" width="68" height="40" rx="10"/><text class="name" x="38" y="191">Tree 1</text></g>
+<g class="violet"><rect x="96" y="166" width="68" height="40" rx="10"/><text class="name" x="130" y="191">Tree 2</text></g>
+<g class="violet"><rect x="188" y="166" width="68" height="40" rx="10"/><text class="name" x="222" y="191">Tree 3</text></g>
+<g class="arrows " marker-end="url(#bagging-boosting-head)"><path d="M76 186L92 186"/></g>
+<g class="arrows " marker-end="url(#bagging-boosting-head)"><path d="M168 186L184 186"/></g>
+<g class="arrows " marker-end="url(#bagging-boosting-head)"><path d="M260 186L276 186"/></g>
+<g class="green"><rect x="282" y="166" width="74" height="40" rx="10"/><text class="name" x="319" y="191">sum</text></g>
+<text x="4" y="226" class="note">each one corrects what is still wrong</text>
+</svg>

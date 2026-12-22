@@ -1,0 +1,13 @@
+<svg viewBox="0 0 360 180" role="img" aria-label="The stock is sold and filled again 6 times a year">
+<g class="axis"><path d="M14 26V126H346"/></g>
+<g class="blue"><path class="fill" d="M14 126L14 35.1L69.3 124.2L69.3 35.1L124.7 124.2L124.7 35.1L180 124.2L180 35.1L235.3 124.2L235.3 35.1L290.7 124.2L290.7 35.1L346 124.2L346 126Z"/></g>
+<g class="curve blue"><path d="M14 35.1L69.3 124.2L69.3 35.1L124.7 124.2L124.7 35.1L180 124.2L180 35.1L235.3 124.2L235.3 35.1L290.7 124.2L290.7 35.1L346 124.2"/></g>
+<text x="44.4" y="22" text-anchor="middle" class="head-text blue">1</text>
+<text x="99.8" y="22" text-anchor="middle" class="head-text blue">2</text>
+<text x="155.1" y="22" text-anchor="middle" class="head-text blue">3</text>
+<text x="210.4" y="22" text-anchor="middle" class="head-text blue">4</text>
+<text x="265.8" y="22" text-anchor="middle" class="head-text blue">5</text>
+<text x="321.1" y="22" text-anchor="middle" class="head-text blue">6</text>
+<text x="180.0" y="144" text-anchor="middle" class="small">12 months</text>
+<text x="180" y="172" text-anchor="middle" class="head-text">600,000 / 100,000 = 6 times</text>
+</svg>

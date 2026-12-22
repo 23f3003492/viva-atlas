@@ -1,0 +1,17 @@
+<svg viewBox="0 0 360 186" role="img" aria-label="The same numbers 98 and 100: with an axis from 97 the difference looks huge">
+<text x="4" y="16" class="head-text red">Axis from 97</text>
+<g class="axis"><path d="M32 28V140H166"/></g>
+<text x="28" y="144" text-anchor="end" class="small">97</text>
+<g class="red"><rect x="46" y="109.143" width="44" height="30.9" rx="2"/></g>
+<text x="68" y="158" text-anchor="middle" class="small">May</text>
+<g class="red"><rect x="106" y="47.4286" width="44" height="92.6" rx="2"/></g>
+<text x="128" y="158" text-anchor="middle" class="small">June</text>
+<text x="190" y="16" class="head-text green">Axis from 0</text>
+<g class="axis"><path d="M218 28V140H352"/></g>
+<text x="214" y="144" text-anchor="end" class="small">0</text>
+<g class="green"><rect x="232" y="34.6866" width="44" height="105.3" rx="2"/></g>
+<text x="254" y="158" text-anchor="middle" class="small">May</text>
+<g class="green"><rect x="292" y="32.5373" width="44" height="107.5" rx="2"/></g>
+<text x="314" y="158" text-anchor="middle" class="small">June</text>
+<text x="180" y="182" text-anchor="middle" class="note">both show 98 and 100</text>
+</svg>

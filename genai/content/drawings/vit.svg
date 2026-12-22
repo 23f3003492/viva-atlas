@@ -1,0 +1,35 @@
+<svg viewBox="0 0 360 166" role="img" aria-label="The image is cut into patches, each patch becomes a word with a position, then a normal transformer">
+<defs><marker id="vit-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="24" width="24" height="24"/></g>
+<g class="blue"><rect x="28" y="24" width="24" height="24"/></g>
+<g class="blue"><rect x="52" y="24" width="24" height="24"/></g>
+<g class="blue"><rect x="76" y="24" width="24" height="24"/></g>
+<g class="blue"><rect x="4" y="48" width="24" height="24"/></g>
+<g class="blue"><rect x="28" y="48" width="24" height="24"/></g>
+<g class="blue"><rect x="52" y="48" width="24" height="24"/></g>
+<g class="blue"><rect x="76" y="48" width="24" height="24"/></g>
+<g class="blue"><rect x="4" y="72" width="24" height="24"/></g>
+<g class="blue"><rect x="28" y="72" width="24" height="24"/></g>
+<g class="blue"><rect x="52" y="72" width="24" height="24"/></g>
+<g class="blue"><rect x="76" y="72" width="24" height="24"/></g>
+<g class="blue"><rect x="4" y="96" width="24" height="24"/></g>
+<g class="blue"><rect x="28" y="96" width="24" height="24"/></g>
+<g class="blue"><rect x="52" y="96" width="24" height="24"/></g>
+<g class="blue"><rect x="76" y="96" width="24" height="24"/></g>
+<g class="red"><path d="M20 104V74l30-26 30 26v30z" style="fill-opacity:.3"/></g>
+<g class="arrows " marker-end="url(#vit-head)"><path d="M106 72L122 72"/></g>
+<g class="violet"><rect x="128" y="40" width="22" height="26" rx="8.66667"/><text class="name" x="139" y="58">1</text></g>
+<g class="violet"><rect x="153" y="40" width="22" height="26" rx="8.66667"/><text class="name" x="164" y="58">2</text></g>
+<g class="violet"><rect x="178" y="40" width="22" height="26" rx="8.66667"/><text class="name" x="189" y="58">3</text></g>
+<g class="violet"><rect x="203" y="40" width="22" height="26" rx="8.66667"/><text class="name" x="214" y="58">4</text></g>
+<g class="violet"><rect x="128" y="74" width="22" height="26" rx="8.66667"/><text class="name" x="139" y="92">5</text></g>
+<g class="violet"><rect x="153" y="74" width="22" height="26" rx="8.66667"/><text class="name" x="164" y="92">6</text></g>
+<g class="violet"><rect x="178" y="74" width="22" height="26" rx="8.66667"/><text class="name" x="189" y="92">7</text></g>
+<g class="violet"><rect x="203" y="74" width="22" height="26" rx="8.66667"/><text class="name" x="214" y="92">…</text></g>
+<g class="arrows " marker-end="url(#vit-head)"><path d="M232 72L246 72"/></g>
+<g class="green"><rect x="250" y="46" width="106" height="52" rx="10"/><text class="name" x="303" y="77">Transformer</text></g>
+<text x="52" y="142" text-anchor="middle" class="label">cut</text>
+<text x="176" y="142" text-anchor="middle" class="label">patches = words</text>
+<text x="303" y="142" text-anchor="middle" class="label">as with text</text>
+<text x="180" y="162" text-anchor="middle" class="note">224 / 16 = 14, so 14 × 14 = 196 words</text>
+</svg>

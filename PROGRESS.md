@@ -1,0 +1,48 @@
+# Progress
+
+What changed, in simple words. The newest change is at the top. Add a line here with every change.
+
+## 23 December 2026
+
+- **Viva Atlas is now a learning app for concepts.** Everything about examiners is gone: their numbers, the filter and the "asked by" lists.
+- Questions no longer show how often they were asked, or other wordings. "Most asked" is now "Most important".
+- Lessons and advice explain the topic itself and no longer mention single vivas.
+- The automatic check now stops private data from getting in.
+- Added licenses: MIT for the code, CC BY 4.0 for the content.
+- Added this file.
+- **MAD1 now teaches instead of giving lines to repeat.** The opening of all 331 answers was rewritten: first the problem or the idea, then how it works.
+- **BDM teaches too:** 139 new openings and 75 drawings, for example Pareto, RFM, break-even, reorder point and box plots. All five projects are done now.
+- **GenAI teaches too:** 319 new openings and 99 drawings, for example the transformer, attention, CNNs, LoRA, RAG and diffusion.
+- **MLP teaches too:** 478 new openings and 82 drawings. Most plots are calculated from data, for example overfitting, KNN borders, ROC curves, K-means and PCA.
+- **MAD2 teaches in the same way:** 326 new openings and 73 drawings, for example Celery and Redis, tokens, CORS and how Vue updates a page.
+- MAD1 has 50 drawings, for example joins, cookies, hashing and relationships. GenAI has its first one, U-Net.
+- "Check yourself" at the end of an answer hides the solution, so you can think first.
+- The website now counts visits, so we can see which projects and chapters help most. It is anonymous and uses no cookies.
+- Every page now has the "V." icon in the browser tab, and on the home screen of a phone.
+
+## 22 December 2026
+
+**The app**
+
+- All five projects are in one place: MAD1, MAD2, MLP, GenAI and BDM. Each one is a path from the basics to the viva day.
+- Every chapter starts with a lesson. Every question has a short answer and an easy explanation.
+- Every project has a checklist, advice, and a page with dates, mails and rules.
+
+**The home page**
+
+- New title, a small animated viva and a drawing of the campus.
+- The line under the title uses the same font as the rest of the site.
+
+**On the phone**
+
+- A bar at the bottom to move around, and swiping between questions.
+- Long pages fold, so you see all titles first.
+- Back closes a question instead of leaving the project.
+
+**Online**
+
+- Short addresses such as `/mad1`, and the address stays the same while you move around.
+
+**The repository**
+
+- Tidy folders, a README with pictures, a guide for contributors and an automatic check of every change.

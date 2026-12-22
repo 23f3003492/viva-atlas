@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Open Viva Atlas
+    url: https://viva-atlas.vercel.app
+    about: Search here first. The topic may already be there.

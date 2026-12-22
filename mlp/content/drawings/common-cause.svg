@@ -1,0 +1,11 @@
+<svg viewBox="0 0 360 176" role="img" aria-label="Heat causes more ice cream sales and more swimming accidents. The two are correlated but do not cause each other">
+<defs><marker id="common-cause-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="red"><rect x="120" y="6" width="120" height="44" rx="10"/><text class="name" x="180" y="25">Heat</text><text class="sub" x="180" y="44">the real cause</text></g>
+<g class="arrows " marker-end="url(#common-cause-head)"><path d="M140 54L84 102"/></g>
+<g class="arrows " marker-end="url(#common-cause-head)"><path d="M220 54L276 102"/></g>
+<g class="blue"><rect x="4" y="106" width="140" height="44" rx="10"/><text class="name" x="74" y="125">Ice cream</text><text class="sub" x="74" y="144">rises</text></g>
+<g class="blue"><rect x="216" y="106" width="140" height="44" rx="10"/><text class="name" x="286" y="125">Accidents</text><text class="sub" x="286" y="144">rise too</text></g>
+<g class="skips "><path d="M148 128L212 128"/></g>
+<text x="180" y="118" text-anchor="middle" class="small">together</text>
+<text x="180" y="170" text-anchor="middle" class="note">Neither causes the other</text>
+</svg>

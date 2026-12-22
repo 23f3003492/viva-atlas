@@ -1,0 +1,13 @@
+<svg viewBox="0 0 360 352" role="img" aria-label="U-Net: the encoder makes the picture smaller, the bottleneck is at the bottom, the decoder makes it larger again, and skip connections copy details across">
+<defs><marker id="u-net-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker><marker id="u-net-skip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path class="head skip" d="M0 0 10 5 0 10z"/></marker></defs>
+<text class="name" x="49" y="20">Image</text><text class="name" x="311" y="20">Mask</text>
+<g class="blue"><rect x="42" y="34" width="14" height="96" rx="4"/><rect x="82" y="164" width="24" height="62" rx="4"/></g>
+<g class="green"><rect x="158" y="262" width="44" height="38" rx="4"/></g>
+<g class="violet"><rect x="254" y="164" width="24" height="62" rx="4"/><rect x="304" y="34" width="14" height="96" rx="4"/></g>
+<g class="skips" marker-end="url(#u-net-skip)"><path d="M62 82H298"/><path d="M112 195H248"/></g>
+<g class="arrows" marker-end="url(#u-net-head)"><path d="M49 134C49 152 92 142 94 158"/><path d="M94 230C94 256 124 280 152 281"/><path d="M208 281C236 280 266 256 266 232"/><path d="M266 160C268 142 311 152 311 136"/></g>
+<g class="labels"><text x="34" y="86" text-anchor="end">64</text><text x="74" y="199" text-anchor="end">128</text><text x="286" y="199">128</text><text x="326" y="86">64</text><text x="180" y="286" text-anchor="middle">256</text><text x="104" y="152">pool</text><text x="128" y="252">pool</text><text x="232" y="252" text-anchor="end">up</text><text x="256" y="152" text-anchor="end">up</text><text class="skip" x="180" y="73" text-anchor="middle">skip connection</text><text class="skip" x="180" y="186" text-anchor="middle">skip connection</text></g>
+<text class="name start blue" x="8" y="296">Encoder</text><text class="sub start" x="8" y="316">What is it?</text>
+<text class="name green" x="180" y="324">Bottleneck</text><text class="sub" x="180" y="343">smallest picture</text>
+<text class="name end violet" x="352" y="296">Decoder</text><text class="sub end" x="352" y="316">Where is it?</text>
+</svg>

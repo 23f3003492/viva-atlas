@@ -1,0 +1,42 @@
+<svg viewBox="0 0 360 300" role="img" aria-label="merge joins two tables at a common column. inner drops rows without a partner, left keeps them">
+<text x="4" y="20" class="head-text blue">left</text>
+<g class="blue"><rect x="4" y="28" width="96" height="25" rx="5"/></g>
+<text x="12" y="45" class="cell-head">id</text>
+<text x="42" y="45" class="cell-head">name</text>
+<text x="12" y="70" class="cell">1</text>
+<text x="42" y="70" class="cell">Asha</text>
+<text x="12" y="95" class="cell">2</text>
+<text x="42" y="95" class="cell">Ravi</text>
+<rect class="outline" x="4" y="28" width="96" height="75" rx="5"/>
+<text x="196" y="20" class="head-text violet">right</text>
+<g class="violet"><rect x="196" y="28" width="102" height="25" rx="5"/></g>
+<text x="204" y="45" class="cell-head">id</text>
+<text x="234" y="45" class="cell-head">order</text>
+<text x="204" y="70" class="cell">1</text>
+<text x="234" y="70" class="cell">book</text>
+<rect class="outline" x="196" y="28" width="102" height="50" rx="5"/>
+<text x="4" y="138" class="head-text green">how=&#x27;inner&#x27;</text>
+<g class="green"><rect x="4" y="146" width="166" height="25" rx="5"/></g>
+<text x="12" y="163" class="cell-head">id</text>
+<text x="42" y="163" class="cell-head">name</text>
+<text x="108" y="163" class="cell-head">order</text>
+<text x="12" y="188" class="cell">1</text>
+<text x="42" y="188" class="cell">Asha</text>
+<text x="108" y="188" class="cell">book</text>
+<rect class="outline" x="4" y="146" width="166" height="50" rx="5"/>
+<text x="184" y="170" class="label">only with a partner</text>
+<text x="4" y="214" class="head-text green">how=&#x27;left&#x27;</text>
+<g class="green"><rect x="4" y="222" width="166" height="25" rx="5"/></g>
+<text x="12" y="239" class="cell-head">id</text>
+<text x="42" y="239" class="cell-head">name</text>
+<text x="108" y="239" class="cell-head">order</text>
+<text x="12" y="264" class="cell">1</text>
+<text x="42" y="264" class="cell">Asha</text>
+<text x="108" y="264" class="cell">book</text>
+<g class="violet"><rect class="mark" x="4" y="272" width="166" height="25" rx="5"/></g>
+<text x="12" y="289" class="cell">2</text>
+<text x="42" y="289" class="cell">Ravi</text>
+<text x="108" y="289" class="cell">NaN</text>
+<rect class="outline" x="4" y="222" width="166" height="75" rx="5"/>
+<text x="184" y="256" class="label">everybody from the left</text>
+</svg>

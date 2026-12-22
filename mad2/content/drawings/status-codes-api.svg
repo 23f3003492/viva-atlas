@@ -1,0 +1,19 @@
+<svg viewBox="0 0 360 232" role="img" aria-label="Status codes of an API: 2 worked, 4 the request is wrong, 5 the server failed">
+<g class="green"><rect x="4" y="6" width="52" height="36" rx="10"/><text class="name" x="30" y="29">200</text></g>
+<text x="66" y="29" class="label">here it is</text>
+<g class="green"><rect x="184" y="6" width="52" height="36" rx="10"/><text class="name" x="210" y="29">201</text></g>
+<text x="246" y="29" class="label">created</text>
+<g class="violet"><rect x="4" y="54" width="52" height="36" rx="10"/><text class="name" x="30" y="77">400</text></g>
+<text x="66" y="77" class="label">wrong input</text>
+<g class="violet"><rect x="184" y="54" width="52" height="36" rx="10"/><text class="name" x="210" y="77">401</text></g>
+<text x="246" y="77" class="label">who are you?</text>
+<g class="red"><rect x="4" y="102" width="52" height="36" rx="10"/><text class="name" x="30" y="125">403</text></g>
+<text x="66" y="125" class="label">known, but no</text>
+<g class="violet"><rect x="184" y="102" width="52" height="36" rx="10"/><text class="name" x="210" y="125">404</text></g>
+<text x="246" y="125" class="label">not there</text>
+<g class="violet"><rect x="4" y="150" width="52" height="36" rx="10"/><text class="name" x="30" y="173">409</text></g>
+<text x="66" y="173" class="label">already exists</text>
+<g class="red"><rect x="184" y="150" width="52" height="36" rx="10"/><text class="name" x="210" y="173">500</text></g>
+<text x="246" y="173" class="label">my own mistake</text>
+<text x="180" y="218" text-anchor="middle" class="note">2 all is well, 4 the sender, 5 the server</text>
+</svg>

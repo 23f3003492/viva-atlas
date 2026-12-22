@@ -1,0 +1,12 @@
+<svg viewBox="0 0 360 196" role="img" aria-label="LoRA: the large matrix stays frozen, two thin matrices beside it learn the correction">
+<g class="plain"><rect x="4" y="24" width="120" height="120" rx="10"/><text class="name" x="64" y="81">W</text><text class="sub" x="64" y="100">frozen</text></g>
+<text x="140" y="90" text-anchor="middle" class="head-text">+</text>
+<g class="green"><rect x="160" y="24" width="24" height="120" rx="10"/><text class="name" x="172" y="89">B</text></g>
+<text x="198" y="90" text-anchor="middle" class="head-text">×</text>
+<g class="green"><rect x="212" y="72" width="120" height="24" rx="8"/><text class="name" x="272" y="89">A</text></g>
+<text x="64" y="164" text-anchor="middle" class="small">1000 × 1000</text>
+<text x="64" y="182" text-anchor="middle" class="small">1,000,000 numbers</text>
+<text x="246" y="164" text-anchor="middle" class="small">1000 × 8 and 8 × 1000</text>
+<text x="246" y="182" text-anchor="middle" class="small green">16,000 numbers</text>
+<text x="212" y="56" class="head-text green">rank 8</text>
+</svg>

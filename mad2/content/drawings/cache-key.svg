@@ -1,0 +1,11 @@
+<svg viewBox="0 0 360 196" role="img" aria-label="One name for everybody shows the wrong data. The user id in the name keeps it apart">
+<text x="4" y="18" class="head-text red">One name for everybody</text>
+<g class="red"><rect x="4" y="30" width="140" height="36" rx="10"/><text class="name code" x="74" y="53">bookings</text></g>
+<text x="156" y="46" class="label">Asha stores hers,</text>
+<text x="156" y="65" class="label">Ravi sees them</text>
+<text x="4" y="108" class="head-text green">The user in the name</text>
+<g class="green"><rect x="4" y="120" width="140" height="30" rx="10"/><text class="name code" x="74" y="140">bookings:5</text></g>
+<text x="156" y="140" class="label">Asha</text>
+<g class="green"><rect x="4" y="156" width="140" height="30" rx="10"/><text class="name code" x="74" y="176">bookings:6</text></g>
+<text x="156" y="176" class="label">Ravi</text>
+</svg>

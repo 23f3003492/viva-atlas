@@ -1,0 +1,18 @@
+<svg viewBox="0 0 360 176" role="img" aria-label="Primary data is collected by you for your question, secondary data by others for another purpose">
+<defs><marker id="primary-secondary-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="18" class="head-text green">Primary: you collect it</text>
+<g class="green"><rect x="4" y="28" width="96" height="40" rx="10"/><text class="name" x="52" y="53">Shop</text></g>
+<g class="arrows " marker-end="url(#primary-secondary-head)"><path d="M104 48L128 48"/></g>
+<g class="plain"><rect x="134" y="28" width="96" height="40" rx="10"/><text class="name" x="182" y="53">You</text></g>
+<g class="arrows " marker-end="url(#primary-secondary-head)"><path d="M234 48L258 48"/></g>
+<g class="plain"><rect x="264" y="28" width="92" height="40" rx="10"/><text class="name" x="310" y="53">Answer</text></g>
+<text x="4" y="100" class="head-text blue">Secondary: others collected it</text>
+<g class="plain"><rect x="4" y="110" width="70" height="40" rx="10"/><text class="name" x="39" y="135">Shop</text></g>
+<g class="arrows " marker-end="url(#primary-secondary-head)"><path d="M77 130L91 130"/></g>
+<g class="blue"><rect x="96" y="110" width="78" height="40" rx="10"/><text class="name" x="135" y="135">Others</text></g>
+<g class="arrows " marker-end="url(#primary-secondary-head)"><path d="M177 130L191 130"/></g>
+<g class="plain"><rect x="196" y="110" width="58" height="40" rx="10"/><text class="name" x="225" y="135">You</text></g>
+<g class="arrows " marker-end="url(#primary-secondary-head)"><path d="M257 130L271 130"/></g>
+<g class="plain"><rect x="276" y="110" width="80" height="40" rx="10"/><text class="name" x="316" y="135">Answer</text></g>
+<text x="4" y="172" class="note">primary fits better, secondary is quicker</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg viewBox="0 0 360 160" role="img" aria-label="A Promise is pending and then becomes fulfilled or rejected, once">
+<defs><marker id="promise-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="violet"><rect x="4" y="56" width="110" height="48" rx="10"/><text class="name" x="59" y="77">pending</text><text class="sub" x="59" y="96">still waiting</text></g>
+<g class="arrows " marker-end="url(#promise-head)"><path d="M118 70L196 34"/></g>
+<g class="arrows " marker-end="url(#promise-head)"><path d="M118 90L196 126"/></g>
+<g class="green"><rect x="202" y="8" width="154" height="48" rx="10"/><text class="name" x="279" y="29">fulfilled</text><text class="sub" x="279" y="48">await gives the value</text></g>
+<g class="red"><rect x="202" y="104" width="154" height="48" rx="10"/><text class="name" x="279" y="125">rejected</text><text class="sub" x="279" y="144">catch gets the error</text></g>
+</svg>

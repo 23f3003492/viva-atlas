@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Viva Atlas · IIT Madras BS project vivas</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%233f6ce8'/%3E%3Cpath d='M13 18l12.5 29L38 18' fill='none' stroke='%23fff' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='49' cy='46' r='5.5' fill='%23fff'/%3E%3C/svg%3E"><link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+<meta name="description" content="Viva questions with simple answers for the IIT Madras BS diploma projects MAD1, MAD2, MLP, GenAI and BDM, in learning order.">
+<meta property="og:title" content="Viva Atlas · IIT Madras BS project vivas"><meta property="og:description" content="Questions, simple answers and live coding for MAD1, MAD2, MLP, GenAI and BDM."><meta property="og:type" content="website">
+<link rel="stylesheet" href="assets/css/fonts.css"><link rel="stylesheet" href="assets/css/home.css"></head>
+<body><header><nav><a class="brand" href="index.html"><b aria-hidden="true">v.</b><strong>viva atlas</strong></a><button id="theme" aria-label="Change colour theme"></button></nav></header>
+<section class="stage"><div class="stage-inner">
+<div class="title"><h1>The ultimate guide to your IIT&nbsp;Madras project viva</h1>
+<p class="motto"><span>Every question they ask.</span> <span>Every answer you need.</span></p></div>
+<div class="call" role="img" aria-label="An online viva: the examiner asks a question from one of the five projects, and the student answers it.">
+  <div class="tile" id="examiner"><svg viewBox="0 0 120 92" aria-hidden="true"><path class="body" d="M18 92Q20 62 60 62T102 92Z"/><circle class="face" cx="60" cy="38" r="20"/><path class="hair" d="M40 36Q38 14 60 14T80 36Q74 24 60 24T40 36Z"/><path class="ink" d="M46 39h11v7h-11zM63 39h11v7h-11zM57 41h6"/><path class="mouth" d="M54 51q6 3 12 0"/><path class="ink" d="M60 63v10M52 63l8 8 8-8"/></svg><p id="question"></p></div>
+  <div class="tile" id="student"><svg viewBox="0 0 120 92" aria-hidden="true"><path class="body" d="M18 92Q20 62 60 62T102 92Z"/><circle class="face" cx="60" cy="38" r="20"/><path class="hair" d="M39 40Q34 12 62 13Q86 14 81 40Q80 27 66 27Q48 30 39 40Z"/><path class="ink" d="M52 41v.1M68 41v.1"/><path class="band" d="M37 40Q36 9 60 9T83 40"/><rect class="phones" x="33" y="34" width="7" height="15" rx="3.5"/><rect class="phones" x="80" y="34" width="7" height="15" rx="3.5"/><path class="mouth" d="M54 50q6 4 12 0"/></svg><p id="answer"></p></div>
+  <button id="pause" aria-label="Pause the animation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg></button>
+</div></div>
+<svg class="campus" viewBox="0 0 1200 190" aria-hidden="true">
+<g class="far"><path d="M0 178Q150 120 300 160T620 140T930 158T1200 128V190H0Z"/></g>
+<g class="line">
+<path pathLength="1" d="M0 180H1200"/>
+<g transform="translate(-52 61) scale(.66)"><g id="tree"><path pathLength="1" d="M150 180Q160 140 150 112M184 180Q176 142 186 112M150 112Q128 102 116 84M186 112Q206 100 222 86M168 112V70"/><path pathLength="1" d="M92 92Q62 88 70 62Q74 42 100 44Q108 18 140 24Q166 4 194 22Q228 14 238 42Q268 44 266 68Q264 92 234 92Q206 106 168 98Q126 106 92 92Z"/><path pathLength="1" d="M94 94V138M108 97V156M124 100V180M212 100V180M228 95V150M244 91V132"/></g></g>
+<use href="#tree" transform="translate(1262 45) scale(-.75 .75)"/>
+<g id="deer" transform="translate(196 97) scale(.76)"><path pathLength="1" d="M30 62Q33 50 52 51L76 52Q88 50 92 38L95 25Q97 17 104 17L116 24Q118 29 112 29L105 31Q101 46 97 58Q95 71 86 72L50 73Q34 75 30 62Z"/><path pathLength="1" d="M37 71L34 90L37 109M47 73L49 91L47 109M80 73L79 91L81 109M89 70L92 90L90 109M30 60Q23 63 25 71M99 18Q91 16 90 9Q98 9 101 16M102 16Q97 4 104 -8M100 4L91 -3M105 16Q112 6 109 -7M111 4L119 0"/><path class="dots" d="M46 58h.1M56 63h.1M64 57h.1M74 62h.1M83 57h.1"/></g>
+<g transform="translate(300 126) scale(.46)"><path pathLength="1" d="M30 62Q33 50 52 51L76 52Q88 50 92 38L95 25Q97 17 104 17L116 24Q118 29 112 29L105 31Q101 46 97 58Q95 71 86 72L50 73Q34 75 30 62Z"/><path pathLength="1" d="M37 71L34 90L37 116M47 73L49 91L47 116M80 73L79 91L81 116M89 70L92 90L90 116M30 60Q23 63 25 71M99 18Q91 14 90 6Q99 8 102 16"/></g>
+</g></svg>
+</section>
+<main><section id="grid" aria-label="Projects"></section></main>
+<script src="assets/js/theme.js"></script><script>
+const icons=[
+'<rect x="18" y="18" width="119" height="82" rx="10"/><path d="M18 38h119M32 28h1m7 0h1m7 0h1M59 56L45 68l14 12m36-24 14 12-14 12M84 51L71 85"/>',
+'<path d="M78 9l64 28-64 28L14 37zM14 57l64 28 64-28M14 77l64 28 64-28M57 30l21 10 21-10M78 40v12"/>',
+'<path d="M27 32L78 15 129 58 78 99 27 32 78 58 27 84 78 99M27 84L78 15M78 58h51"/>'+[[27,32],[27,84],[78,15],[78,58],[78,99],[129,58]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="8" fill="var(--paper)"/>`).join(''), '<path d="M64 10Q65 52 113 59Q65 61 64 106Q58 62 14 59Q58 54 64 10ZM119 8Q120 26 140 29Q120 32 119 50Q117 32 98 29Q117 26 119 8ZM120 75v24m-12-12h24"/>','<path d="M14 100h128M24 91V63h21v28M65 91V48h21v43M106 91V32h21v59M18 46l32-20 24 5 55-23m-20 0h20v17"/>'];
+document.querySelector('#grid').innerHTML=[
+['MAD1','Modern Application Development I',331,25,'Step-by-step path from your first web page to the viva','99 149 255'],
+['MAD2','Modern Application Development II',326,28,'Step-by-step path from a Flask API to Vue, Redis and Celery','169 136 255'],
+['MLP','Machine Learning Practice',478,35,'Step-by-step path from raw data to models, metrics and live coding','46 199 179'],
+["GenAI", "Deep Learning and Generative AI", 319, 30, "Step-by-step path from your first neural network to transformers and RAG", "241 163 83"], ["BDM", "Business Data Management", 139, 16, "Step-by-step path from a real business problem to clear advice", "232 128 170"]
+].map(([id,name,total,chap,topics,color],i)=>`<a class="subject" style="--c:${color}" href="${id.toLowerCase()}/index.html"><div class="art"><svg viewBox="0 0 156 115" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5" aria-hidden="true">${icons[i]}</svg></div><div class="copy"><small>${chap} chapters &nbsp;·&nbsp; ${total} cards</small><h2>${id}</h2><strong>${name}</strong><p>${topics}</p></div><span>Open library <b>→</b></span></a>`).join('')
+</script><script src="assets/js/home.js"></script><script src="assets/js/links.js"></script><script src="assets/js/analytics.js"></script></body></html>

@@ -1,0 +1,13 @@
+<svg viewBox="0 0 360 170" role="img" aria-label="With nested routes the menu stays and only the inner part changes">
+<defs><marker id="nested-routes-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<rect class="group " x="4" y="8" width="166" height="118" rx="14"/>
+<g class="plain"><rect x="14" y="20" width="44" height="94" rx="10"/></g>
+<g class="blue"><rect x="66" y="20" width="94" height="94" rx="10"/><text class="name" x="113" y="72">users</text></g>
+<text x="36" y="72" text-anchor="middle" class="small">menu</text>
+<rect class="group " x="190" y="8" width="166" height="118" rx="14"/>
+<g class="plain"><rect x="200" y="20" width="44" height="94" rx="10"/></g>
+<g class="blue"><rect x="252" y="20" width="94" height="94" rx="10"/><text class="name" x="299" y="72">reports</text></g>
+<text x="222" y="72" text-anchor="middle" class="small">menu</text>
+<g class="arrows " marker-end="url(#nested-routes-head)"><path d="M172 67L187 67"/></g>
+<text x="180" y="156" text-anchor="middle" class="note">The menu is not built again</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg viewBox="0 0 360 224" role="img" aria-label="Three things in the form must match the route: action and URL, method and methods, name and key">
+<defs><marker id="form-to-route-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="8" y="20" class="head-text blue">In the form</text>
+<text x="208" y="20" class="head-text green">In the route</text>
+<g class="blue"><rect x="4" y="34" width="144" height="40" rx="10"/><text class="name code" x="76" y="59">action=&quot;/add&quot;</text></g>
+<g class="arrows " marker-end="url(#form-to-route-head)"><path d="M152 54L194 54"/></g>
+<g class="green"><rect x="200" y="34" width="156" height="40" rx="10"/><text class="name code" x="278" y="59">@route(&quot;/add&quot;)</text></g>
+<g class="blue"><rect x="4" y="88" width="144" height="40" rx="10"/><text class="name code" x="76" y="113">method=&quot;POST&quot;</text></g>
+<g class="arrows " marker-end="url(#form-to-route-head)"><path d="M152 108L194 108"/></g>
+<g class="green"><rect x="200" y="88" width="156" height="40" rx="10"/><text class="name code" x="278" y="113">methods=[&quot;POST&quot;]</text></g>
+<g class="blue"><rect x="4" y="142" width="144" height="40" rx="10"/><text class="name code" x="76" y="167">name=&quot;city&quot;</text></g>
+<g class="arrows " marker-end="url(#form-to-route-head)"><path d="M152 162L194 162"/></g>
+<g class="green"><rect x="200" y="142" width="156" height="40" rx="10"/><text class="name code" x="278" y="167">form.get(&quot;city&quot;)</text></g>
+<text x="180" y="212" text-anchor="middle" class="note">One different letter, and nothing arrives</text>
+</svg>

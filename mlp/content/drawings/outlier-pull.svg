@@ -1,0 +1,10 @@
+<svg viewBox="0 0 360 184" role="img" aria-label="A single outlier pulls the regression line down">
+<g class="axis"><path d="M20 14V148H340"/></g>
+<g class="dots blue"><circle cx="52" cy="131" r="3.2"/><circle cx="75.3" cy="117.6" r="3.2"/><circle cx="98.5" cy="101.3" r="3.2"/><circle cx="121.8" cy="91.8" r="3.2"/><circle cx="145.1" cy="103.8" r="3.2"/><circle cx="168.4" cy="87.3" r="3.2"/><circle cx="191.6" cy="75.6" r="3.2"/><circle cx="214.9" cy="74.1" r="3.2"/><circle cx="238.2" cy="54.5" r="3.2"/><circle cx="261.5" cy="63.5" r="3.2"/><circle cx="284.7" cy="47.6" r="3.2"/><circle cx="308" cy="48.7" r="3.2"/></g>
+<g class="dots red"><circle cx="320.8" cy="142.3" r="5"/></g>
+<g class="curve green"><path d="M29.6 130.2L333.6 34.9"/></g>
+<g class="curve dashed red"><path d="M29.6 115.5L333.6 62.9"/></g>
+<text x="60" y="36" class="head-text green">without the outlier</text>
+<text x="60" y="58" class="head-text red">with the outlier</text>
+<text x="180" y="172" text-anchor="middle" class="label">one point changes the line for all</text>
+</svg>

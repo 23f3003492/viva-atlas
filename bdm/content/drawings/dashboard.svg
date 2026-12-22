@@ -1,0 +1,20 @@
+<svg viewBox="0 0 360 226" role="img" aria-label="A dashboard: a filter, three key numbers with their targets, two charts">
+<rect class="group " x="4" y="4" width="352" height="218" rx="14"/>
+<g class="plain"><rect x="16" y="14" width="90" height="24" rx="8"/><text class="name" x="61" y="31">March</text></g>
+<text x="118" y="31" class="note">filter</text>
+<g class="green"><rect x="16" y="48" width="105" height="50" rx="10"/><text class="name" x="68.5" y="70">4,200</text><text class="sub" x="68.5" y="89">per day</text></g>
+<g class="green"><rect x="127" y="48" width="105" height="50" rx="10"/><text class="name" x="179.5" y="70">21%</text><text class="sub" x="179.5" y="89">margin</text></g>
+<g class="red"><rect x="238" y="48" width="105" height="50" rx="10"/><text class="name" x="290.5" y="70">1,900</text><text class="sub" x="290.5" y="89">thrown away</text></g>
+<g class="axis"><path d="M22 116V194H172"/></g>
+<g class="curve blue"><path d="M22 136.3L34.5 137.8L47 132.4L59.5 136.1L72 134.3L84.5 130.5L97 130.5L109.5 125.7L122 123.1L134.5 130.3L147 123.6L159.5 123.3L172 123.1"/></g>
+<text x="97" y="212" text-anchor="middle" class="small">revenue per week</text>
+<g class="blue"><rect x="236" y="118" width="95" height="14" rx="2"/></g>
+<text x="230" y="130" text-anchor="end" class="small">Rice</text>
+<g class="blue"><rect x="236" y="138" width="57" height="14" rx="2"/></g>
+<text x="230" y="150" text-anchor="end" class="small">Oil</text>
+<g class="blue"><rect x="236" y="158" width="19" height="14" rx="2"/></g>
+<text x="230" y="170" text-anchor="end" class="small">Tea</text>
+<g class="blue"><rect x="236" y="178" width="11.4" height="14" rx="2"/></g>
+<text x="230" y="190" text-anchor="end" class="small">Soap</text>
+<text x="270" y="212" text-anchor="middle" class="small">top products</text>
+</svg>

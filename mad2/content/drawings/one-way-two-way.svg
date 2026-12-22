@@ -1,0 +1,12 @@
+<svg viewBox="0 0 360 174" role="img" aria-label="v-bind flows from the data to the page. v-model flows in both directions">
+<defs><marker id="one-way-two-way-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="18" class="head-text blue">v-bind: one way</text>
+<g class="blue"><rect x="4" y="30" width="120" height="38" rx="10"/><text class="name" x="64" y="54">Data</text></g>
+<g class="arrows " marker-end="url(#one-way-two-way-head)"><path d="M128 49L230 49"/></g>
+<g class="plain"><rect x="236" y="30" width="120" height="38" rx="10"/><text class="name" x="296" y="54">Page</text></g>
+<text x="4" y="108" class="head-text green">v-model: both ways</text>
+<g class="green"><rect x="4" y="120" width="120" height="38" rx="10"/><text class="name" x="64" y="144">Data</text></g>
+<g class="arrows " marker-end="url(#one-way-two-way-head)"><path d="M128 132L230 132"/></g>
+<g class="arrows " marker-end="url(#one-way-two-way-head)"><path d="M230 148L128 148"/></g>
+<g class="plain"><rect x="236" y="120" width="120" height="38" rx="10"/><text class="name" x="296" y="144">Input</text></g>
+</svg>

@@ -1,0 +1,10 @@
+<svg viewBox="0 0 360 214" role="img" aria-label="The session cookie has data and a signature made with the secret key. If the data changes, the signature no longer fits">
+<text x="4" y="18" class="head-text green">Made by Flask</text>
+<g class="blue"><rect x="4" y="28" width="150" height="36" rx="10"/><text class="name code" x="79" y="51">user_id: 5</text></g>
+<g class="green"><rect x="160" y="28" width="150" height="36" rx="10"/><text class="name" x="235" y="51">signature</text></g>
+<text x="4" y="86" class="label">data + SECRET_KEY make the signature</text>
+<text x="4" y="128" class="head-text red">Changed by the user</text>
+<g class="red"><rect x="4" y="138" width="150" height="36" rx="10"/><text class="name code" x="79" y="161">user_id: 1</text></g>
+<g class="green"><rect x="160" y="138" width="150" height="36" rx="10"/><text class="name" x="235" y="161">signature</text></g>
+<text x="4" y="198" class="label">the old signature no longer fits: refused</text>
+</svg>

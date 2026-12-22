@@ -1,0 +1,15 @@
+<svg viewBox="0 0 360 226" role="img" aria-label="Slow things wait outside. Their callbacks queue up, and the event loop runs them when the hands are free">
+<defs><marker id="event-loop-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="8" width="150" height="60" rx="10"/><text class="name" x="79" y="35">Your code</text><text class="sub" x="79" y="54">one thing at a time</text></g>
+<g class="arrows " marker-end="url(#event-loop-head)"><path d="M158 38L200 38"/></g>
+<g class="plain"><rect x="206" y="8" width="150" height="60" rx="10"/><text class="name" x="281" y="35">Browser</text><text class="sub" x="281" y="54">waits for the answer</text></g>
+<g class="arrows " marker-end="url(#event-loop-head)"><path d="M281 72L281 116"/></g>
+<text x="271" y="98" text-anchor="end" class="label">finished</text>
+<rect class="group " x="4" y="122" width="352" height="60" rx="14"/>
+<text x="16" y="142" class="note">queue</text>
+<g class="violet"><rect x="240" y="132" width="104" height="38" rx="10"/><text class="name" x="292" y="156">callback 2</text></g>
+<g class="violet"><rect x="128" y="132" width="104" height="38" rx="10"/><text class="name" x="180" y="156">callback 1</text></g>
+<g class="arrows " marker-end="url(#event-loop-head)"><path d="M40 118L40 74"/></g>
+<text x="50" y="100" class="label">when free</text>
+<text x="180" y="208" text-anchor="middle" class="note">So the page never freezes</text>
+</svg>

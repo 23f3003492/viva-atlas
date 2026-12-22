@@ -1,0 +1,9 @@
+<svg viewBox="0 0 360 116" role="img" aria-label="Page 3 with 10 rows per page: skip the first 20 rows and take the next 10">
+<g class="plain"><rect x="4" y="36" width="84" height="38" rx="10"/><text class="name" x="46" y="60">1 to 10</text></g>
+<g class="plain"><rect x="93" y="36" width="84" height="38" rx="10"/><text class="name" x="135" y="60">11 to 20</text></g>
+<g class="blue"><rect x="182" y="36" width="84" height="38" rx="10"/><text class="name" x="224" y="60">21 to 30</text></g>
+<g class="plain"><rect x="271" y="36" width="84" height="38" rx="10"/><text class="name" x="313" y="60">31 to 40</text></g>
+<text x="92" y="24" text-anchor="middle" class="label">OFFSET 20 (skip)</text>
+<text x="224" y="24" class="head-text blue mid">LIMIT 10</text>
+<text x="224" y="98" text-anchor="middle" class="label">page 3</text>
+</svg>

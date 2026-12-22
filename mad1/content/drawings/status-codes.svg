@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 206" role="img" aria-label="The first digit of a status code: 2 worked, 3 go elsewhere, 4 the request was wrong, 5 the server failed">
+<g class="green"><rect x="4" y="6" width="64" height="42" rx="10"/><text class="name" x="36" y="32">2xx</text></g>
+<text x="82" y="24" class="head-text">It worked</text>
+<text x="82" y="43" class="label">200, 201</text>
+<g class="blue"><rect x="4" y="56" width="64" height="42" rx="10"/><text class="name" x="36" y="82">3xx</text></g>
+<text x="82" y="74" class="head-text">Look over there</text>
+<text x="82" y="93" class="label">302, 303</text>
+<g class="violet"><rect x="4" y="106" width="64" height="42" rx="10"/><text class="name" x="36" y="132">4xx</text></g>
+<text x="82" y="124" class="head-text">The request is wrong</text>
+<text x="82" y="143" class="label">400, 401, 403, 404</text>
+<g class="red"><rect x="4" y="156" width="64" height="42" rx="10"/><text class="name" x="36" y="182">5xx</text></g>
+<text x="82" y="174" class="head-text">The server broke</text>
+<text x="82" y="193" class="label">500</text>
+</svg>

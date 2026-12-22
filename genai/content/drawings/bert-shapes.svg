@@ -1,0 +1,20 @@
+<svg viewBox="0 0 360 262" role="img" aria-label="The way of a sentence through BERT: 5 tokens, 5 by 768, twelve blocks, first row, class scores">
+<defs><marker id="bert-shapes-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="plain"><rect x="4" y="2" width="126" height="32" rx="10"/><text class="name" x="67" y="23">I love music</text></g>
+<text x="142" y="23" class="label">text</text>
+<g class="arrows " marker-end="url(#bert-shapes-head)"><path d="M67 36L67 44"/></g>
+<g class="violet"><rect x="4" y="46" width="126" height="32" rx="10"/><text class="name" x="67" y="67">5 IDs</text></g>
+<text x="142" y="67" class="label">[CLS] I love music [SEP]</text>
+<g class="arrows " marker-end="url(#bert-shapes-head)"><path d="M67 80L67 88"/></g>
+<g class="blue"><rect x="4" y="90" width="126" height="32" rx="10"/><text class="name" x="67" y="111">5 × 768</text></g>
+<text x="142" y="111" class="label">one vector per token</text>
+<g class="arrows " marker-end="url(#bert-shapes-head)"><path d="M67 124L67 132"/></g>
+<g class="blue"><rect x="4" y="134" width="126" height="32" rx="10"/><text class="name" x="67" y="155">12 blocks</text></g>
+<text x="142" y="155" class="label">the shape stays 5 × 768</text>
+<g class="arrows " marker-end="url(#bert-shapes-head)"><path d="M67 168L67 176"/></g>
+<g class="violet"><rect x="4" y="178" width="126" height="32" rx="10"/><text class="name" x="67" y="199">first row, 768</text></g>
+<text x="142" y="199" class="label">the vector of [CLS]</text>
+<g class="arrows " marker-end="url(#bert-shapes-head)"><path d="M67 212L67 220"/></g>
+<g class="green"><rect x="4" y="222" width="126" height="32" rx="10"/><text class="name" x="67" y="243">scores</text></g>
+<text x="142" y="243" class="label">one per class</text>
+</svg>

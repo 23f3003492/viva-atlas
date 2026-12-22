@@ -1,0 +1,18 @@
+<svg viewBox="0 0 360 236" role="img" aria-label="The life of a component: created, mounted, updated, unmounted">
+<defs><marker id="lifecycle-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="plain"><rect x="4" y="6" width="116" height="40" rx="10"/><text class="name" x="62" y="31">created</text></g>
+<text x="134" y="23" class="head-text">data is there</text>
+<text x="134" y="42" class="label">no HTML yet</text>
+<g class="arrows " marker-end="url(#lifecycle-head)"><path d="M62 48L62 61"/></g>
+<g class="blue"><rect x="4" y="64" width="116" height="40" rx="10"/><text class="name" x="62" y="89">mounted</text></g>
+<text x="134" y="81" class="head-text">HTML is on the page</text>
+<text x="134" y="100" class="label">load data, draw a chart</text>
+<g class="arrows " marker-end="url(#lifecycle-head)"><path d="M62 106L62 119"/></g>
+<g class="violet"><rect x="4" y="122" width="116" height="40" rx="10"/><text class="name" x="62" y="147">updated</text></g>
+<text x="134" y="139" class="head-text">a value has changed</text>
+<text x="134" y="158" class="label">happens many times</text>
+<g class="arrows " marker-end="url(#lifecycle-head)"><path d="M62 164L62 177"/></g>
+<g class="red"><rect x="4" y="180" width="116" height="40" rx="10"/><text class="name" x="62" y="205">unmounted</text></g>
+<text x="134" y="197" class="head-text">it is gone</text>
+<text x="134" y="216" class="label">stop timers</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg viewBox="0 0 360 160" role="img" aria-label="The five fields of crontab: minute, hour, day, month, weekday">
+<g class="blue"><rect x="4" y="8" width="66" height="40" rx="10"/><text class="name code" x="37" y="33">0</text></g>
+<text x="37" y="68" text-anchor="middle" class="label">minute</text>
+<g class="blue"><rect x="75" y="8" width="66" height="40" rx="10"/><text class="name code" x="108" y="33">18</text></g>
+<text x="108" y="68" text-anchor="middle" class="label">hour</text>
+<g class="plain"><rect x="146" y="8" width="66" height="40" rx="10"/><text class="name code" x="179" y="33">*</text></g>
+<text x="179" y="68" text-anchor="middle" class="label">day</text>
+<g class="plain"><rect x="217" y="8" width="66" height="40" rx="10"/><text class="name code" x="250" y="33">*</text></g>
+<text x="250" y="68" text-anchor="middle" class="label">month</text>
+<g class="plain"><rect x="288" y="8" width="66" height="40" rx="10"/><text class="name code" x="321" y="33">*</text></g>
+<text x="321" y="68" text-anchor="middle" class="label">weekday</text>
+<text x="180" y="100" class="head-text blue mid">every day at 18:00</text>
+<text x="180" y="126" text-anchor="middle" class="label">A star means &quot;every&quot;. Without the 0,</text>
+<text x="180" y="145" text-anchor="middle" class="label">it would run 60 times from 18:00 on</text>
+</svg>

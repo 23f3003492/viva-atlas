@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 200" role="img" aria-label="Feature extraction trains only the new layer. Full fine-tuning trains everything with small steps">
+<text x="87" y="18" class="head-text blue mid">Feature extraction</text>
+<g class="red"><rect x="4" y="28" width="166" height="30" rx="10"/><text class="name" x="87" y="48">new layer</text></g>
+<g class="plain"><rect x="4" y="64" width="166" height="28" rx="9.33333"/></g>
+<g class="plain"><rect x="4" y="96" width="166" height="28" rx="9.33333"/><text class="name" x="87" y="115">frozen</text></g>
+<g class="plain"><rect x="4" y="128" width="166" height="28" rx="9.33333"/></g>
+<text x="273" y="18" class="head-text green mid">Full fine-tuning</text>
+<g class="red"><rect x="190" y="28" width="166" height="30" rx="10"/><text class="name" x="273" y="48">new layer</text></g>
+<g class="green"><rect x="190" y="64" width="166" height="28" rx="9.33333"/></g>
+<g class="green"><rect x="190" y="96" width="166" height="28" rx="9.33333"/><text class="name" x="273" y="115">small steps</text></g>
+<g class="green"><rect x="190" y="128" width="166" height="28" rx="9.33333"/></g>
+<text x="87" y="180" text-anchor="middle" class="label">quick and safe</text>
+<text x="273" y="180" text-anchor="middle" class="label">better, needs care</text>
+</svg>

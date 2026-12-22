@@ -1,0 +1,17 @@
+<svg viewBox="0 0 360 206" role="img" aria-label="add puts an object into the session, flush sends the SQL, commit makes it permanent, rollback empties the session">
+<defs><marker id="session-basket-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="60" width="92" height="48" rx="10"/><text class="name" x="50" y="89">Object</text></g>
+<g class="arrows " marker-end="url(#session-basket-head)"><path d="M100 84L134 84"/></g>
+<text x="117" y="74" text-anchor="middle" class="label">add</text>
+<g class="violet"><rect x="140" y="60" width="100" height="48" rx="10"/><text class="name" x="190" y="81">Session</text><text class="sub" x="190" y="100">the basket</text></g>
+<g class="arrows " marker-end="url(#session-basket-head)"><path d="M244 84L262 84"/></g>
+<g class="green"><path d="M266 65c0-12 90-12 90 0v38c0 12-90 12-90 0z"/><path class="line" d="M266 65c0 12 90 12 90 0"/><text class="name" x="311" y="94">Database</text></g>
+<g class="arrows " marker-end="url(#session-basket-head)"><path d="M190 56L190 28L310 28L310 48"/></g>
+<text x="250" y="20" class="head-text green mid">commit: permanent</text>
+<g class="arrows " marker-end="url(#session-basket-head)"><path d="M190 112L190 156"/></g>
+<text x="200" y="142" class="label">rollback</text>
+<text x="311" y="134" text-anchor="middle" class="label">flush: sent,</text>
+<text x="311" y="153" text-anchor="middle" class="label">not yet final</text>
+<text x="190" y="176" text-anchor="middle" class="label">everything since the</text>
+<text x="190" y="195" text-anchor="middle" class="label">last commit is undone</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg viewBox="0 0 360 212" role="img" aria-label="Redis in three roles: broker, result backend and cache">
+<text x="180" y="18" class="head-text red mid">One program, three jobs</text>
+<g class="violet"><rect x="4" y="32" width="150" height="44" rx="10"/><text class="name" x="79" y="51">Broker</text><text class="sub" x="79" y="70">letter box</text></g>
+<text x="168" y="59" class="label">jobs that are waiting</text>
+<g class="green"><rect x="4" y="90" width="150" height="44" rx="10"/><text class="name" x="79" y="109">Result backend</text><text class="sub" x="79" y="128">shelf</text></g>
+<text x="168" y="117" class="label">finished results</text>
+<g class="blue"><rect x="4" y="148" width="150" height="44" rx="10"/><text class="name" x="79" y="167">Cache</text><text class="sub" x="79" y="186">memory</text></g>
+<text x="168" y="175" class="label">answers for a while</text>
+</svg>

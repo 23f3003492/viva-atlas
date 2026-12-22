@@ -1,0 +1,13 @@
+<svg viewBox="0 0 360 150" role="img" aria-label="Sorted bills: the IQR is the width of the middle half">
+<g class="plain"><rect x="4" y="30" width="46" height="34" rx="10"/><text class="name" x="27" y="52">50</text></g>
+<g class="plain"><rect x="55" y="30" width="46" height="34" rx="10"/><text class="name" x="78" y="52">100</text></g>
+<g class="green"><rect x="106" y="30" width="46" height="34" rx="10"/><text class="name" x="129" y="52">120</text></g>
+<g class="green"><rect x="157" y="30" width="46" height="34" rx="10"/><text class="name" x="180" y="52">200</text></g>
+<g class="green"><rect x="208" y="30" width="46" height="34" rx="10"/><text class="name" x="231" y="52">300</text></g>
+<g class="plain"><rect x="259" y="30" width="46" height="34" rx="10"/><text class="name" x="282" y="52">320</text></g>
+<g class="red"><rect x="310" y="30" width="46" height="34" rx="10"/><text class="name" x="333" y="52">900</text></g>
+<g class="curve green"><path d="M80 74V86H284V74"/></g>
+<text x="182" y="106" text-anchor="middle" class="head-text green">Q1 = 110 to Q3 = 310: IQR = 200</text>
+<text x="4" y="18" class="small">seven bills, sorted</text>
+<text x="180" y="140" text-anchor="middle" class="note">the 900 changes nothing</text>
+</svg>

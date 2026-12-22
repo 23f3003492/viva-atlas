@@ -1,0 +1,23 @@
+<svg viewBox="0 0 360 172" role="img" aria-label="An RNN reads word by word and passes a memory on. The first word fades">
+<defs><marker id="rnn-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="112" width="74" height="32" rx="10"/><text class="name" x="41" y="133">The</text></g>
+<g class="arrows " marker-end="url(#rnn-head)"><path d="M41 108L41 92"/></g>
+<g class="violet"><rect x="4" y="46" width="74" height="42" rx="10"/><text class="name" x="41" y="72">RNN</text></g>
+<g class="arrows " marker-end="url(#rnn-head)"><path d="M80 67L93 67"/></g>
+<g class="red"><rect x="12" y="25.67425" width="58" height="4.3" rx="1.43333"/></g>
+<g class="blue"><rect x="95" y="112" width="74" height="32" rx="10"/><text class="name" x="132" y="133">film</text></g>
+<g class="arrows " marker-end="url(#rnn-head)"><path d="M132 108L132 92"/></g>
+<g class="violet"><rect x="95" y="46" width="74" height="42" rx="10"/><text class="name" x="132" y="72">RNN</text></g>
+<g class="arrows " marker-end="url(#rnn-head)"><path d="M171 67L184 67"/></g>
+<g class="red"><rect x="103" y="22.134999999999998" width="58" height="7.9" rx="2.63333"/></g>
+<g class="blue"><rect x="186" y="112" width="74" height="32" rx="10"/><text class="name" x="223" y="133">was</text></g>
+<g class="arrows " marker-end="url(#rnn-head)"><path d="M223 108L223 92"/></g>
+<g class="violet"><rect x="186" y="46" width="74" height="42" rx="10"/><text class="name" x="223" y="72">RNN</text></g>
+<g class="arrows " marker-end="url(#rnn-head)"><path d="M262 67L275 67"/></g>
+<g class="red"><rect x="194" y="15.7" width="58" height="14.3" rx="4.76667"/></g>
+<g class="blue"><rect x="277" y="112" width="74" height="32" rx="10"/><text class="name" x="314" y="133">great</text></g>
+<g class="arrows " marker-end="url(#rnn-head)"><path d="M314 108L314 92"/></g>
+<g class="violet"><rect x="277" y="46" width="74" height="42" rx="10"/><text class="name" x="314" y="72">RNN</text></g>
+<g class="red"><rect x="285" y="4.0" width="58" height="26.0" rx="8.66667"/></g>
+<text x="4" y="166" class="note">red: how much of each word is still remembered</text>
+</svg>

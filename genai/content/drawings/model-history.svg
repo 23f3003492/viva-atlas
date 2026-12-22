@@ -1,0 +1,17 @@
+<svg viewBox="0 0 360 262" role="img" aria-label="Each kind of model solved a weakness of the one before">
+<defs><marker id="model-history-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="plain"><rect x="4" y="4" width="150" height="38" rx="10"/><text class="name" x="79" y="28">Simple network</text></g>
+<text x="170" y="28" class="label">knows no order</text>
+<g class="arrows " marker-end="url(#model-history-head)"><path d="M79 44L79 54"/></g>
+<g class="blue"><rect x="4" y="56" width="150" height="38" rx="10"/><text class="name" x="79" y="80">RNN</text></g>
+<text x="170" y="80" class="label">forgets quickly</text>
+<g class="arrows " marker-end="url(#model-history-head)"><path d="M79 96L79 106"/></g>
+<g class="violet"><rect x="4" y="108" width="150" height="38" rx="10"/><text class="name" x="79" y="132">LSTM</text></g>
+<text x="170" y="132" class="label">slow, word by word</text>
+<g class="arrows " marker-end="url(#model-history-head)"><path d="M79 148L79 158"/></g>
+<g class="red"><rect x="4" y="160" width="150" height="38" rx="10"/><text class="name" x="79" y="184">Attention</text></g>
+<text x="170" y="184" class="label">still needs an RNN</text>
+<g class="arrows " marker-end="url(#model-history-head)"><path d="M79 200L79 210"/></g>
+<g class="green"><rect x="4" y="212" width="150" height="38" rx="10"/><text class="name" x="79" y="236">Transformer</text></g>
+<text x="170" y="236" class="label">sees all at once</text>
+</svg>

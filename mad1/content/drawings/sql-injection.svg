@@ -1,0 +1,12 @@
+<svg viewBox="0 0 360 246" role="img" aria-label="Glued into the SQL text, input becomes part of the command. Sent separately, it stays a value">
+<text x="4" y="18" class="head-text red">Glued together: dangerous</text>
+<g class="red"><rect x="4" y="28" width="352" height="38" rx="10"/><text class="name code" x="180" y="52">… WHERE name = &#x27;&#x27; OR 1=1</text></g>
+<text x="4" y="88" class="label">The input became part of the command:</text>
+<text x="4" y="107" class="label">it returns every user</text>
+<text x="4" y="148" class="head-text green">Sent separately: safe</text>
+<g class="green"><rect x="4" y="158" width="204" height="38" rx="10"/><text class="name code" x="106" y="182">WHERE name = ?</text></g>
+<text x="218" y="182" class="label">+</text>
+<g class="blue"><rect x="236" y="158" width="120" height="38" rx="10"/><text class="name code" x="296" y="182">&#x27; OR 1=1</text></g>
+<text x="4" y="218" class="label">It is only a strange name that</text>
+<text x="4" y="237" class="label">nobody has</text>
+</svg>

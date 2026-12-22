@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 214" role="img" aria-label="WHERE removes rows, GROUP BY makes piles, HAVING removes piles, ORDER BY sorts">
+<defs><marker id="group-by-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="6" width="130" height="38" rx="10"/><text class="name" x="69" y="30">WHERE</text></g>
+<text x="150" y="30" class="label">throws out rows</text>
+<g class="arrows " marker-end="url(#group-by-head)"><path d="M69 46L69 56"/></g>
+<g class="violet"><rect x="4" y="58" width="130" height="38" rx="10"/><text class="name" x="69" y="82">GROUP BY</text></g>
+<text x="150" y="82" class="label">makes piles</text>
+<g class="arrows " marker-end="url(#group-by-head)"><path d="M69 98L69 108"/></g>
+<g class="violet"><rect x="4" y="110" width="130" height="38" rx="10"/><text class="name" x="69" y="134">HAVING</text></g>
+<text x="150" y="134" class="label">throws out piles</text>
+<g class="arrows " marker-end="url(#group-by-head)"><path d="M69 150L69 160"/></g>
+<g class="green"><rect x="4" y="162" width="130" height="38" rx="10"/><text class="name" x="69" y="186">ORDER BY</text></g>
+<text x="150" y="186" class="label">sorts the result</text>
+</svg>

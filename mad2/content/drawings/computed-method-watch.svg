@@ -1,0 +1,11 @@
+<svg viewBox="0 0 360 170" role="img" aria-label="computed gives a value, a method does something after an event, watch reacts to a change">
+<g class="green"><rect x="4" y="6" width="104" height="40" rx="10"/><text class="name" x="56" y="31">computed</text></g>
+<text x="120" y="23" class="head-text">I need a value</text>
+<text x="120" y="42" class="label">for example: the total price</text>
+<g class="blue"><rect x="4" y="60" width="104" height="40" rx="10"/><text class="name" x="56" y="85">method</text></g>
+<text x="120" y="77" class="head-text">somebody clicked</text>
+<text x="120" y="96" class="label">for example: book this item</text>
+<g class="violet"><rect x="4" y="114" width="104" height="40" rx="10"/><text class="name" x="56" y="139">watch</text></g>
+<text x="120" y="131" class="head-text">a value changed</text>
+<text x="120" y="150" class="label">for example: load it again</text>
+</svg>

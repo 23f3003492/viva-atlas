@@ -1,0 +1,18 @@
+<svg viewBox="0 0 360 178" role="img" aria-label="All rows of one person stay on the same side">
+<text x="4" y="18" class="head-text red">Random: Asha is on both sides</text>
+<rect class="group " x="4" y="28" width="166" height="44" rx="14"/>
+<rect class="group " x="190" y="28" width="166" height="44" rx="14"/>
+<g class="red"><rect x="12" y="35" width="72" height="30" rx="10"/><text class="name" x="48" y="55">Asha</text></g>
+<g class="plain"><rect x="90" y="35" width="72" height="30" rx="10"/><text class="name" x="126" y="55">Ravi</text></g>
+<g class="red"><rect x="198" y="35" width="72" height="30" rx="10"/><text class="name" x="234" y="55">Asha</text></g>
+<g class="plain"><rect x="276" y="35" width="72" height="30" rx="10"/><text class="name" x="312" y="55">Meera</text></g>
+<text x="4" y="104" class="head-text green">By group: every person on one side</text>
+<rect class="group " x="4" y="114" width="166" height="44" rx="14"/>
+<rect class="group " x="190" y="114" width="166" height="44" rx="14"/>
+<g class="green"><rect x="12" y="121" width="72" height="30" rx="10"/><text class="name" x="48" y="141">Asha</text></g>
+<g class="green"><rect x="90" y="121" width="72" height="30" rx="10"/><text class="name" x="126" y="141">Asha</text></g>
+<g class="plain"><rect x="198" y="121" width="72" height="30" rx="10"/><text class="name" x="234" y="141">Ravi</text></g>
+<g class="plain"><rect x="276" y="121" width="72" height="30" rx="10"/><text class="name" x="312" y="141">Meera</text></g>
+<text x="87" y="174" text-anchor="middle" class="note">training</text>
+<text x="273" y="174" text-anchor="middle" class="note">test</text>
+</svg>

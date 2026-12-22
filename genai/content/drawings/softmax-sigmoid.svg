@@ -1,0 +1,25 @@
+<svg viewBox="0 0 360 178" role="img" aria-label="Softmax shares 100 percent among the classes. Sigmoid judges each label alone">
+<text x="4" y="16" class="head-text blue">Softmax: together 100%</text>
+<text x="4" y="46" class="cell">funny</text>
+<g class="blue"><rect x="50" y="28" width="50.0" height="26" rx="8.66667"/></g>
+<text x="106.04382887131706" y="46" class="head-text">63%</text>
+<text x="4" y="80" class="cell">sad</text>
+<g class="blue"><rect x="50" y="62" width="27.5" height="26" rx="8.66667"/></g>
+<text x="83.46463559927699" y="80" class="head-text">34%</text>
+<text x="4" y="114" class="cell">scary</text>
+<g class="blue"><rect x="50" y="96" width="6" height="26" rx="8.66667"/></g>
+<text x="62" y="114" class="head-text">3%</text>
+<text x="190" y="16" class="head-text green">Sigmoid: each alone</text>
+<text x="190" y="46" class="cell">funny</text>
+<g class="green"><rect x="236" y="28" width="70.5" height="26" rx="8.66667"/></g>
+<text x="312.4637662382306" y="46" class="head-text">88%</text>
+<text x="190" y="80" class="cell">sad</text>
+<g class="green"><rect x="236" y="62" width="64.2" height="26" rx="8.66667"/></g>
+<text x="306.1747110846865" y="80" class="head-text">80%</text>
+<text x="190" y="114" class="cell">scary</text>
+<g class="green"><rect x="236" y="96" width="21.5" height="26" rx="8.66667"/></g>
+<text x="263.5153137095996" y="114" class="head-text">27%</text>
+<text x="4" y="152" class="label">exactly one is right</text>
+<text x="190" y="152" class="label">several can be true</text>
+<text x="180" y="174" text-anchor="middle" class="note">same scores: 2, 1.4 and −1</text>
+</svg>

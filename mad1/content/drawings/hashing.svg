@@ -1,0 +1,21 @@
+<svg viewBox="0 0 360 262" role="img" aria-label="At registration only the hash is stored. At login the typed password is hashed again and compared">
+<defs><marker id="hashing-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker><marker id="hashing-skip" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head skip" d="M0 0 10 5 0 10z"/></marker></defs>
+<text x="4" y="18" class="head-text blue">Registration</text>
+<g class="blue"><rect x="4" y="28" width="100" height="38" rx="10"/><text class="name code" x="54" y="52">tiger42</text></g>
+<g class="arrows " marker-end="url(#hashing-head)"><path d="M108 47L138 47"/></g>
+<g class="violet"><rect x="144" y="28" width="80" height="38" rx="10"/><text class="name" x="184" y="52">hash</text></g>
+<g class="arrows " marker-end="url(#hashing-head)"><path d="M228 47L252 47"/></g>
+<g class="green"><rect x="258" y="28" width="98" height="38" rx="10"/><text class="name code" x="307" y="52">x9f2…</text></g>
+<text x="307" y="86" text-anchor="middle" class="label">stored</text>
+<g class="skips " marker-end="url(#hashing-skip)"><path d="M138 92L108 92"/></g>
+<text x="148" y="97" class="head-text red">no way back</text>
+<text x="4" y="140" class="head-text blue">Login</text>
+<g class="blue"><rect x="4" y="150" width="100" height="38" rx="10"/><text class="name code" x="54" y="174">tiger42</text></g>
+<g class="arrows " marker-end="url(#hashing-head)"><path d="M108 169L138 169"/></g>
+<g class="violet"><rect x="144" y="150" width="80" height="38" rx="10"/><text class="name" x="184" y="174">hash</text></g>
+<g class="arrows " marker-end="url(#hashing-head)"><path d="M228 169L252 169"/></g>
+<g class="green"><rect x="258" y="150" width="98" height="38" rx="10"/><text class="name code" x="307" y="174">x9f2…</text></g>
+<g class="arrows "><path d="M307 146L307 94"/></g>
+<text x="180" y="222" text-anchor="middle" class="label">Same result? Then the password is right.</text>
+<text x="180" y="246" text-anchor="middle" class="note">The password itself is never stored</text>
+</svg>

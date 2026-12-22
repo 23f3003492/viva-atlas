@@ -1,0 +1,14 @@
+<svg viewBox="0 0 360 188" role="img" aria-label="During training some neurons are switched off at random. At inference all of them work">
+<text x="83" y="16" class="head-text red mid">Training</text>
+<text x="273" y="16" class="head-text green mid">Inference</text>
+<g class="axis"><path d="M30 50.0L76 67.0"/><path d="M30 50.0L76 135.0"/><path d="M30 118.0L76 67.0"/><path d="M30 118.0L76 135.0"/><path d="M96 67.0L142 67.0"/><path d="M96 67.0L142 101.0"/><path d="M96 135.0L142 67.0"/><path d="M96 135.0L142 101.0"/></g>
+<g class="red"><circle cx="20" cy="50.0" r="10"/></g><g class="plain"><circle cx="20" cy="84.0" r="10" stroke-dasharray="3 3"/></g><g class="red"><circle cx="20" cy="118.0" r="10"/></g>
+<g class="plain"><circle cx="86" cy="33.0" r="10" stroke-dasharray="3 3"/></g><g class="red"><circle cx="86" cy="67.0" r="10"/></g><g class="plain"><circle cx="86" cy="101.0" r="10" stroke-dasharray="3 3"/></g><g class="red"><circle cx="86" cy="135.0" r="10"/></g>
+<g class="red"><circle cx="152" cy="67.0" r="10"/></g><g class="red"><circle cx="152" cy="101.0" r="10"/></g>
+<g class="axis"><path d="M218 50.0L264 33.0"/><path d="M218 50.0L264 67.0"/><path d="M218 50.0L264 101.0"/><path d="M218 50.0L264 135.0"/><path d="M218 84.0L264 33.0"/><path d="M218 84.0L264 67.0"/><path d="M218 84.0L264 101.0"/><path d="M218 84.0L264 135.0"/><path d="M218 118.0L264 33.0"/><path d="M218 118.0L264 67.0"/><path d="M218 118.0L264 101.0"/><path d="M218 118.0L264 135.0"/><path d="M284 33.0L330 67.0"/><path d="M284 33.0L330 101.0"/><path d="M284 67.0L330 67.0"/><path d="M284 67.0L330 101.0"/><path d="M284 101.0L330 67.0"/><path d="M284 101.0L330 101.0"/><path d="M284 135.0L330 67.0"/><path d="M284 135.0L330 101.0"/></g>
+<g class="green"><circle cx="208" cy="50.0" r="10"/></g><g class="green"><circle cx="208" cy="84.0" r="10"/></g><g class="green"><circle cx="208" cy="118.0" r="10"/></g>
+<g class="green"><circle cx="274" cy="33.0" r="10"/></g><g class="green"><circle cx="274" cy="67.0" r="10"/></g><g class="green"><circle cx="274" cy="101.0" r="10"/></g><g class="green"><circle cx="274" cy="135.0" r="10"/></g>
+<g class="green"><circle cx="340" cy="67.0" r="10"/></g><g class="green"><circle cx="340" cy="101.0" r="10"/></g>
+<text x="83" y="166" text-anchor="middle" class="label">some take a break</text>
+<text x="273" y="166" text-anchor="middle" class="label">all work</text>
+</svg>

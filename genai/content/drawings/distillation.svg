@@ -1,0 +1,18 @@
+<svg viewBox="0 0 360 168" role="img" aria-label="The small student learns from the soft answers of the large teacher">
+<defs><marker id="distillation-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="violet"><rect x="4" y="18" width="104" height="64" rx="10"/><text class="name" x="56" y="47">Teacher</text><text class="sub" x="56" y="66">12 layers</text></g>
+<g class="arrows " marker-end="url(#distillation-head)"><path d="M112 50L140 50"/></g>
+<text x="148" y="28" class="cell">dog</text>
+<g class="violet"><rect x="184" y="14" width="51.8" height="20" rx="6.66667"/></g>
+<text x="243.8" y="29" class="small">70%</text>
+<text x="148" y="54" class="cell">wolf</text>
+<g class="violet"><rect x="184" y="40" width="18.5" height="20" rx="6.66667"/></g>
+<text x="210.5" y="55" class="small">25%</text>
+<text x="148" y="80" class="cell">car</text>
+<g class="violet"><rect x="184" y="66" width="6" height="20" rx="6.66667"/></g>
+<text x="195.7" y="81" class="small">5%</text>
+<g class="arrows " marker-end="url(#distillation-head)"><path d="M264 50L278 50"/></g>
+<g class="green"><rect x="282" y="26" width="74" height="48" rx="10"/><text class="name" x="319" y="47">Student</text><text class="sub" x="319" y="66">6 layers</text></g>
+<text x="4" y="122" class="label">&quot;nearly a wolf&quot; says more than only &quot;dog&quot;</text>
+<text x="4" y="156" class="note">half the layers, nearly as good</text>
+</svg>

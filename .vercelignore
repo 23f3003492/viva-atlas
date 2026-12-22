@@ -1,0 +1,8 @@
+# Needed only for editing, not for the website
+*.py
+*/content
+tools
+docs
+.github
+.editorconfig
+*.md

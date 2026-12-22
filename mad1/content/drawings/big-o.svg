@@ -1,0 +1,8 @@
+<svg viewBox="0 0 360 214" role="img" aria-label="How the work grows with the data: O(1) stays flat, O(n) grows evenly, O(n²) shoots up">
+<g class="arrows"><path d="M30 10V180H270"/></g><g class="arrows green"><path class="bold" d="M30 168H250"/></g><g class="arrows blue"><path class="bold" d="M30 178 250 92"/></g><g class="arrows red"><path class="bold" d="M30 179Q120 172 160 14"/></g>
+<text x="258" y="172" class="head-text green">O(1)</text>
+<text x="258" y="96" class="head-text blue">O(n)</text>
+<text x="170" y="26" class="head-text red">O(n²)</text>
+<text x="150" y="202" text-anchor="middle" class="label">more data</text>
+<text x="40" y="22" class="label">more work</text>
+</svg>

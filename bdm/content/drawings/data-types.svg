@@ -1,0 +1,15 @@
+<svg viewBox="0 0 360 160" role="img" aria-label="Numbers can be added, categories counted, dates put in order">
+<defs><marker id="data-types-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="blue"><rect x="4" y="6" width="92" height="40" rx="10"/><text class="name" x="50" y="31">Number</text></g>
+<text x="108" y="31" class="label">2 kg, 60 rupees</text>
+<g class="arrows " marker-end="url(#data-types-head)"><path d="M224 26L246 26"/></g>
+<text x="254" y="31" class="head-text blue">add, average</text>
+<g class="green"><rect x="4" y="58" width="92" height="40" rx="10"/><text class="name" x="50" y="83">Category</text></g>
+<text x="108" y="83" class="label">rice, Pune</text>
+<g class="arrows " marker-end="url(#data-types-head)"><path d="M224 78L246 78"/></g>
+<text x="254" y="83" class="head-text green">count, group</text>
+<g class="violet"><rect x="4" y="110" width="92" height="40" rx="10"/><text class="name" x="50" y="135">Date</text></g>
+<text x="108" y="135" class="label">3 March</text>
+<g class="arrows " marker-end="url(#data-types-head)"><path d="M224 130L246 130"/></g>
+<text x="254" y="135" class="head-text violet">order, trend</text>
+</svg>

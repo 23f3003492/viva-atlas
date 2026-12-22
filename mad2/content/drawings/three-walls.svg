@@ -1,0 +1,8 @@
+<svg viewBox="0 0 360 212" role="img" aria-label="A rule can stand in the page, the route and the database. The further inside, the safer">
+<defs><marker id="three-walls-head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0 10 5 0 10z"/></marker></defs>
+<g class="plain"><rect x="4" y="6" width="352" height="52" rx="10"/><text class="name" x="180" y="29">Page</text><text class="sub" x="180" y="48">a help. The user can remove it</text></g>
+<g class="arrows " marker-end="url(#three-walls-head)"><path d="M180 60L180 74"/></g>
+<g class="blue"><rect x="4" y="78" width="352" height="52" rx="10"/><text class="name" x="180" y="101">Route</text><text class="sub" x="180" y="120">nobody gets around it</text></g>
+<g class="arrows " marker-end="url(#three-walls-head)"><path d="M180 132L180 146"/></g>
+<g class="green"><rect x="4" y="150" width="352" height="52" rx="10"/><text class="name" x="180" y="173">Database</text><text class="sub" x="180" y="192">holds even if the route has a mistake</text></g>
+</svg>

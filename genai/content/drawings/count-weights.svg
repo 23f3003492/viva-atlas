@@ -1,0 +1,7 @@
+<svg viewBox="0 0 360 170" role="img" aria-label="A layer with 3 inputs and 2 neurons has 3 times 2 weights plus 2 biases, 8 numbers">
+<g class="axis"><path d="M63 30L177 52"/><path d="M63 30L177 100"/><path d="M63 76L177 52"/><path d="M63 76L177 100"/><path d="M63 122L177 52"/><path d="M63 122L177 100"/></g><g class="blue"><circle cx="50" cy="30" r="13"/><circle cx="50" cy="76" r="13"/><circle cx="50" cy="122" r="13"/></g><g class="violet"><circle cx="190" cy="52" r="13"/><circle cx="190" cy="100" r="13"/></g>
+<text x="226" y="52" class="label">3 × 2 = 6 weights</text>
+<text x="226" y="76" class="label">+ 2 biases</text>
+<text x="226" y="108" class="head-text">= 8 numbers</text>
+<text x="4" y="162" class="code-label">inputs × outputs + outputs</text>
+</svg>
