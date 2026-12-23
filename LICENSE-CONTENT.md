@@ -8,7 +8,7 @@ This covers, in each project folder:
 
 - `content/`
 - `data.js`, which is built from it
-- `advice.js`
+- `advice.js`, and the example questions in `viva.js`
 
 You may share and change this content, also commercially, if you give credit, link to the license and say what you changed. For example:
 
