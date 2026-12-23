@@ -66,7 +66,7 @@ function styleMenu(select) {
     opened?.();
     panel = document.createElement('div');
     panel.className = 'menu-panel';
-    if (select.options.length > 10) {
+    if (select.options.length > 15) {
       find = document.createElement('input');
       find.className = 'menu-find';
       find.placeholder = `Find a ${name.toLowerCase()}`;

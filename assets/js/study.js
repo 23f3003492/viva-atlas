@@ -163,7 +163,7 @@ function lessonCard(s) {
 const plan = studyPlan({ meta, questions, esc, isDone: id => !!saved.done[id], toggle: id => toggle('done', id), changed: top => { if (state.open != null || !(state.view === 'plan' || isHome())) return; render(); if (top) window.scrollTo(0, 0); } });
 // The card that explains a topic best. Its words must be in the title. Then the words of the question decide: rare ones count more, and in the title more than in the answer.
 function findQuestion(topic, asked = '') {
-  const words = searchWords(topic), share = w => questions.filter(q => has(q.search, w)).length / questions.length;
+  const all = searchWords(topic), main = all.filter(w => !/^(function|score|method|value|step|choice|model|problem)s?$/.test(w)), words = main.length ? main : all, share = w => questions.filter(q => has(q.search, w)).length / questions.length;
   const more = [...new Set(searchWords(asked))].filter(w => w.length > 2 && !words.includes(w)).map(w => [w, -Math.log(share(w) || 1)]);
   const fit = q => more.reduce((n, [w, weight]) => n + (has(q.names, w) ? 2 : has(q.search, w) ? 1 : 0) * weight, 0);
   const list = words.length ? questions.filter(q => q.type === 'theory' && words.every(w => has(q.names, w))) : [];

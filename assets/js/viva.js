@@ -55,11 +55,11 @@ The review:
 - 4 to 10 entries, the most serious first. "serious" is "high", "medium" or "low". Only real problems that you can point at. If there are fewer, write fewer.
 
 The questions:
-- Ask about what is really there. Name my own columns, models, numbers and settings, for example "You set max_depth to 6. Why?"
+- Ask about what is really there. Name my own columns, models, numbers and settings, for example "${about.sample}"
 ${setup.topic ? `- ALL questions are about one topic: ${setup.topic} (${about.topics[setup.topic]}). Start with an overview of it, and then go deeper. If my work has little about it, ask what I should have done there, and why.` : `- Cover different parts: ${about.areas}. Leave out what I didn't do.\n- Start with one question about the whole project.`}
 - Also ask about choices without a reason, and about contradictions between the text and the code, if there are any.
 - Each question has 2 to 4 "points". Only ask for a point if the question really asks for it.
-- "words" decides if my answer counts, so be generous. Write 8 to 15 words or short phrases, in lower case. My answer counts if it contains ONE of them. Think of a nervous student who answers in five words: simple words, technical words, short forms, other names for the same thing, and the names from my notebook, for example "price tier", "tiers", "four classes", "categories". Leave out words that also fit a wrong answer.
+- "words" decides if my answer counts, so be generous. Write 8 to 15 words or short phrases, in lower case. My answer counts if it contains ONE of them. Think of a nervous student who answers in five words: simple words, technical words, short forms, other names for the same thing, and the names from my notebook, for example ${about.names}. Leave out words that also fit a wrong answer.
 - "if_missing" can't be answered with yes or no. "if_missing_words" has 5 to 10 words that a right reply to it contains.
 - Everything is in simple English, and correct. If my work contains a mistake, "answer" says what would be right and how I can admit it calmly.
 - Leave out names, roll numbers and other personal data.
@@ -319,8 +319,8 @@ ${transcript()}`;
 
   // The way from the notebook to the answer of the AI. Both tools use it.
   const WAY = {
-    viva: { quote: 'Show me your notebook first.', send: 'Send both together. The AI writes your questions.', prompt: () => prompt() },
-    improve: { quote: 'Let me look for what an examiner would attack.', send: 'Send both together. The AI looks for mistakes and weak spots.', prompt: () => checkPrompt() },
+    viva: { quote: 'Show me your notebook first.', send: 'Send everything together. The AI writes your questions.', prompt: () => prompt() },
+    improve: { quote: 'Let me look for what an examiner would attack.', send: 'Send everything together. The AI looks for mistakes and weak spots.', prompt: () => checkPrompt() },
   };
   const SIGN = { copy: '<rect x="8.5" y="8.5" width="11.5" height="11.5" rx="2.5"/><path d="M15.5 8.5V6.5A2.5 2.5 0 0 0 13 4H6.5A2.5 2.5 0 0 0 4 6.5V13a2.5 2.5 0 0 0 2.5 2.5h2"/>', send: '<path d="M20.5 3.5 10 14M20.5 3.5 14 20.5l-4-6.5-6.5-4z"/>', paste: '<rect x="5" y="5" width="14" height="16" rx="2.5"/><path d="M9 5.5V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v1.5zM12 10v6m-3-2.8 3 3 3-3"/>' };
   const sign = name => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SIGN[name]}</svg>`;
@@ -331,7 +331,7 @@ ${transcript()}`;
         ${tab === 'viva' ? `<div class="viva-chosen"><span>${setup.topic ? `<strong>${esc(setup.topic)}</strong>` : ''}${chosen}</span><button type="button" data-viva="choose">Change</button></div>` : better ? '<button type="button" class="ready-clear" data-viva="keep">Back to my list</button>' : ''}</aside>
       <section class="viva-main"><ol class="viva-way">
       ${step(1, 'copy', 'Copy the prompt', `<p>It tells your AI exactly what to do.</p><div class="plan-row"><button type="button" class="${at === 1 ? 'btn-primary' : 'btn-outline'}" data-viva="copy">${at > 1 ? 'Copy again' : 'Copy the prompt'}</button><details><summary>Read it</summary><pre>${esc(way.prompt())}</pre></details></div>`)}
-      ${step(2, 'send', 'Give it to your AI, with your notebook', `<p>${way.send}</p><div class="viva-open">${[['ChatGPT', 'https://chatgpt.com/'], ['Gemini', 'https://gemini.google.com/'], ['Claude', 'https://claude.ai/new']].map(([name, url]) => `<a href="${url}" target="_blank" rel="noopener noreferrer" data-open>${name}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 16 17 7M9 7h8v8"/></svg></a>`).join('')}</div><p class="viva-note">Only the AI gets your notebook, never this website. Remove your name and roll number first.</p>`)}
+      ${step(2, 'send', `Give it to your AI, with your ${about.bring}`, `<p>${way.send}</p><div class="viva-open">${[['ChatGPT', 'https://chatgpt.com/'], ['Gemini', 'https://gemini.google.com/'], ['Claude', 'https://claude.ai/new']].map(([name, url]) => `<a href="${url}" target="_blank" rel="noopener noreferrer" data-open>${name}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 16 17 7M9 7h8v8"/></svg></a>`).join('')}</div><p class="viva-note">Only the AI gets your notebook, never this website. Remove your name and roll number first.</p>`)}
       ${step(3, 'paste', 'Bring its answer back', `<div class="viva-drop"><textarea name="text" rows="2" spellcheck="false" aria-label="The answer of your AI" placeholder="Paste it here, or drop the file"></textarea><button class="btn-primary viva-go">Continue</button><div class="viva-ways">${navigator.clipboard?.readText ? `<button type="button" class="${at === 3 ? 'btn-primary' : 'btn-outline'}" data-viva="paste">Paste</button>` : ''}<label class="btn-outline viva-file">Choose a file<input type="file" accept=".json,.txt,.md,application/json,text/plain"></label></div></div><p class="viva-error" role="alert">${esc(error)}</p>`)}
       </ol>${tab === 'improve' && !better ? '<button type="button" class="ready-clear" data-viva="example">See an example</button>' : ''}</section></form>`;
   }
@@ -345,7 +345,7 @@ ${transcript()}`;
       <section class="viva-main"><h3>What you will be asked about</h3>
         <div class="viva-topics">${topics().map(([name, all]) => { const known = all.filter(q => q.best !== undefined), score = known.length ? Math.round(known.reduce((n, q) => n + q.best, 0) / known.length) : null; return `<div><strong>${esc(name)}</strong><small>${plural(all.length)}</small>${score === null ? '' : `<span class="viva-percent ${score >= 80 ? 'strong' : score >= 40 ? 'partly' : 'weak'}">${score}%</span>`}<span class="ready-bar"><i class="${score === null ? '' : score >= 80 ? 'strong' : score >= 40 ? 'partly' : 'weak'}" style="width:${score ?? 0}%"></i></span></div>`; }).join('')}</div></section></form>`;
   }
-  const topics = () => { const map = new Map(); bank.list.forEach(q => { const name = q.topic ? (q.topic[0].toUpperCase() + q.topic.slice(1)).replace(/\b(eda|pca|knn|svm|f1|roc|auc|cv|csv|gpu|rmse|mae)\b/gi, w => w.toUpperCase()) : 'Your project'; map.set(name, [...map.get(name) || [], q]); }); return [...map]; };
+  const topics = () => { const map = new Map(); bank.list.forEach(q => { const name = q.topic ? (q.topic[0].toUpperCase() + q.topic.slice(1)).replace(/\b(eda|pca|knn|svm|f1|roc|auc|cv|csv|gpu|rmse|mae|cnn|rnn|lstm|gru|gan|bert|gpt|llm|rag|mfcc|iou|api)(s?)\b/gi, (_, w, s) => w.toUpperCase() + s.toLowerCase()).replace(/\blora\b/gi, 'LoRA').replace(/\brelu\b/gi, 'ReLU') : 'Your project'; map.set(name, [...map.get(name) || [], q]); }); return [...map]; };
 
   function listHtml() {
     const all = better.items, fixed = all.filter(x => x.fixed).length, value = Math.round(fixed / all.length * 100), open = all.findIndex(x => !x.fixed);

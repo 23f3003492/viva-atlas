@@ -29,6 +29,7 @@ Every question they ask. Every answer you need.
 - **Made for understanding.** Each answer explains the idea first, then shows it with examples, drawings and code. At the end you can check yourself.
 - **Concepts first.** You learn the ideas behind the questions, so that you can explain your own project. **Most important** shows where to start.
 - **A study plan.** Choose the day of your viva, and get a list for every day until then, the most important questions first.
+- **Practise with your own work** (MLP and GenAI). Your own AI writes questions about your notebook, and an examiner asks them, from easy to hard. A second tool lists what to improve in the notebook. The website never gets it.
 - **Everything around the viva.** A checklist for the last days, and advice from seniors.
 - **Works on a phone and offline.** Progress and bookmarks stay in your browser. There is no account. The website only counts page views, anonymously and without cookies.
 

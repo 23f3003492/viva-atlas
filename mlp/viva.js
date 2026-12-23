@@ -1,6 +1,9 @@
 // "Practise viva": what the prompt says about this project, and a small example viva to try it without an AI.
 window.VIVA_PRACTICE = {
   work: 'machine learning notebook (tabular data, scikit-learn, usually a Kaggle competition)',
+  bring: 'notebook',
+  sample: 'You set max_depth to 6. Why?',
+  names: '"price tier", "tiers", "four classes", "categories"',
   levels: {
     1: 'Level 1: the student explains the notebook step by step. Ask what each step does and why it is needed. Keep the theory simple.',
     2: 'Level 2: ask "why" after every step. Ask about each hyperparameter that was set, how the models work inside, and what would happen if something was changed.',
