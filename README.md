@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://viva-atlas.vercel.app"><img src="docs/images/home.png" alt="The Viva Atlas home page: the ultimate guide to your IIT Madras project viva" width="880"></a>
+<a href="https://viva-atlas.vercel.app"><img src="docs/images/banner.png" alt="Viva Atlas, the ultimate guide to your IIT Madras project viva: learn, plan, practise and improve, for MAD1, MAD2, MLP, GenAI and BDM" width="880"></a>
 
 # Viva Atlas
 
