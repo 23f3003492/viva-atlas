@@ -6,6 +6,16 @@ window.VIVA_PRACTICE = {
     2: 'Level 2: ask "why" after every step. Ask about each hyperparameter that was set, how the models work inside, and what would happen if something was changed.',
   },
   areas: 'the problem and the metric, exploring the data and the plots, missing values, outliers, encoding, scaling, new features, data leakage, the split and cross-validation, each model that was trained and why, hyperparameters and tuning, comparing the results, overfitting, and what could be improved',
+  topics: {
+    'Exploring the data': 'rows and columns, types, distributions, correlation, the target, and what each plot shows',
+    'Cleaning and outliers': 'missing values, duplicates, wrong values, outliers, and how each was handled',
+    'Feature engineering': 'new columns, dates and text, encoding, scaling, choosing features, and why they help the model',
+    'Splitting and leakage': 'train, validation and test data, stratified splits, cross-validation, pipelines and data leakage',
+    'Model building': 'each model that was trained, how it works inside, why it was chosen, and what its parameters do',
+    'Hyperparameter tuning': 'which settings were tuned, grid and random search, early stopping, and how the best ones were found',
+    'Metrics and results': 'the metric and why it fits, the confusion matrix, comparing the models, and what the scores mean',
+    'Overfitting': 'the gap between training and validation, bias and variance, regularization, and what was done against it',
+  },
   weak: 'data leakage, for example fitting a scaler, an encoder or an imputer before the split; a metric that does not fit the task; no baseline; one split instead of cross-validation; settings that were never tuned or explained; a large gap between training and validation; models compared on different data; choices without a reason; plots without a conclusion; no random_state; and unused or repeated code',
   improve: { good: ['The steps are in a clear order, from the data to the result', 'Every plot has a title and a sentence about what it shows'], review: [
     { problem: 'The median is calculated before the split', serious: 'high', where: 'The cell "Fill missing values", above train_test_split', why: 'The validation rows help to calculate the median. This is a small data leakage, so the score looks slightly better than it is.', fix: 'Split first. Put the imputer into a Pipeline, so that it learns from the training rows only.', code: 'model = make_pipeline(\n    SimpleImputer(strategy="median"),\n    RandomForestClassifier(random_state=42),\n)\nmodel.fit(X_train, y_train)', ask: 'Which rows did you use for the median?', say: 'All of them, and that is a small leakage. The right way is to learn the median from the training rows, for example in a Pipeline.' },
@@ -36,14 +46,14 @@ window.VIVA_PRACTICE = {
       ],
       harder: 'Why does adding more trees not make a random forest overfit?', harder_answer: 'The trees are averaged. More trees make this average steadier but do not let the model fit the training data more closely. After some point, it only costs time.',
       answer: 'It trains many decision trees. Each gets a random sample of the rows and looks at random columns at every split, so they make different mistakes. In the end they vote, or their results are averaged, and many mistakes cancel out.' },
-    { question: 'Your accuracy is 92%, but only 8% of the rows are positive. What do you say to that?', topic: 'accuracy', difficulty: 'hard', weak_spot: true,
+    { question: 'Your accuracy is 92%, but only 8% of the rows are positive. What do you say to that?', topic: 'accuracy', difficulty: 'hard',
       points: [
         { idea: 'Always saying "no" would also give 92%', words: ['always', 'majority', 'baseline', 'dummy', 'same score'], if_missing: 'How good would a model be that answers "no" every time?' },
         { idea: 'Another metric is needed, such as recall or F1', words: ['recall', 'f1', 'precision', 'macro', 'pr auc', 'roc'], if_missing: 'Which number would show you whether the positive rows are found?' },
       ],
       harder: 'What could you change so that more of the positive rows are found?', harder_answer: 'Lower the decision threshold, use class weights or a stratified split with resampling on the training data only. More found positives usually mean more false alarms.',
       answer: 'The accuracy says almost nothing here, because a model that always says "no" gets the same 92%. Recall, precision and F1 look at the rare class and show whether it is found.' },
-    { question: 'You calculated the median above the split. Why is that a problem?', topic: 'data leakage', difficulty: 'medium', weak_spot: true,
+    { question: 'You calculated the median above the split. Why is that a problem?', topic: 'data leakage', difficulty: 'medium',
       points: [
         { idea: 'The validation rows influence the median', words: ['leakage', 'leak', 'validation data', 'validation rows', 'test data', 'all rows', 'whole data', 'sees the validation', 'peek'], if_missing: 'Which rows were used to calculate this median?', if_missing_words: ['all', 'every row', 'whole', 'validation', 'both'] },
         { idea: 'The score looks better than it really is', words: ['too good', 'better than', 'optimistic', 'not honest', 'too high', 'fake', 'wrong score', 'unfair'], if_missing: 'What does this do to your validation score?', if_missing_words: ['higher', 'better', 'too good', 'increases', 'optimistic'] },

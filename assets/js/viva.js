@@ -5,8 +5,10 @@ window.practiseViva = options => {
   'use strict';
   const { meta, esc, find, toast, copy } = options, about = window.VIVA_PRACTICE, KEY = `viva-atlas-${meta.subject}-practice-4`, LIST = `viva-atlas-${meta.subject}-improve`;
   // bank: all questions from the AI. viva: the round that is running. pick: what the next round should be. better: the list of improvements.
-  let setup = { mode: 'mixed', level: '1', count: 20, ready: false, way: { viva: 1, improve: 1 } }, tab = 'viva', better = null, again = false, bank = null, viva = null, pick = { kind: 'all', count: 10 }, aloud = false, box = null, error = '', seen = 0;
+  let setup = { mode: 'mixed', topic: '', level: '1', count: 20, ready: false, way: { viva: 1, improve: 1 } }, tab = 'viva', better = null, again = false, bank = null, viva = null, pick = { count: 10 }, aloud = false, box = null, error = '', seen = 0;
+  const start0 = setup;
   try { ({ setup = setup, bank = null, viva = null, pick = pick, aloud = false, tab = 'viva' } = JSON.parse(sessionStorage.getItem(KEY)) || {}); } catch {}
+  setup = { ...start0, ...setup };
   const save = () => { try { sessionStorage.setItem(KEY, JSON.stringify({ setup, bank, viva, pick, aloud, tab })); } catch {} };
   try { better = JSON.parse(localStorage.getItem(LIST)); if (!Array.isArray(better?.items)) better = null; } catch {}
   const saveList = () => { try { if (better) localStorage.setItem(LIST, JSON.stringify(better)); else localStorage.removeItem(LIST); } catch {} };
@@ -26,7 +28,6 @@ window.practiseViva = options => {
       "question": "one question, as an examiner would say it",
       "topic": "one or two words, for example: overfitting",
       "difficulty": "easy",
-      "weak_spot": false,
       "points": [
         {
           "idea": "one thing that a good answer must contain, in one short sentence",
@@ -55,9 +56,8 @@ The review:
 
 The questions:
 - Ask about what is really there. Name my own columns, models, numbers and settings, for example "You set max_depth to 6. Why?"
-- Cover different parts: ${about.areas}. Leave out what I didn't do.
-- Start with one question about the whole project.
-- About a third of the questions attack something weak in my work, such as "Why is it that ...?" or "Here you say ..., but there ... Which one is right?" Look for ${about.weak}. Also look for text that says something else than the code or the numbers. Set "weak_spot" to true for these questions. Only real problems.
+${setup.topic ? `- ALL questions are about one topic: ${setup.topic} (${about.topics[setup.topic]}). Start with an overview of it, and then go deeper. If my work has little about it, ask what I should have done there, and why.` : `- Cover different parts: ${about.areas}. Leave out what I didn't do.\n- Start with one question about the whole project.`}
+- Also ask about choices without a reason, and about contradictions between the text and the code, if there are any.
 - Each question has 2 to 4 "points". Only ask for a point if the question really asks for it.
 - "words" decides if my answer counts, so be generous. Write 8 to 15 words or short phrases, in lower case. My answer counts if it contains ONE of them. Think of a nervous student who answers in five words: simple words, technical words, short forms, other names for the same thing, and the names from my notebook, for example "price tier", "tiers", "four classes", "categories". Leave out words that also fit a wrong answer.
 - "if_missing" can't be answered with yes or no. "if_missing_words" has 5 to 10 words that a right reply to it contains.
@@ -151,7 +151,7 @@ ${transcript()}`;
     const points = (Array.isArray(raw?.points) ? raw.points : []).map(p => ({ idea: line(p?.idea, 300), words: list(p?.words), ask: line(p?.if_missing, 400), askWords: list(p?.if_missing_words) })).filter(p => p.idea && p.words.length).slice(0, 5);
     if (!question || !points.length) return null;
     const difficulty = LEVELS.includes(level) ? LEVELS.indexOf(level) + 1 : Math.min(3, Math.max(1, Math.round(+level) || 2));
-    return { question, topic: line(raw.topic, 60), difficulty, weak: raw.weak_spot === true || raw.weak_spot === 'true', points, harder: line(raw.harder, 500), harderAnswer: line(raw.harder_answer), answer: line(raw.answer, 1500) };
+    return { question, topic: line(raw.topic, 60), difficulty, points, harder: line(raw.harder, 500), harderAnswer: line(raw.harder_answer), answer: line(raw.answer, 1500) };
   }
   function sourceOf(text) {
     let source = String(text).replace(/^\uFEFF/, '');
@@ -246,9 +246,8 @@ ${transcript()}`;
   const now = () => viva.list[viva.at], missing = q => q.points.map((_, i) => i).filter(i => (q.got[i] || 0) < HELPED);
   const say = (who, text) => { now().log.push([who, text]); if (who === 'examiner') speak(text); };
   const fresh = q => ({ ...q, log: [], got: {}, said: [], asked: [], pressed: false, step: 'new', mark: null });
-  const pool = kind => bank.list.filter(q => kind !== 'weak' || q.weak);
   // New questions first, then the ones that went worst.
-  const choose = () => pool(pick.kind).map((q, i) => [q.best ?? -1, i, q]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).slice(0, pick.count).map(x => x[2]);
+  const choose = () => bank.list.map((q, i) => [q.best ?? -1, i, q]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).slice(0, pick.count).map(x => x[2]);
   function start(questions) {
     viva = { list: questions.map(fresh), at: 0, order: [], over: false };
     ask(viva.list.findIndex(q => q.difficulty === Math.min(...viva.list.map(x => x.difficulty))));
@@ -300,10 +299,10 @@ ${transcript()}`;
   /* ---------- the pages ---------- */
   const tick = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>', half = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg>';
   const plural = n => `${n} question${n === 1 ? '' : 's'}`;
-  const choice = (name, all, value, columns = `repeat(${all.length},1fr)`) => `<div class="plan-hours" style="grid-template-columns:${columns}">${all.map(([v, label, off]) => `<label><input type="radio" name="${name}" value="${v}" ${String(v) === String(value) ? 'checked' : ''} ${off ? 'disabled' : ''}><span>${label}</span></label>`).join('')}</div>`;
+  const choice = (name, all, value) => `<div class="plan-hours" style="grid-template-columns:repeat(${all.length},1fr)">${all.map(([v, label, off]) => `<label><input type="radio" name="${name}" value="${v}" ${String(v) === String(value) ? 'checked' : ''} ${off ? 'disabled' : ''}><span>${label}</span></label>`).join('')}</div>`;
   // About two minutes for each question, with the follow-ups.
   const slider = (name, value, min, max, step, label) => `<label class="viva-count"><span>${label}<em>about <i>${value * 2}</i> min</em><output>${value}</output></span><input type="range" name="${name}" min="${min}" max="${max}" step="${step}" value="${value}" style="--p:${max > min ? (value - min) / (max - min) * 100 : 100}%" ${min === max ? 'disabled' : ''}></label>`;
-  const tags = q => `<span class="tag viva-${LEVELS[q.difficulty - 1]}">${MODES[LEVELS[q.difficulty - 1]].name}</span>${q.weak ? '<span class="tag viva-spot">Weak spot</span>' : ''}`;
+  const tags = q => `<span class="tag viva-${LEVELS[q.difficulty - 1]}">${MODES[LEVELS[q.difficulty - 1]].name}</span>`;
   const ring = (value, small, about) => `<div class="plan-ring viva-ring ${value >= 80 ? 'strong' : value >= 40 ? 'partly' : 'weak'}"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle cx="60" cy="60" r="52" pathLength="100" stroke-dasharray="${value} 100" ${value ? '' : 'hidden'}/></svg><p>${about ? '<i>about</i>' : ''}<b>${value}%</b>${small ? `<span>${small}</span>` : ''}</p></div>`;
 
   // The examiner of the home page. The face shows how strict the viva is.
@@ -313,8 +312,8 @@ ${transcript()}`;
   const chooseHtml = () => `<form class="plan-page viva-choose"><aside class="plan-side viva-card">${examiner(setup.mode)}<p class="viva-quote">${MODES[setup.mode].quote}</p></aside>
       <section class="viva-main"><h3>How hard should your viva be?</h3>
       <div class="viva-modes">${Object.entries(MODES).map(([key, m]) => `<label class="${key}"><input type="radio" name="mode" value="${key}" ${key === setup.mode ? 'checked' : ''}><span><strong>${m.name}</strong><small>${m.text}</small></span></label>`).join('')}</div>
-      <div class="viva-pair"><div><h3>Level</h3>${choice('level', [['1', 'Level 1'], ['2', 'Level 2'], ['both', 'Both']], setup.level)}</div>
-      <div>${slider('count', setup.count, 5, 40, 5, 'Questions')}</div></div>
+      <div class="viva-pair"><div class="viva-topic"><h3>Topic</h3><select name="topic" aria-label="Topic">${[['', 'The whole project'], ...Object.keys(about.topics).map(name => [name, name])].map(([v, name]) => `<option value="${esc(v)}" ${v === setup.topic ? 'selected' : ''}>${esc(name)}</option>`).join('')}</select></div><div><h3>Level</h3>${choice('level', [['1', 'Level 1'], ['2', 'Level 2'], ['both', 'Both']], setup.level)}</div>
+      <div class="viva-wide">${slider('count', setup.count, 5, 40, 5, 'Questions')}</div></div>
       <div class="plan-row"><button class="btn-primary">Continue</button><button type="button" class="ready-clear" data-viva="example">Try it with an example</button></div></section></form>`;
 
   // The way from the notebook to the answer of the AI. Both tools use it.
@@ -328,7 +327,7 @@ ${transcript()}`;
     const at = setup.way[tab], way = WAY[tab], step = (n, icon, title, body) => `<li class="${at > n ? 'past' : at === n ? 'now' : ''}"><span class="viva-sign">${at > n ? tick : sign(icon)}</span><div><h3>${title}</h3>${body}</div></li>`;
     const chosen = `${MODES[setup.mode].name}, ${setup.level === 'both' ? 'both levels' : `Level ${setup.level}`}, ${plural(setup.count)}`;
     return `<form class="plan-page viva-setup"><aside class="plan-side viva-card">${examiner(tab === 'viva' ? setup.mode : 'mixed')}<p class="viva-quote">${way.quote}</p>
-        ${tab === 'viva' ? `<div class="viva-chosen"><span>${chosen}</span><button type="button" data-viva="choose">Change</button></div>` : better ? '<button type="button" class="ready-clear" data-viva="keep">Back to my list</button>' : ''}</aside>
+        ${tab === 'viva' ? `<div class="viva-chosen"><span>${setup.topic ? `<strong>${esc(setup.topic)}</strong>` : ''}${chosen}</span><button type="button" data-viva="choose">Change</button></div>` : better ? '<button type="button" class="ready-clear" data-viva="keep">Back to my list</button>' : ''}</aside>
       <section class="viva-main"><ol class="viva-way">
       ${step(1, 'copy', 'Copy the prompt', `<p>It tells your AI exactly what to do.</p><div class="plan-row"><button type="button" class="${at === 1 ? 'btn-primary' : 'btn-outline'}" data-viva="copy">${at > 1 ? 'Copy again' : 'Copy the prompt'}</button><details><summary>Read it</summary><pre>${esc(way.prompt())}</pre></details></div>`)}
       ${step(2, 'send', 'Give it to your AI, with your notebook', `<p>${way.send}</p><div class="viva-open">${[['ChatGPT', 'https://chatgpt.com/'], ['Gemini', 'https://gemini.google.com/'], ['Claude', 'https://claude.ai/new']].map(([name, url]) => `<a href="${url}" target="_blank" rel="noopener noreferrer" data-open>${name}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 16 17 7M9 7h8v8"/></svg></a>`).join('')}</div><p class="viva-note">Only the AI gets your notebook, never this website. Remove your name and roll number first.</p>`)}
@@ -337,15 +336,13 @@ ${transcript()}`;
   }
 
   function bankHtml() {
-    if (!pool(pick.kind).length) pick.kind = 'all';
-    const max = pool(pick.kind).length, asked = bank.list.filter(q => q.best !== undefined), weak = pool('weak').length;
+    const max = bank.list.length, asked = bank.list.filter(q => q.best !== undefined);
     pick.count = Math.min(max, Math.max(1, pick.count));
     return `<form class="plan-page viva-bank"><aside class="plan-side viva-card">${examiner(bank.mode)}
         <h3>${asked.length ? 'Ready for another round?' : `${plural(bank.list.length)} ${bank.list.length === 1 ? 'is' : 'are'} ready`}</h3>
         ${asked.length ? `<p>You have answered ${asked.length} of ${bank.list.length}, ${Math.round(asked.reduce((n, q) => n + q.best, 0) / asked.length)}% right on average. New ones come first.</p>` : `<p>${MODES[bank.mode].quote}</p>`}
-        ${weak ? choice('kind', [['all', 'All'], ['weak', `Weak spots (${weak})`]], pick.kind, '2fr 4fr') : ''}
         ${slider('count', pick.count, 1, max, 1, 'Questions')}
-        <button class="btn-primary">Start the viva</button><button type="button" class="ready-clear" data-viva="new">Change difficulty or notebook</button></aside>
+        <button class="btn-primary">Start the viva</button><button type="button" class="ready-clear" data-viva="new">New questions</button></aside>
       <section class="viva-main"><h3>What you will be asked about</h3>
         <div class="viva-topics">${topics().map(([name, all]) => { const known = all.filter(q => q.best !== undefined), score = known.length ? Math.round(known.reduce((n, q) => n + q.best, 0) / known.length) : null; return `<div><strong>${esc(name)}</strong><small>${plural(all.length)}</small>${score === null ? '' : `<span class="viva-percent ${score >= 80 ? 'strong' : score >= 40 ? 'partly' : 'weak'}">${score}%</span>`}<span class="ready-bar"><i class="${score === null ? '' : score >= 80 ? 'strong' : score >= 40 ? 'partly' : 'weak'}" style="width:${score ?? 0}%"></i></span></div>`; }).join('')}</div></section></form>`;
   }
@@ -419,7 +416,7 @@ ${transcript()}`;
       const found = new Set(questions.map(q => q.difficulty));
       bank = { list: questions, mode: found.size === 1 ? LEVELS[questions[0].difficulty - 1] : 'mixed' };
       viva = null;
-      pick = { kind: 'all', count: Math.min(10, questions.length) };
+      pick = { count: Math.min(10, questions.length) };
       if (left) toast(`${plural(questions.length)} ${questions.length === 1 ? 'is' : 'are'} ready. ${left} ${left === 1 ? 'was' : 'were'} not complete and ${left === 1 ? 'is' : 'are'} left out.`);
       top('.viva-bank .btn-primary');
     } catch (e) { error = e.message; redraw('[name=text]'); box.querySelector('[name=text]').value = text; error = ''; }
@@ -439,8 +436,9 @@ ${transcript()}`;
     const first = box.querySelector('.viva-choose'), form = box.querySelector('.viva-setup'), own = box.querySelector('.viva-bank'), answer = box.querySelector('.viva-answer');
     box.querySelectorAll('[type=range]').forEach(r => { r.addEventListener('input', () => { const label = r.closest('label'); label.querySelector('output').textContent = r.value; label.querySelector('i').textContent = r.value * 2; r.style.setProperty('--p', `${(r.value - r.min) / (r.max - r.min) * 100}%`); }); });
     if (first) {
+      window.styleMenu?.(first.topic);
       first.onchange = e => {
-        Object.assign(setup, { mode: first.mode.value, level: first.level.value, count: +first.count.value });
+        Object.assign(setup, { mode: first.mode.value, topic: first.topic.value, level: first.level.value, count: +first.count.value });
         setup.way.viva = 1;
         save();
         if (e.target.name !== 'mode') return;
@@ -461,8 +459,7 @@ ${transcript()}`;
     }
     if (own) {
       own.onchange = e => {
-        if (e.target.name === 'kind') { pick.kind = e.target.value; pick.count = Math.min(pool(pick.kind).length, Math.max(pick.count, 10)); redraw(`[name=kind][value=${pick.kind}]`); }
-        else if (e.target.name === 'count') { pick.count = +e.target.value; save(); }
+        if (e.target.name === 'count') { pick.count = +e.target.value; save(); }
       };
       own.onsubmit = e => { e.preventDefault(); pick.count = +own.count.value; start(choose()); top('.viva-answer textarea'); };
     }

@@ -4,7 +4,10 @@
 const svg = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
 const menus = [];
 let opened = null;
-document.querySelectorAll('.filter-right select').forEach((select, n) => {
+let count = 0;
+function styleMenu(select) {
+  if (select.closest('.menu')) return;
+  const n = count++;
   const box = document.createElement('div'), button = document.createElement('button');
   const name = select.getAttribute('aria-label');
   box.className = 'menu';
@@ -56,7 +59,7 @@ document.querySelectorAll('.filter-right select').forEach((select, n) => {
     if (!option) return;
     close();
     button.focus();
-    if (select.value !== option.value) { select.value = option.value; select.dispatchEvent(new Event('change')); }
+    if (select.value !== option.value) { select.value = option.value; select.dispatchEvent(new Event('change', { bubbles: true })); }
     sync();
   }
   function open() {
@@ -102,9 +105,11 @@ document.querySelectorAll('.filter-right select').forEach((select, n) => {
     else if (e.key === 'Escape') { close(); button.focus(); }
     else if (e.key === 'Tab') close();
   };
-  menus.push(sync);
+  if (select.closest('.filter-right')) menus.push(sync);
   sync();
-});
+}
+window.styleMenu = styleMenu;
+document.querySelectorAll('.filter-right select,.viva-topic select').forEach(styleMenu);
 document.addEventListener('pointerdown', e => { if (opened && !e.target.closest('.menu.open')) opened(); });
 // On a phone, the three menus are behind one button, so that the questions start higher up.
 const bar = document.querySelector('.filterbar'), toggle = document.createElement('button');
