@@ -39,9 +39,6 @@ For a new question, use a free number and add an entry to `questions.json` too. 
 - Keep answers general, so that they fit any student's project.
 - Never add anything about examiners, question sheets, names, roll numbers, phone numbers or copied chat messages.
 
-## Dates, mails and rules
-
-These change every term. Edit `<project>/info.js`, check every link against the official documents and update the date in `note`.
 
 ## License
 

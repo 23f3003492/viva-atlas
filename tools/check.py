@@ -68,7 +68,7 @@ def check_scripts():
     if not node:
         print("Node.js not found, so the scripts were not checked")
         return
-    for file in [*(ROOT / "assets/js").glob("*.js"), *(ROOT / f / n for f in PROJECTS.values() for n in ("data.js", "advice.js", "info.js")), *ROOT.glob("*/viva.js")]:
+    for file in [*(ROOT / "assets/js").glob("*.js"), *(ROOT / f / n for f in PROJECTS.values() for n in ("data.js", "advice.js")), *ROOT.glob("*/viva.js")]:
         run = subprocess.run([node, "--check", str(file)], capture_output=True, text=True, encoding="utf8", errors="replace")
         if run.returncode:
             problems.append(f"{file.relative_to(ROOT).as_posix()}: {run.stderr.strip()}")

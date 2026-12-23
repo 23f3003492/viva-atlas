@@ -33,7 +33,7 @@ window.VIVA_ADVICE = {
       ['Your own models', 'A special model brings many questions. Know the parent architecture.'],
       ['Code', 'A loss function, a small network or a training loop. Sometimes a surprise, such as "aaabb" to "a3b2".'],
       ['Beyond the project', 'LLMs, RAG, deployment and basic machine learning.'],
-    ], links: [['Explain your project', 'c24'], ['Live coding: models', 'c28'], ['Dates, mails and rules', 'info']] },
+    ], links: [['Explain your project', 'c24'], ['Live coding: models', 'c28']] },
     { title: 'Know these best', type: 'list', items: [
       ['Your report', 'Explain every picture, table and technical word in it.'],
       ['Optimizers', 'Which one you used, why, and how AdamW differs from Adam.'],

@@ -1,7 +1,7 @@
-/* Draws "Before the viva", "Seniors' advice" (advice.js) and "Dates, mails and rules" (info.js) for any project. */
+/* Draws "Before the viva" and "Seniors' advice" (advice.js) for any project. */
 window.renderAdvice = (box, subject, view) => {
   'use strict';
-  const data = view === 'info' ? window.VIVA_INFO : window.VIVA_ADVICE;
+  const data = window.VIVA_ADVICE;
   const text = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]).replace(/`([^`]+)`/g, '<code>$1</code>');
   const links = s => s.links ? `<div class="tip-links">${s.links.map(([name, chapter]) => `<button type="button" data-view="${chapter}">${text(name)} →</button>`).join('')}</div>` : '';
   if (view === 'checklist') return checklist();
@@ -12,8 +12,6 @@ window.renderAdvice = (box, subject, view) => {
     avoid: items => `<ul class="tip-list tip-avoid">${list(items)}</ul>`,
     chips: items => `<ul class="tip-chips">${items.map(i => `<li>${text(i)}</li>`).join('')}</ul>`,
     table: items => `<dl class="tip-table">${items.map(([a, b]) => `<div><dt>${text(a)}</dt><dd>${text(b)}</dd></div>`).join('')}</dl>`,
-    mails: items => `<dl class="tip-table tip-mails">${items.map(([a, b]) => `<div><dt><a href="mailto:${text(a)}">${text(a)}</a></dt><dd>${text(b)}</dd></div>`).join('')}</dl>`,
-    docs: items => `<ul class="tip-docs">${items.map(([a, b, url]) => `<li><a href="${text(url)}" target="_blank" rel="noopener noreferrer"><strong>${text(a)}</strong><span>${text(b)}</span></a></li>`).join('')}</ul>`,
     compare: items => items.map(([q, a, b, so]) => `<div class="tip-compare"><h4>${text(q)}</h4><div><p>${text(a)}</p><p>${text(b)}</p></div><strong>${text(so)}</strong></div>`).join(''),
   };
   box.onchange = null;

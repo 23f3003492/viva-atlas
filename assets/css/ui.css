@@ -96,13 +96,6 @@ html[data-theme=dark] .next-random{color:#0b1220}
 .tip-table>div:first-child{border:0;padding-top:0}
 .tip-table dt{font-weight:700;color:var(--strong)}
 .tip-table dd{color:var(--secondary)}
-.tip-mails>div{grid-template-columns:minmax(0,310px) minmax(0,1fr)}
-.tip-mails a{color:var(--accent);overflow-wrap:anywhere}
-.advice .tip-docs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.tip-docs a{display:block;height:100%;padding:13px 16px;border:1px solid var(--line);border-radius:11px;background:var(--paper);text-decoration:none}
-.tip-docs a:hover{border-color:var(--accent)}
-.tip-docs strong{display:block;color:var(--accent)}
-.tip-docs span{display:block;color:var(--secondary);font-size:14px}
 .tip-compare+.tip-compare{margin-top:28px}
 .tip-compare h4{font-size:15px;color:var(--strong)}
 .tip-compare>div{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:10px 0 12px}
@@ -111,7 +104,7 @@ html[data-theme=dark] .next-random{color:#0b1220}
 .tip-links button{border:0;background:none;padding:6px 0;color:var(--accent);font-size:14px;font-weight:700}
 .tip-links button:hover{text-decoration:underline}
 @media(max-width:1000px){.tip-section{grid-template-columns:1fr;gap:16px;padding:28px 0}}
-@media(max-width:650px){.advice .tip-docs{grid-template-columns:1fr}.tip-lead{padding:22px 20px}.tip-lead h3{font-size:20px}.tip-table>div,.tip-compare>div{grid-template-columns:1fr;gap:4px}.tip-compare>div{gap:9px}}
+@media(max-width:650px){.tip-lead{padding:22px 20px}.tip-lead h3{font-size:20px}.tip-table>div,.tip-compare>div{grid-template-columns:1fr;gap:4px}.tip-compare>div{gap:9px}}
 
 /* Start page of a project */
 .dash{padding:6px 0 40px}

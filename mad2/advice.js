@@ -36,7 +36,7 @@ window.VIVA_ADVICE = {
       ['Level 2', 'Mostly 25 to 60 minutes. Your files are opened one by one, and you often change the running app.'],
       ['The coding task', 'Usually a route with one filter, and then the Vue part that shows the result. Often in an empty Notepad.'],
       ['Background jobs', 'You start a reminder, a report and an export live, and explain who does what.'],
-    ], links: [['Queries', 'c24'], ['Vue tasks', 'c22'], ['Dates, mails and rules', 'info']] },
+    ], links: [['Queries', 'c24'], ['Vue tasks', 'c22']] },
     { title: 'Know these best', type: 'list', items: [
       ['Celery: what it is and how a job runs', 'Often with "show me where it is configured".'],
       ['A route that lists records with one condition', 'Only the easy ones, the full ones, the blocked users. Then the Vue part that shows them.'],

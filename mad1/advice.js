@@ -34,7 +34,7 @@ window.VIVA_ADVICE = {
       ['Level 1', 'Mostly 25 to 60 minutes. Basic theory, then one or two small tasks, often in an empty Notepad.'],
       ['Level 2', 'Mostly 35 to 65 minutes. More of your own code, and changes in the running project.'],
       ['The models file', 'Many examiners open it. Know every column, `nullable`, `cascade`, `lazy` and each relationship.'],
-    ], links: [['SQLAlchemy', 'c13'], ['Relationships', 'c14'], ['Dates, mails and rules', 'info']] },
+    ], links: [['SQLAlchemy', 'c13'], ['Relationships', 'c14']] },
     { title: 'Know these best', type: 'list', items: [
       ['Your models and tables', 'Every column, every key, and why it is there.'],
       ['Authentication and authorization', 'Be ready to show both in your code.'],

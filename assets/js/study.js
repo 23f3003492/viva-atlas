@@ -141,7 +141,6 @@ const VIEWS = {
   bookmarks: { title: 'Bookmarks', keep: q => saved.bookmarks[q.id] },
   checklist: { title: 'Before the viva', page: true },
   seniors: { title: 'Seniors\u2019 advice', page: true },
-  info: { title: 'Dates, mails and rules', page: true },
 };
 const cardsOf = key => questions.filter(q => q.cat === key);
 const isLesson = id => typeof id === 'string';

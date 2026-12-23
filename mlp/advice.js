@@ -36,7 +36,7 @@ window.VIVA_ADVICE = {
       ['Code at Level 1', 'Nearly always: load data, split it, select number columns, scale one column, or build a small DataFrame.'],
       ['Code at Level 2', 'Rare. When it comes, it is often a small table in the chat to clean and train on.'],
       ['A good explanation', 'If you give the reason for each step, fewer questions are left.'],
-    ], links: [['Explain your notebook', 'c29'], ['Pandas', 'c30'], ['Dates, mails and rules', 'info']] },
+    ], links: [['Explain your notebook', 'c29'], ['Pandas', 'c30']] },
     { title: 'Know these best', type: 'list', items: [
       ['Your tuning', 'Which parameters, which values, why these, and what it brought.'],
       ['Your EDA and its insights', '"What did you learn from this plot, and where did you use it?"'],
