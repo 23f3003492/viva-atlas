@@ -15,6 +15,9 @@
 /* Sidebar: chapters first, personal tools below */
 .side-divider{height:1px;background:var(--line);margin:18px 24px;flex:none}
 .brand{padding-bottom:22px}
+.brand-link{display:flex;align-items:center;gap:inherit;color:inherit;text-decoration:none;border-radius:10px}
+.brand-link:hover strong{color:var(--accent)}
+.sidebar .brand-link:focus-visible{outline-offset:5px}
 .sidebar .switch-subject{display:block;margin:0 24px 18px;color:var(--secondary);font-weight:700;text-decoration:none}
 .extra-nav{margin:0;padding:0 12px;gap:0}
 .extra-nav-link{gap:15px;padding:9px 12px;font-size:14px;min-height:44px;text-decoration:none!important;color:var(--secondary)}

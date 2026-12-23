@@ -4,6 +4,7 @@ What changed, in simple words. The newest change is at the top. Add a line here 
 
 ## 23 December 2026
 
+- The logo in every project now leads to the home page.
 - **GenAI has "Practise viva" and "Improve notebook" too,** with its own topics, such as attention, fine-tuning and the training loop. Your AI also reads your report and compares it with the notebook.
 - Removed the page "Dates, mails and rules" from all projects. It would have been out of date every term, and the official documents have the right ones.
 - The page before the viva no longer asks for the number of questions again. It starts the viva, or continues with the questions that are left.
