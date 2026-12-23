@@ -4,6 +4,7 @@ What changed, in simple words. The newest change is at the top. Add a line here 
 
 ## 23 December 2026
 
+- The page before the viva no longer asks for the number of questions again. It starts the viva, or continues with the questions that are left.
 - **The viva can be about one topic,** such as feature engineering or model building. The confusing "Weak spots" switch is gone.
 - **"Improve notebook" is now a tool of its own,** next to the viva. Your AI looks for mistakes and weak spots, and you get a list to tick off, with the fix, the code and what an examiner may ask. The way from your notebook to the questions is clearer, too.
 - **Practise viva has a new look and an examiner.** You choose easy, medium, hard or mixed at the start, and your AI writes the questions for it. The examiner gets stricter with the difficulty and sits opposite you during the viva.

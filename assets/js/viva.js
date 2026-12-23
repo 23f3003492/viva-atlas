@@ -4,12 +4,12 @@
 window.practiseViva = options => {
   'use strict';
   const { meta, esc, find, toast, copy } = options, about = window.VIVA_PRACTICE, KEY = `viva-atlas-${meta.subject}-practice-4`, LIST = `viva-atlas-${meta.subject}-improve`;
-  // bank: all questions from the AI. viva: the round that is running. pick: what the next round should be. better: the list of improvements.
-  let setup = { mode: 'mixed', topic: '', level: '1', count: 20, ready: false, way: { viva: 1, improve: 1 } }, tab = 'viva', better = null, again = false, bank = null, viva = null, pick = { count: 10 }, aloud = false, box = null, error = '', seen = 0;
+  // bank: all questions from the AI. viva: the round that is running. better: the list of improvements.
+  let setup = { mode: 'mixed', topic: '', level: '1', count: 20, ready: false, way: { viva: 1, improve: 1 } }, tab = 'viva', better = null, again = false, bank = null, viva = null, aloud = false, box = null, error = '', seen = 0;
   const start0 = setup;
-  try { ({ setup = setup, bank = null, viva = null, pick = pick, aloud = false, tab = 'viva' } = JSON.parse(sessionStorage.getItem(KEY)) || {}); } catch {}
+  try { ({ setup = setup, bank = null, viva = null, aloud = false, tab = 'viva' } = JSON.parse(sessionStorage.getItem(KEY)) || {}); } catch {}
   setup = { ...start0, ...setup };
-  const save = () => { try { sessionStorage.setItem(KEY, JSON.stringify({ setup, bank, viva, pick, aloud, tab })); } catch {} };
+  const save = () => { try { sessionStorage.setItem(KEY, JSON.stringify({ setup, bank, viva, aloud, tab })); } catch {} };
   try { better = JSON.parse(localStorage.getItem(LIST)); if (!Array.isArray(better?.items)) better = null; } catch {}
   const saveList = () => { try { if (better) localStorage.setItem(LIST, JSON.stringify(better)); else localStorage.removeItem(LIST); } catch {} };
 
@@ -246,8 +246,9 @@ ${transcript()}`;
   const now = () => viva.list[viva.at], missing = q => q.points.map((_, i) => i).filter(i => (q.got[i] || 0) < HELPED);
   const say = (who, text) => { now().log.push([who, text]); if (who === 'examiner') speak(text); };
   const fresh = q => ({ ...q, log: [], got: {}, said: [], asked: [], pressed: false, step: 'new', mark: null });
-  // New questions first, then the ones that went worst.
-  const choose = () => bank.list.map((q, i) => [q.best ?? -1, i, q]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).slice(0, pick.count).map(x => x[2]);
+  // A round has all questions that are still open. When all are answered, it starts again with all of them.
+  const unasked = () => bank.list.filter(q => q.best === undefined);
+  const round = () => { const open = unasked(); return open.length ? open : bank.list; };
   function start(questions) {
     viva = { list: questions.map(fresh), at: 0, order: [], over: false };
     ask(viva.list.findIndex(q => q.difficulty === Math.min(...viva.list.map(x => x.difficulty))));
@@ -336,17 +337,15 @@ ${transcript()}`;
   }
 
   function bankHtml() {
-    const max = bank.list.length, asked = bank.list.filter(q => q.best !== undefined);
-    pick.count = Math.min(max, Math.max(1, pick.count));
+    const all = bank.list.length, asked = bank.list.filter(q => q.best !== undefined), left = all - asked.length;
     return `<form class="plan-page viva-bank"><aside class="plan-side viva-card">${examiner(bank.mode)}
-        <h3>${asked.length ? 'Ready for another round?' : `${plural(bank.list.length)} ${bank.list.length === 1 ? 'is' : 'are'} ready`}</h3>
-        ${asked.length ? `<p>You have answered ${asked.length} of ${bank.list.length}, ${Math.round(asked.reduce((n, q) => n + q.best, 0) / asked.length)}% right on average. New ones come first.</p>` : `<p>${MODES[bank.mode].quote}</p>`}
-        ${slider('count', pick.count, 1, max, 1, 'Questions')}
-        <button class="btn-primary">Start the viva</button><button type="button" class="ready-clear" data-viva="new">New questions</button></aside>
+        <h3>${!asked.length ? `${plural(all)} ${all === 1 ? 'is' : 'are'} ready` : left ? `${plural(left)} left` : 'You have answered everything'}</h3>
+        ${asked.length ? `<p>${left ? `${asked.length} of ${all} answered, ` : ''}${Math.round(asked.reduce((n, q) => n + q.best, 0) / asked.length)}% right on average.</p>` : `<p>${MODES[bank.mode].quote}</p>`}
+        <button class="btn-primary">${!asked.length ? 'Start the viva' : left ? 'Continue the viva' : 'Start again'}</button><button type="button" class="ready-clear" data-viva="new">New questions</button></aside>
       <section class="viva-main"><h3>What you will be asked about</h3>
         <div class="viva-topics">${topics().map(([name, all]) => { const known = all.filter(q => q.best !== undefined), score = known.length ? Math.round(known.reduce((n, q) => n + q.best, 0) / known.length) : null; return `<div><strong>${esc(name)}</strong><small>${plural(all.length)}</small>${score === null ? '' : `<span class="viva-percent ${score >= 80 ? 'strong' : score >= 40 ? 'partly' : 'weak'}">${score}%</span>`}<span class="ready-bar"><i class="${score === null ? '' : score >= 80 ? 'strong' : score >= 40 ? 'partly' : 'weak'}" style="width:${score ?? 0}%"></i></span></div>`; }).join('')}</div></section></form>`;
   }
-  const topics = () => { const map = new Map(); bank.list.forEach(q => { const name = q.topic ? q.topic[0].toUpperCase() + q.topic.slice(1) : 'Your project'; map.set(name, [...map.get(name) || [], q]); }); return [...map]; };
+  const topics = () => { const map = new Map(); bank.list.forEach(q => { const name = q.topic ? (q.topic[0].toUpperCase() + q.topic.slice(1)).replace(/\b(eda|pca|knn|svm|f1|roc|auc|cv|csv|gpu|rmse|mae)\b/gi, w => w.toUpperCase()) : 'Your project'; map.set(name, [...map.get(name) || [], q]); }); return [...map]; };
 
   function listHtml() {
     const all = better.items, fixed = all.filter(x => x.fixed).length, value = Math.round(fixed / all.length * 100), open = all.findIndex(x => !x.fixed);
@@ -384,7 +383,7 @@ ${transcript()}`;
     const marked = asked.filter(q => q.mark).length, total = average(asked), again = asked.filter(q => result(q) !== 'strong').length;
     return `<div class="plan-page viva-end"><aside class="plan-side viva-card viva-score">${ring(total, `in ${plural(asked.length)}`, !marked)}
         <h3>${total >= 80 ? 'Very good' : total >= 60 ? 'Good, with some gaps' : total >= 40 ? 'You are getting there' : 'Keep practising'}</h3>
-        ${again ? `<button type="button" class="btn-primary" data-viva="again">Practise ${again === 1 ? 'the weak one' : `the ${again} weak ones`}</button>` : ''}<button type="button" class="${again ? 'btn-outline' : 'btn-primary'}" data-viva="bank">Another round</button></aside>
+        ${again ? `<button type="button" class="btn-primary" data-viva="again">Practise ${again === 1 ? 'the weak one' : `the ${again} weak ones`}</button>` : ''}<button type="button" class="${again ? 'btn-outline' : 'btn-primary'}" data-viva="more">${unasked().length ? `Continue: ${plural(unasked().length)} left` : 'Start again'}</button><button type="button" class="ready-clear" data-viva="bank">See all topics</button></aside>
       <section class="viva-main"><section class="viva-marks">${marked ? `<h3>Marked by your AI</h3>${viva.learn?.length ? `<p>Learn first: <strong>${viva.learn.map(esc).join(', ')}</strong></p>` : ''}`
         : `<h3>Get real marks from your AI</h3><p>This page only compares words, so its percentage is an estimate. Your AI understands what you meant. Copy your viva for it, and paste its marks here.</p>
           <div class="viva-paste"><button type="button" class="btn-outline" data-viva="judge">Copy my viva</button><textarea rows="1" spellcheck="false" aria-label="The marks from your AI" placeholder="Paste the marks"></textarea><button type="button" class="btn-outline" data-viva="marks">Show marks</button></div><p class="viva-error" role="alert">${esc(error)}</p>`}</section>
@@ -416,7 +415,6 @@ ${transcript()}`;
       const found = new Set(questions.map(q => q.difficulty));
       bank = { list: questions, mode: found.size === 1 ? LEVELS[questions[0].difficulty - 1] : 'mixed' };
       viva = null;
-      pick = { count: Math.min(10, questions.length) };
       if (left) toast(`${plural(questions.length)} ${questions.length === 1 ? 'is' : 'are'} ready. ${left} ${left === 1 ? 'was' : 'were'} not complete and ${left === 1 ? 'is' : 'are'} left out.`);
       top('.viva-bank .btn-primary');
     } catch (e) { error = e.message; redraw('[name=text]'); box.querySelector('[name=text]').value = text; error = ''; }
@@ -458,10 +456,7 @@ ${transcript()}`;
       form.querySelectorAll('[data-open]').forEach(a => { a.onclick = () => { setup.way[tab] = 3; setTimeout(redraw, 300); }; });
     }
     if (own) {
-      own.onchange = e => {
-        if (e.target.name === 'count') { pick.count = +e.target.value; save(); }
-      };
-      own.onsubmit = e => { e.preventDefault(); pick.count = +own.count.value; start(choose()); top('.viva-answer textarea'); };
+      own.onsubmit = e => { e.preventDefault(); start(round()); top('.viva-answer textarea'); };
     }
     if (answer) {
       const field = answer.answer, send = text => { reply(text); viva.draft = ''; if (now().step === 'done') remember(); redraw(now().step === 'done' ? '[data-viva=next]' : 'textarea'); };
@@ -495,6 +490,7 @@ ${transcript()}`;
       end: () => { finish(); top(); },
       next: () => { next(); top('.viva-answer textarea'); },
       bank: () => { viva = null; top(); },
+      more: () => { start(round()); top('.viva-answer textarea'); },
       new: () => { bank = viva = null; error = ''; Object.assign(setup, { ready: false }); setup.way.viva = 1; top(); },
       again: () => { start(viva.order.map(i => viva.list[i]).filter(q => result(q) !== 'strong')); top('.viva-answer textarea'); },
     };
