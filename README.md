@@ -49,13 +49,7 @@ An examiner asks you about **your own** notebook and digs into what you leave ou
 
 Your notebook never reaches this website. Your own AI reads it and writes the questions, and your browser asks them:
 
-```mermaid
-flowchart LR
-    A[Your notebook] --> B[Your AI<br>ChatGPT, Gemini, Claude]
-    P[Prompt from<br>Viva Atlas] --> B
-    B -->|questions as text| C[Viva Atlas<br>in your browser]
-    C --> D[Practice viva<br>and what to learn]
-```
+<img src="docs/images/way.svg" alt="Your notebook and the prompt go to your own AI. It writes questions, and Viva Atlas asks them in your browser." width="880">
 
 ## Improve
 
