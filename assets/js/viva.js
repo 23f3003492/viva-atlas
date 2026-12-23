@@ -1,12 +1,15 @@
-/* "Practise viva". The student's own AI writes the questions and a review from the notebook, and this page asks them.
-   Everything happens in the browser. It is only kept in this tab, so that a refresh does not lose it. */
+/* "Practise viva" has two separate tools. The viva: the student's own AI writes questions about the notebook, and this page asks them.
+   "Improve my notebook": the same AI looks for mistakes, and this page keeps them as a list to tick off.
+   Everything happens in the browser. The viva is only kept in this tab. The list stays in the browser, because repairing a notebook takes days. */
 window.practiseViva = options => {
   'use strict';
-  const { meta, esc, find, toast, copy } = options, about = window.VIVA_PRACTICE, KEY = `viva-atlas-${meta.subject}-practice-3`;
-  // bank: all questions and the review from the AI. viva: the round that is running. pick: what the next round should be.
-  let setup = { mode: 'mixed', level: '1', count: 20, text: '', ready: false, copied: false }, bank = null, viva = null, pick = { kind: 'all', count: 10 }, aloud = false, box = null, error = '', seen = 0;
-  try { ({ setup = setup, bank = null, viva = null, pick = pick, aloud = false } = JSON.parse(sessionStorage.getItem(KEY)) || {}); } catch {}
-  const save = () => { try { sessionStorage.setItem(KEY, JSON.stringify({ setup, bank, viva, pick, aloud })); } catch {} };
+  const { meta, esc, find, toast, copy } = options, about = window.VIVA_PRACTICE, KEY = `viva-atlas-${meta.subject}-practice-4`, LIST = `viva-atlas-${meta.subject}-improve`;
+  // bank: all questions from the AI. viva: the round that is running. pick: what the next round should be. better: the list of improvements.
+  let setup = { mode: 'mixed', level: '1', count: 20, ready: false, way: { viva: 1, improve: 1 } }, tab = 'viva', better = null, again = false, bank = null, viva = null, pick = { kind: 'all', count: 10 }, aloud = false, box = null, error = '', seen = 0;
+  try { ({ setup = setup, bank = null, viva = null, pick = pick, aloud = false, tab = 'viva' } = JSON.parse(sessionStorage.getItem(KEY)) || {}); } catch {}
+  const save = () => { try { sessionStorage.setItem(KEY, JSON.stringify({ setup, bank, viva, pick, aloud, tab })); } catch {} };
+  try { better = JSON.parse(localStorage.getItem(LIST)); if (!Array.isArray(better?.items)) better = null; } catch {}
+  const saveList = () => { try { if (better) localStorage.setItem(LIST, JSON.stringify(better)); else localStorage.removeItem(LIST); } catch {} };
 
   /* ---------- the difficulty ---------- */
   const MODES = {
@@ -18,15 +21,6 @@ window.practiseViva = options => {
 
   /* ---------- the prompts ---------- */
   const FORMAT = `{
-  "review": [
-    {
-      "problem": "one weakness, mistake or contradiction, in one short sentence",
-      "where": "the cell, section or line where it is",
-      "why": "why it matters, in one or two sentences",
-      "fix": "what I should change, as exactly as possible",
-      "serious": "high"
-    }
-  ],
   "questions": [
     {
       "question": "one question, as an examiner would say it",
@@ -49,7 +43,7 @@ window.practiseViva = options => {
 }`;
   const prompt = () => `You prepare me for the oral exam (viva) of my ${meta.subject} project. My ${about.work} is attached. If you can't see it, tell me and stop. Don't invent anything.
 
-Read all of it first. Then do two things: review my work, and write ${setup.count} questions that an examiner would ask about MY work.
+Read all of it first. Then write ${setup.count} questions that an examiner would ask about MY work.
 
 ${setup.level === 'both' ? `${about.levels[1]}\n${about.levels[2]}\nMix both levels.` : about.levels[setup.level]}
 ${MODES[setup.mode].ask}
@@ -63,7 +57,7 @@ The questions:
 - Ask about what is really there. Name my own columns, models, numbers and settings, for example "You set max_depth to 6. Why?"
 - Cover different parts: ${about.areas}. Leave out what I didn't do.
 - Start with one question about the whole project.
-- For every problem in the review, write at least one question in which the examiner asks about it, such as "Why is it that ...?" or "Here you say ..., but there ... Which one is right?" Set "weak_spot" to true for these.
+- About a third of the questions attack something weak in my work, such as "Why is it that ...?" or "Here you say ..., but there ... Which one is right?" Look for ${about.weak}. Also look for text that says something else than the code or the numbers. Set "weak_spot" to true for these questions. Only real problems.
 - Each question has 2 to 4 "points". Only ask for a point if the question really asks for it.
 - "words" decides if my answer counts, so be generous. Write 8 to 15 words or short phrases, in lower case. My answer counts if it contains ONE of them. Think of a nervous student who answers in five words: simple words, technical words, short forms, other names for the same thing, and the names from my notebook, for example "price tier", "tiers", "four classes", "categories". Leave out words that also fit a wrong answer.
 - "if_missing" can't be answered with yes or no. "if_missing_words" has 5 to 10 words that a right reply to it contains.
@@ -73,6 +67,35 @@ The questions:
 Answer with ONE JSON code block in exactly this format, and nothing else:
 
 ${FORMAT}`;
+  const checkPrompt = () => `You check my ${meta.subject} project like a strict but helpful examiner. My ${about.work} is attached. If you can't see it, tell me and stop. Don't invent anything.
+
+Read all of it first. Then tell me what I should improve before I hand it in or explain it.
+
+- Look for ${about.weak}.
+- Also look for contradictions, for example text that says something else than the code or the numbers.
+- 5 to 12 entries, the most serious first. "serious" is "high" (wrong, or it costs marks), "medium" (weak) or "low" (nicer). Only real problems that you can point at. If there are fewer, write fewer.
+- "fix" says exactly what to change. "code" shows the changed lines if that helps, at most 12 lines, otherwise it is empty.
+- "ask" is the question that an examiner would ask about this, and "say" is an honest, calm answer in one or two sentences, in case I can't change it any more.
+- "good" has 2 to 4 things that are really good and should stay.
+- Use simple English. Leave out names, roll numbers and other personal data.
+
+Answer with ONE JSON code block in exactly this format, and nothing else:
+
+{
+  "good": ["one thing that is done well"],
+  "review": [
+    {
+      "problem": "one weakness, mistake or contradiction, in one short sentence",
+      "serious": "high",
+      "where": "the cell, section or line where it is",
+      "why": "why it matters, in one or two sentences",
+      "fix": "what I should change, as exactly as possible",
+      "code": "the changed lines, or empty",
+      "ask": "the question of the examiner",
+      "say": "my honest answer"
+    }
+  ]
+}`;
   const transcript = () => viva.order.map((i, n) => `Question ${n + 1}\n${viva.list[i].log.map(([who, text]) => `${who === 'you' ? 'Me' : 'Examiner'}: ${text}`).join('\n')}\nA good answer would be: ${viva.list[i].answer}`).join('\n\n');
   const judge = () => `Here is my practice viva for my ${meta.subject} project. Mark it like a fair examiner. Judge what I meant, not single words: short but right is right, also with typing mistakes. If I said something wrong, tell me clearly.
 
@@ -135,20 +158,22 @@ ${transcript()}`;
     if (!/"\w+"\s*:/.test(source)) source = source.replace(/[\u201C\u201D\u201E]/g, '"');
     return tidy(source.slice(Math.max(0, source.search(/[{[]/))));
   }
+  const SERIOUS = ['high', 'medium', 'low'];
   function read(text) {
     const raw = String(text);
     if (!raw.trim()) throw Error('Paste the answer of your AI first.');
     if (/"cells"\s*:/.test(raw) && /"nbformat"/.test(raw)) throw Error('This is your notebook. Give it to your AI together with the prompt, and paste what the AI answers.');
-    if (raw.includes('You prepare me for the oral exam')) throw Error('This is the prompt. Give it to your AI, and paste what the AI answers.');
+    if (/You prepare me for the oral exam|You check my .{2,20} project like/.test(raw)) throw Error('This is the prompt. Give it to your AI, and paste what the AI answers.');
     const source = sourceOf(raw);
-    if (!/"question"\s*:/.test(source)) throw Error('There are no questions in this text. Copy the whole code block from your AI.');
+    if (!/"(question|problem)"\s*:/.test(source)) throw Error('This is not the answer that this page needs. Copy the whole code block from your AI.');
     const { found, broken } = pieces(source, 'question');
     const questions = found.map(clean).filter(Boolean).filter((q, i, all) => all.findIndex(x => x.question === q.question) === i).slice(0, 60);
-    if (!questions.length) throw Error('The questions are not in the right format. Ask your AI: "Answer again with only the JSON in the format from my prompt."');
-    const review = pieces(source, 'problem').found.map(r => ({ problem: line(r.problem, 300), where: line(r.where, 200), why: line(r.why, 600), fix: line(r.fix, 600), serious: ['high', 'medium', 'low'].includes(String(r.serious).toLowerCase()) ? String(r.serious).toLowerCase() : 'medium' }))
-      .filter((r, i, all) => r.problem && all.findIndex(x => x.problem === r.problem) === i).slice(0, 15);
-    const rank = { high: 0, medium: 1, low: 2 };
-    return { list: questions, review: review.sort((a, b) => rank[a.serious] - rank[b.serious]), left: broken + found.length - questions.length };
+    const items = pieces(source, 'problem').found.map(x => ({ problem: line(x.problem, 300), serious: SERIOUS.includes(String(x.serious).toLowerCase()) ? String(x.serious).toLowerCase() : 'medium', where: line(x.where, 300), why: line(x.why), fix: line(x.fix), code: line(x.code, 1500), ask: line(x.ask, 400), say: line(x.say, 600), fixed: false }))
+      .filter((x, i, all) => x.problem && all.findIndex(y => y.problem === x.problem) === i).slice(0, 25).sort((a, b) => SERIOUS.indexOf(a.serious) - SERIOUS.indexOf(b.serious));
+    if (!questions.length && !items.length) throw Error('This is not in the right format. Ask your AI: "Answer again with only the JSON in the format from my prompt."');
+    let good = [];
+    try { good = JSON.parse(source.match(/"good"\s*:\s*(\[[^\]]*\])/)[1]).map(g => line(g, 300)).filter(Boolean).slice(0, 6); } catch {}
+    return { list: questions, items, good, left: questions.length ? broken + found.length - questions.length : 0 };
   }
   function readMarks(text) {
     if (!String(text).trim()) throw Error('Paste the marks from your AI first.');
@@ -276,7 +301,8 @@ ${transcript()}`;
   const tick = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>', half = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg>';
   const plural = n => `${n} question${n === 1 ? '' : 's'}`;
   const choice = (name, all, value, columns = `repeat(${all.length},1fr)`) => `<div class="plan-hours" style="grid-template-columns:${columns}">${all.map(([v, label, off]) => `<label><input type="radio" name="${name}" value="${v}" ${String(v) === String(value) ? 'checked' : ''} ${off ? 'disabled' : ''}><span>${label}</span></label>`).join('')}</div>`;
-  const slider = (name, value, min, max, step, label) => `<label class="viva-count"><span>${label}<output>${value}</output></span><input type="range" name="${name}" min="${min}" max="${max}" step="${step}" value="${value}" ${min === max ? 'disabled' : ''}></label>`;
+  // About two minutes for each question, with the follow-ups.
+  const slider = (name, value, min, max, step, label) => `<label class="viva-count"><span>${label}<em>about <i>${value * 2}</i> min</em><output>${value}</output></span><input type="range" name="${name}" min="${min}" max="${max}" step="${step}" value="${value}" style="--p:${max > min ? (value - min) / (max - min) * 100 : 100}%" ${min === max ? 'disabled' : ''}></label>`;
   const tags = q => `<span class="tag viva-${LEVELS[q.difficulty - 1]}">${MODES[LEVELS[q.difficulty - 1]].name}</span>${q.weak ? '<span class="tag viva-spot">Weak spot</span>' : ''}`;
   const ring = (value, small, about) => `<div class="plan-ring viva-ring ${value >= 80 ? 'strong' : value >= 40 ? 'partly' : 'weak'}"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle cx="60" cy="60" r="52" pathLength="100" stroke-dasharray="${value} 100" ${value ? '' : 'hidden'}/></svg><p>${about ? '<i>about</i>' : ''}<b>${value}%</b>${small ? `<span>${small}</span>` : ''}</p></div>`;
 
@@ -288,20 +314,27 @@ ${transcript()}`;
       <section class="viva-main"><h3>How hard should your viva be?</h3>
       <div class="viva-modes">${Object.entries(MODES).map(([key, m]) => `<label class="${key}"><input type="radio" name="mode" value="${key}" ${key === setup.mode ? 'checked' : ''}><span><strong>${m.name}</strong><small>${m.text}</small></span></label>`).join('')}</div>
       <div class="viva-pair"><div><h3>Level</h3>${choice('level', [['1', 'Level 1'], ['2', 'Level 2'], ['both', 'Both']], setup.level)}</div>
-      <div><h3>Length</h3>${slider('count', setup.count, 5, 40, 5, 'Questions')}</div></div>
+      <div>${slider('count', setup.count, 5, 40, 5, 'Questions')}</div></div>
       <div class="plan-row"><button class="btn-primary">Continue</button><button type="button" class="ready-clear" data-viva="example">Try it with an example</button></div></section></form>`;
 
-  const setupHtml = () => `<button type="button" class="viva-back" data-viva="choose">\u2190 ${MODES[setup.mode].name}, ${setup.level === 'both' ? 'both levels' : `Level ${setup.level}`}, ${plural(setup.count)}</button>
-      <form class="plan-form viva-setup"><section class="${setup.copied ? 'past' : ''}"><h3>Give your notebook to your AI</h3>
-      <p>Send this prompt and your notebook together. The AI writes your questions and finds the weak spots.</p>
-      <button type="button" class="btn-primary viva-copy" data-viva="copy">${setup.copied ? `${tick} Copied. Copy again` : 'Copy the prompt'}</button>
-      <div class="viva-open"><span>Open</span>${[['ChatGPT', 'https://chatgpt.com/'], ['Gemini', 'https://gemini.google.com/'], ['Claude', 'https://claude.ai/new']].map(([name, url]) => `<a href="${url}" target="_blank" rel="noopener noreferrer">${name}</a>`).join('')}</div>
-      <details><summary>See the prompt</summary><pre>${esc(prompt())}</pre></details>
-      <p class="viva-note">This website never gets your notebook, but the AI does. Remove your name and roll number from it first.</p></section>
-      <section><h3>Paste its answer here</h3>
-      <textarea name="text" spellcheck="false" aria-label="The answer of your AI" placeholder="The whole code block, from { to }">${esc(setup.text)}</textarea>
-      <p class="viva-error" role="alert">${esc(error)}</p>
-      <div class="plan-row"><button class="btn-primary">Continue</button><label class="btn-outline viva-file">Choose a file<input type="file" accept=".json,.txt,.md,application/json,text/plain"></label></div></section></form>`;
+  // The way from the notebook to the answer of the AI. Both tools use it.
+  const WAY = {
+    viva: { quote: 'Show me your notebook first.', send: 'Send both together. The AI writes your questions.', prompt: () => prompt() },
+    improve: { quote: 'Let me look for what an examiner would attack.', send: 'Send both together. The AI looks for mistakes and weak spots.', prompt: () => checkPrompt() },
+  };
+  const SIGN = { copy: '<rect x="8.5" y="8.5" width="11.5" height="11.5" rx="2.5"/><path d="M15.5 8.5V6.5A2.5 2.5 0 0 0 13 4H6.5A2.5 2.5 0 0 0 4 6.5V13a2.5 2.5 0 0 0 2.5 2.5h2"/>', send: '<path d="M20.5 3.5 10 14M20.5 3.5 14 20.5l-4-6.5-6.5-4z"/>', paste: '<rect x="5" y="5" width="14" height="16" rx="2.5"/><path d="M9 5.5V4a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v1.5zM12 10v6m-3-2.8 3 3 3-3"/>' };
+  const sign = name => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SIGN[name]}</svg>`;
+  function wayHtml() {
+    const at = setup.way[tab], way = WAY[tab], step = (n, icon, title, body) => `<li class="${at > n ? 'past' : at === n ? 'now' : ''}"><span class="viva-sign">${at > n ? tick : sign(icon)}</span><div><h3>${title}</h3>${body}</div></li>`;
+    const chosen = `${MODES[setup.mode].name}, ${setup.level === 'both' ? 'both levels' : `Level ${setup.level}`}, ${plural(setup.count)}`;
+    return `<form class="plan-page viva-setup"><aside class="plan-side viva-card">${examiner(tab === 'viva' ? setup.mode : 'mixed')}<p class="viva-quote">${way.quote}</p>
+        ${tab === 'viva' ? `<div class="viva-chosen"><span>${chosen}</span><button type="button" data-viva="choose">Change</button></div>` : better ? '<button type="button" class="ready-clear" data-viva="keep">Back to my list</button>' : ''}</aside>
+      <section class="viva-main"><ol class="viva-way">
+      ${step(1, 'copy', 'Copy the prompt', `<p>It tells your AI exactly what to do.</p><div class="plan-row"><button type="button" class="${at === 1 ? 'btn-primary' : 'btn-outline'}" data-viva="copy">${at > 1 ? 'Copy again' : 'Copy the prompt'}</button><details><summary>Read it</summary><pre>${esc(way.prompt())}</pre></details></div>`)}
+      ${step(2, 'send', 'Give it to your AI, with your notebook', `<p>${way.send}</p><div class="viva-open">${[['ChatGPT', 'https://chatgpt.com/'], ['Gemini', 'https://gemini.google.com/'], ['Claude', 'https://claude.ai/new']].map(([name, url]) => `<a href="${url}" target="_blank" rel="noopener noreferrer" data-open>${name}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 16 17 7M9 7h8v8"/></svg></a>`).join('')}</div><p class="viva-note">Only the AI gets your notebook, never this website. Remove your name and roll number first.</p>`)}
+      ${step(3, 'paste', 'Bring its answer back', `<div class="viva-drop"><textarea name="text" rows="2" spellcheck="false" aria-label="The answer of your AI" placeholder="Paste it here, or drop the file"></textarea><button class="btn-primary viva-go">Continue</button><div class="viva-ways">${navigator.clipboard?.readText ? `<button type="button" class="${at === 3 ? 'btn-primary' : 'btn-outline'}" data-viva="paste">Paste</button>` : ''}<label class="btn-outline viva-file">Choose a file<input type="file" accept=".json,.txt,.md,application/json,text/plain"></label></div></div><p class="viva-error" role="alert">${esc(error)}</p>`)}
+      </ol>${tab === 'improve' && !better ? '<button type="button" class="ready-clear" data-viva="example">See an example</button>' : ''}</section></form>`;
+  }
 
   function bankHtml() {
     if (!pool(pick.kind).length) pick.kind = 'all';
@@ -313,11 +346,25 @@ ${transcript()}`;
         ${weak ? choice('kind', [['all', 'All'], ['weak', `Weak spots (${weak})`]], pick.kind, '2fr 4fr') : ''}
         ${slider('count', pick.count, 1, max, 1, 'Questions')}
         <button class="btn-primary">Start the viva</button><button type="button" class="ready-clear" data-viva="new">Change difficulty or notebook</button></aside>
-      <section class="viva-main"><h3>What to improve in your notebook</h3>
-      ${bank.review.length ? `<p>Your AI found ${bank.review.length === 1 ? 'one thing' : `${bank.review.length} things`}. Check each one before you change something, because an AI can be wrong.</p>
-        <div class="viva-review">${bank.review.map((r, i) => `<details class="${r.serious}" ${i ? '' : 'open'}><summary><span>${esc(r.problem)}</span><b class="viva-${{ high: 'hard', medium: 'medium', low: 'easy' }[r.serious]}">${{ high: 'Serious', medium: 'Medium', low: 'Small' }[r.serious]}</b></summary><dl>${[['Where', r.where], ['Why it matters', r.why], ['What to do', r.fix]].filter(x => x[1]).map(([a, b]) => `<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl></details>`).join('')}</div>`
-      : '<p>There is no review in this answer. Copy the prompt again and paste the new answer to get one.</p>'}</section></form>`;
+      <section class="viva-main"><h3>What you will be asked about</h3>
+        <div class="viva-topics">${topics().map(([name, all]) => { const known = all.filter(q => q.best !== undefined), score = known.length ? Math.round(known.reduce((n, q) => n + q.best, 0) / known.length) : null; return `<div><strong>${esc(name)}</strong><small>${plural(all.length)}</small>${score === null ? '' : `<span class="viva-percent ${score >= 80 ? 'strong' : score >= 40 ? 'partly' : 'weak'}">${score}%</span>`}<span class="ready-bar"><i class="${score === null ? '' : score >= 80 ? 'strong' : score >= 40 ? 'partly' : 'weak'}" style="width:${score ?? 0}%"></i></span></div>`; }).join('')}</div></section></form>`;
   }
+  const topics = () => { const map = new Map(); bank.list.forEach(q => { const name = q.topic ? q.topic[0].toUpperCase() + q.topic.slice(1) : 'Your project'; map.set(name, [...map.get(name) || [], q]); }); return [...map]; };
+
+  function listHtml() {
+    const all = better.items, fixed = all.filter(x => x.fixed).length, value = Math.round(fixed / all.length * 100), open = all.findIndex(x => !x.fixed);
+    const facts = SERIOUS.map((s, i) => [['Serious', 'hard'], ['Medium', 'medium'], ['Small', 'easy']][i].concat(all.filter(x => x.serious === s && !x.fixed).length)).filter(x => x[2]);
+    return `<div class="plan-page viva-list"><aside class="plan-side viva-card viva-score"><div class="plan-ring viva-ring strong"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52"/><circle cx="60" cy="60" r="52" pathLength="100" stroke-dasharray="${value} 100" ${value ? '' : 'hidden'}/></svg><p><b>${fixed}</b><span>of ${all.length} fixed</span></p></div>
+        <h3>${fixed === all.length ? 'All done. Check it once more?' : 'Your list'}</h3>${facts.length ? `<div class="viva-tags">${facts.map(([name, kind, n]) => `<span class="tag viva-${kind}">${n} ${name.toLowerCase()}</span>`).join('')}</div>` : ''}
+        <button type="button" class="${fixed === all.length ? 'btn-primary' : 'btn-outline'}" data-viva="recheck">Check the notebook again</button><button type="button" class="ready-clear" data-viva="forget">Delete this list</button></aside>
+      <section class="viva-main">${better.good.length ? `<section class="viva-good"><h4>Good already</h4><ul>${better.good.map(g => `<li>${tick}<span>${esc(g)}</span></li>`).join('')}</ul></section>` : ''}
+        <h3>What to improve</h3><p>Check each point before you change something, because an AI can be wrong. Tick it off when it is done.</p>
+        <div class="viva-review">${all.map((x, i) => `<div class="${x.serious} ${x.fixed ? 'fixed' : ''}"><button type="button" class="plan-tick" data-fixed="${i}" aria-pressed="${x.fixed}" aria-label="Done: ${esc(x.problem)}">${tick}</button><details ${i === open || opened.has(i) ? 'open' : ''} data-at="${i}"><summary><span>${esc(x.problem)}</span><b class="viva-${{ high: 'hard', medium: 'medium', low: 'easy' }[x.serious]}">${{ high: 'Serious', medium: 'Medium', low: 'Small' }[x.serious]}</b></summary><dl>${[['Where', x.where], ['Why it matters', x.why], ['What to do', x.fix, x.code], ['The examiner may ask', x.ask], ['You could say', x.say]].filter(y => y[1] || y[2]).map(([a, b, c]) => `<div><dt>${a}</dt><dd>${esc(b)}${c ? `<pre>${esc(c)}</pre>` : ''}</dd></div>`).join('')}</dl></details></div>`).join('')}</div></section></div>`;
+  }
+  const opened = new Set();
+
+  // Two tools, one page. During a viva, only the viva is there.
+  const tabsHtml = () => viva && !viva.over && tab === 'viva' ? '' : `<div class="viva-tabs" role="group" aria-label="What do you want to do?">${[['viva', 'Viva'], ['improve', 'Improve notebook']].map(([key, name]) => `<button type="button" data-tab="${key}" aria-pressed="${tab === key}">${name}</button>`).join('')}</div>`;
 
   function askHtml() {
     const q = now(), done = q.step === 'done', number = viva.order.length, score = percent(q), kind = result(q);
@@ -350,9 +397,10 @@ ${transcript()}`;
 
   function render(target) {
     box = target;
-    box.innerHTML = `<div class="plan viva">${!bank ? setup.ready ? setupHtml() : chooseHtml() : !viva ? bankHtml() : viva.over ? endHtml() : askHtml()}</div>`;
+    const page = tab === 'improve' ? better && !again ? listHtml : wayHtml : !bank ? setup.ready ? wayHtml : chooseHtml : !viva ? bankHtml : viva.over ? endHtml : askHtml;
+    box.innerHTML = `<div class="plan viva">${tabsHtml()}${page()}</div>`;
     bind();
-    if (!viva || viva.over || now().step === 'done') return;
+    if (tab !== 'viva' || !viva || viva.over || now().step === 'done') return;
     // The examiner moves the lips while a new question appears.
     const log = now().log, face = box.querySelector('.viva-face');
     if (log.length > seen && log.at(-1)[0] === 'examiner') { face.classList.add('talks'); setTimeout(() => face.classList.remove('talks'), Math.min(3200, 500 + log.at(-1)[1].split(' ').length * 130)); }
@@ -362,23 +410,38 @@ ${transcript()}`;
   const top = focus => { redraw(focus); window.scrollTo(0, 0); };
   function begin(text) {
     try {
-      const { list: questions, review, left } = read(text);
+      const { list: questions, items, good, left } = read(text), other = tab === 'viva' ? !questions.length : !items.length;
       error = '';
-      setup.text = '';
+      // The answer decides which tool it is for.
+      if (other) { tab = tab === 'viva' ? 'improve' : 'viva'; toast(tab === 'viva' ? 'These are questions, so here is your viva.' : 'This is a check of your notebook, so here is your list.'); }
+      setup.way[tab] = 1;
+      if (tab === 'improve') { better = { items, good }; again = false; opened.clear(); saveList(); top('.plan-tick'); return; }
       const found = new Set(questions.map(q => q.difficulty));
-      bank = { list: questions, review, mode: found.size === 1 ? LEVELS[questions[0].difficulty - 1] : 'mixed' };
+      bank = { list: questions, mode: found.size === 1 ? LEVELS[questions[0].difficulty - 1] : 'mixed' };
       viva = null;
       pick = { kind: 'all', count: Math.min(10, questions.length) };
       if (left) toast(`${plural(questions.length)} ${questions.length === 1 ? 'is' : 'are'} ready. ${left} ${left === 1 ? 'was' : 'were'} not complete and ${left === 1 ? 'is' : 'are'} left out.`);
       top('.viva-bank .btn-primary');
-    } catch (e) { error = e.message; redraw('[name=text]'); }
+    } catch (e) { error = e.message; redraw('[name=text]'); box.querySelector('[name=text]').value = text; error = ''; }
   }
+  async function open(file) {
+    if (!file) return;
+    if (file.size > 2e6) { error = 'This file is too large. Choose the answer of your AI, not your notebook.'; redraw(); error = ''; return; }
+    begin(await file.text());
+  }
+  // On this page, Ctrl+V works everywhere, not only in the field.
+  document.addEventListener('paste', e => {
+    if (!box?.querySelector('.viva-setup')?.offsetParent || /^(INPUT|TEXTAREA)$/.test(e.target.tagName)) return;
+    const text = e.clipboardData?.getData('text');
+    if (text) { e.preventDefault(); begin(text); }
+  });
   function bind() {
     const first = box.querySelector('.viva-choose'), form = box.querySelector('.viva-setup'), own = box.querySelector('.viva-bank'), answer = box.querySelector('.viva-answer');
-    box.querySelectorAll('[type=range]').forEach(r => { r.addEventListener('input', () => { r.closest('label').querySelector('output').textContent = r.value; }); });
+    box.querySelectorAll('[type=range]').forEach(r => { r.addEventListener('input', () => { const label = r.closest('label'); label.querySelector('output').textContent = r.value; label.querySelector('i').textContent = r.value * 2; r.style.setProperty('--p', `${(r.value - r.min) / (r.max - r.min) * 100}%`); }); });
     if (first) {
       first.onchange = e => {
-        Object.assign(setup, { mode: first.mode.value, level: first.level.value, count: +first.count.value, copied: false });
+        Object.assign(setup, { mode: first.mode.value, level: first.level.value, count: +first.count.value });
+        setup.way.viva = 1;
         save();
         if (e.target.name !== 'mode') return;
         box.querySelector('.viva-face').outerHTML = examiner(setup.mode);
@@ -387,19 +450,14 @@ ${transcript()}`;
       first.onsubmit = e => { e.preventDefault(); setup.ready = true; top('[data-viva=copy]'); };
     }
     if (form) {
-      form.onchange = async e => {
-        if (e.target.type === 'file') {
-          const file = e.target.files[0];
-          if (!file) return;
-          if (file.size > 2e6) { error = 'This file is too large. Choose the answer of your AI, not your notebook.'; redraw(); return; }
-          setup.text = await file.text();
-          begin(setup.text);
-        }
-      };
+      form.onchange = e => { if (e.target.type === 'file') open(e.target.files[0]); };
       // A pasted answer is read at once. If something is wrong with it, the page says what.
       form.text.onpaste = () => setTimeout(() => { if (form.text.value.trim()) begin(form.text.value); });
-      form.text.oninput = () => { setup.text = form.text.value; save(); };
       form.onsubmit = e => { e.preventDefault(); begin(form.text.value); };
+      form.ondragover = e => { e.preventDefault(); form.classList.add('over'); };
+      form.ondragleave = e => { if (!form.contains(e.relatedTarget)) form.classList.remove('over'); };
+      form.ondrop = e => { e.preventDefault(); form.classList.remove('over'); if (e.dataTransfer.files[0]) open(e.dataTransfer.files[0]); else if (e.dataTransfer.getData('text')) begin(e.dataTransfer.getData('text')); };
+      form.querySelectorAll('[data-open]').forEach(a => { a.onclick = () => { setup.way[tab] = 3; setTimeout(redraw, 300); }; });
     }
     if (own) {
       own.onchange = e => {
@@ -418,7 +476,11 @@ ${transcript()}`;
     }
     box.querySelectorAll('[data-said]').forEach(b => { b.onclick = () => { now().got[b.dataset.said] = 1; remember(); redraw('[data-viva=next]'); }; });
     const actions = {
-      copy: () => copy(prompt(), () => { setup.copied = true; redraw('[data-viva=copy]'); toast('Prompt copied. Now give it to your AI with your notebook.'); }),
+      copy: () => copy(WAY[tab].prompt(), () => { setup.way[tab] = Math.max(2, setup.way[tab]); redraw('[data-open]'); toast('Prompt copied'); }),
+      paste: () => navigator.clipboard.readText().then(begin).catch(() => { toast('Paste it into the field, for example with Ctrl+V'); box.querySelector('[name=text]')?.focus(); }),
+      recheck: () => { again = true; setup.way.improve = 1; top('[data-viva=copy]'); },
+      keep: () => { again = false; top(); },
+      forget: () => { if (confirm('Delete this list?')) { better = null; saveList(); setup.way.improve = 1; top(); } },
       choose: () => { setup.ready = false; error = ''; top(); },
       judge: () => copy(judge(), () => toast('Copied. Now paste it into your AI.')),
       marks: () => {
@@ -431,17 +493,20 @@ ${transcript()}`;
           top();
         } catch (e) { error = e.message; const text = box.querySelector('.viva-paste textarea').value; redraw(); box.querySelector('.viva-paste textarea').value = text; error = ''; }
       },
-      example: () => begin(JSON.stringify(about.example)),
+      example: () => begin(JSON.stringify(tab === 'viva' ? about.example : about.improve)),
       aloud: () => { aloud = !aloud; if (aloud) speak(now().log.filter(l => l[0] === 'examiner').at(-1)[1]); else hush(); redraw('[data-viva=aloud]'); },
       end: () => { finish(); top(); },
       next: () => { next(); top('.viva-answer textarea'); },
       bank: () => { viva = null; top(); },
-      new: () => { bank = viva = null; error = ''; Object.assign(setup, { ready: false, copied: false }); top(); },
+      new: () => { bank = viva = null; error = ''; Object.assign(setup, { ready: false }); setup.way.viva = 1; top(); },
       again: () => { start(viva.order.map(i => viva.list[i]).filter(q => result(q) !== 'strong')); top('.viva-answer textarea'); },
     };
+    box.querySelectorAll('[data-tab]').forEach(b => { b.onclick = () => { tab = b.dataset.tab; error = ''; again = false; top(`[data-tab=${tab}]`); }; });
+    box.querySelectorAll('[data-at]').forEach(d => { d.ontoggle = () => { if (d.open) opened.add(+d.dataset.at); else opened.delete(+d.dataset.at); }; });
+    box.querySelectorAll('[data-fixed]').forEach(b => { b.onclick = () => { const x = better.items[b.dataset.fixed]; x.fixed = !x.fixed; if (x.fixed) opened.delete(+b.dataset.fixed); saveList(); redraw(`[data-fixed="${b.dataset.fixed}"]`); }; });
     box.querySelectorAll('[data-viva]').forEach(b => { if (actions[b.dataset.viva]) b.onclick = actions[b.dataset.viva]; });
   }
   // For the tests: how many percent these answers to a question would get.
   const mark = (raw, answers) => { const keep = viva; viva = { list: [fresh(clean(raw))], at: 0, order: [], over: false }; ask(0); for (const a of answers) if (now().step !== 'done') reply(a); const q = now(); viva = keep; return { percent: percent(q), log: q.log }; };
-  return { render, leave: hush, read, hears, prompt, mark };
+  return { render, leave: hush, read, hears, prompt, checkPrompt, mark };
 };

@@ -427,46 +427,101 @@ html[data-theme=dark] .viva :is(.viva-hard,.viva-spot){color:#ff9d99}
 .viva-choose .plan-row{gap:22px;margin:0}
 .viva-choose .btn-primary{min-width:170px}
 .viva-count{display:block;font-size:14.5px;font-weight:600;color:var(--secondary)}
-.viva-count span{display:flex;align-items:baseline;justify-content:space-between}
-.viva-count output{color:var(--strong);font:700 22px/1.2 var(--font-head)}
-.viva-count input{display:block;width:100%;height:28px;margin:4px 0 0;accent-color:#315fe3;cursor:pointer}
-html[data-theme=dark] .viva-count input{accent-color:#6d8ffa}
-.viva-pair .viva-count{margin-top:8px}
+.viva-count span{display:flex;align-items:baseline;gap:10px}
+.viva-count em{margin-left:auto;font-style:normal;font-size:14px;font-weight:500;white-space:nowrap}
+.viva-card .viva-count span{gap:6px}
+.viva-card .viva-count em{font-size:13px}
+.viva-count i{font-style:normal}
+.viva-count output{min-width:32px;text-align:right;color:var(--strong);font:700 26px/1.1 var(--font-head)}
+.viva-count input{-webkit-appearance:none;appearance:none;display:block;width:100%;height:34px;margin:4px 0 0;background:none;cursor:pointer}
+.viva-count input::-webkit-slider-runnable-track{height:10px;border-radius:10px;background:linear-gradient(to right,#4a76f0 var(--p),var(--line) var(--p))}
+.viva-count input::-moz-range-track{height:10px;border-radius:10px;background:linear-gradient(to right,#4a76f0 var(--p),var(--line) var(--p))}
+.viva-count input::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-8px;border:7px solid #4a76f0;border-radius:50%;background:#fff;box-shadow:0 2px 8px rgba(8,20,50,.3)}
+.viva-count input::-moz-range-thumb{box-sizing:border-box;width:26px;height:26px;border:7px solid #4a76f0;border-radius:50%;background:#fff;box-shadow:0 2px 8px rgba(8,20,50,.3)}
+.viva-count input:focus-visible{outline:none}
+.viva-count input:focus-visible::-webkit-slider-thumb{outline:3px solid var(--accent);outline-offset:3px}
+.viva-count input:disabled{cursor:default}
+.viva-pair .viva-count span{font:700 18px/1.35 var(--font-head);color:var(--strong)}
+.viva-pair .viva-count input{margin-top:12px}
 
-/* The prompt and its answer */
-.viva-back{margin:0 0 14px;padding:6px 0;border:0;background:none;color:var(--accent);font-size:14.5px;font-weight:700}
-.viva-back:hover{text-decoration:underline}
-.viva-setup>section>p{margin-top:8px;font-size:15px;color:var(--secondary)}
-.viva-setup .viva-copy{flex:none;max-width:none;min-height:56px;margin-top:20px;font-size:15px}
-.viva-copy svg{width:17px;height:17px}
-.viva-setup .past .viva-copy{background:color-mix(in srgb,var(--green) 16%,transparent)!important;color:var(--green)!important;box-shadow:none}
-.viva-open{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px;font-size:14px;color:var(--secondary)}
-.viva-open a{padding:8px 14px;border:1px solid var(--line);border-radius:10px;color:var(--strong);font-weight:700;text-decoration:none}
-.viva-open a:hover{border-color:var(--accent);color:var(--accent)}
-.viva-setup details{margin-top:18px;font-size:14px}
-.viva summary{cursor:pointer}
-.viva-setup summary{color:var(--accent);font-weight:700}
-.viva-setup pre{max-height:240px;overflow:auto;margin:10px 0 0;padding:14px;border-radius:11px;background:var(--bg);color:var(--secondary);font:12.5px/1.6 var(--font-code);white-space:pre-wrap;overflow-wrap:anywhere}
-.viva-setup .viva-note{margin-top:auto;padding-top:18px}
-.viva-setup textarea{flex:1;min-height:230px;margin-top:16px;border-style:dashed;border-width:1.5px;font:13.5px/1.6 var(--font-code)}
-.viva-setup .plan-row{margin-top:16px;gap:10px}
-.viva-setup .plan-row .btn-primary{flex:none}
-.viva-file{position:relative;padding:0 20px;border-radius:11px;font-weight:700;cursor:pointer}
+/* Two tools */
+.viva-tabs{display:inline-flex;gap:4px;margin:0 0 20px;padding:4px;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
+.viva-tabs button{min-height:42px;padding:8px 20px;border:0;border-radius:10px;background:none;color:var(--secondary);font-size:14.5px;font-weight:700}
+.viva-tabs button:hover{color:var(--accent)}
+.viva-tabs [aria-pressed=true]{background:var(--accent-soft);color:var(--accent)}
+
+/* From the notebook to the answer of the AI */
+.viva-chosen{display:grid;justify-items:center;gap:6px;padding-top:14px;border-top:1px solid var(--line);text-align:center;font-size:14px;color:var(--secondary)}
+.viva-chosen button{padding:4px 8px;border:0;background:none;color:var(--accent);font-size:14px;font-weight:700}
+.viva-chosen button:hover{text-decoration:underline}
+.viva .viva-way{list-style:none;margin:0;padding:0}
+.viva-way li{position:relative;display:grid;grid-template-columns:46px minmax(0,1fr);gap:18px;padding-bottom:12px}
+.viva-way li:not(:last-child)::before{content:"";position:absolute;left:22px;top:46px;bottom:0;width:2px;background:var(--line)}
+.viva-way .past:not(:last-child)::before{background:var(--green)}
+.viva-sign{display:grid;place-items:center;width:46px;height:46px;border:1.5px solid var(--line);border-radius:14px;background:var(--paper);color:var(--muted)}
+.viva-sign svg{width:21px;height:21px}
+.viva-way .now .viva-sign{border-color:#315fe3;background:#315fe3;color:#fff}
+.viva-way .past .viva-sign{border-color:var(--green);background:color-mix(in srgb,var(--green) 15%,transparent);color:var(--green)}
+.viva-way li>div{padding:15px 20px 18px;border:1px solid var(--line);border-radius:16px;background:var(--paper)}
+.viva-way .now>div{border-color:var(--accent)}
+.viva-way h3{font-size:17px}
+.viva-way p{margin-top:4px;font-size:15px;color:var(--secondary)}
+.viva-way .viva-note{margin-top:10px}
+.viva-way .plan-row{gap:8px 18px;margin-top:12px}
+@media(min-width:651px){.viva-way li:first-child>div:not(:has(details[open])){display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;padding-block:13px}.viva-way li:first-child>div:not(:has(details[open])) h3{align-self:end}.viva-way li:first-child>div:not(:has(details[open])) p{grid-row:2;align-self:start}.viva-way li:first-child>div:not(:has(details[open])) .plan-row{grid-area:1/2/3/3;flex-direction:row-reverse;margin:0}}
+.viva-way .btn-outline{padding-inline:20px;border-radius:11px;font-weight:700}
+.viva-way summary{list-style:none;padding:8px 4px;border-radius:8px;color:var(--accent);font-size:14.5px;font-weight:700}
+.viva-way summary::-webkit-details-marker{display:none}
+.viva-way summary:hover{text-decoration:underline}
+.viva summary:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+.viva-way details[open]{flex-basis:100%}
+.viva-way pre,.viva-review pre{overflow:auto;margin:8px 0 0;padding:14px 16px;border-radius:11px;background:var(--bg);color:var(--secondary);font:12.5px/1.65 var(--font-code);white-space:pre-wrap;overflow-wrap:anywhere}
+.viva-way pre{max-height:260px}
+.viva-open{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
+.viva-open a{display:flex;align-items:center;justify-content:center;gap:7px;min-height:50px;padding:8px;border:1px solid var(--line);border-radius:12px;color:var(--strong);font-size:15px;font-weight:700;text-decoration:none}
+.viva-open a:hover{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.viva-open svg{width:16px;height:16px;opacity:.6}
+.viva-drop{margin-top:14px;padding:10px;border:2px dashed var(--line);border-radius:14px;transition:border-color .15s,background .15s}
+.viva-drop:focus-within,.over .viva-drop{border-color:var(--accent);background:var(--accent-soft)}
+.viva .viva-drop textarea{min-height:64px;padding:10px 12px;border:0;background:none;box-shadow:none;resize:none;font:14px/1.6 var(--font-text)}
+.viva-ways{display:flex;gap:10px}
+.viva-drop textarea:placeholder-shown~.viva-go,.viva-drop textarea:not(:placeholder-shown)~.viva-ways{display:none}
+.viva-way .viva-error{margin-top:12px}
+.viva-file{position:relative;cursor:pointer}
 .viva-file input{position:absolute;inset:0;width:100%;opacity:0;cursor:pointer}
 .viva-file:focus-within{border-color:var(--accent)}
+.viva-main>.ready-clear{margin-left:64px}
 
 /* Before a round */
 .viva-review{display:grid;gap:10px;margin-top:18px}
-.viva-review details{border:1px solid var(--line);border-left:4px solid #d9982b;border-radius:14px;background:var(--paper)}
+.viva-review>div{display:grid;grid-template-columns:auto minmax(0,1fr);border:1px solid var(--line);border-left:4px solid #d9982b;border-radius:14px;background:var(--paper)}
+.viva-review .plan-tick{margin:7px 0 0 8px}
+.viva-review .fixed{border-left-color:var(--line)}
+.viva-review .fixed .plan-tick svg{background:var(--green);border-color:var(--green);color:var(--paper)}
+.viva-review .fixed summary span{color:var(--muted);text-decoration:line-through;text-decoration-thickness:1px}
 .viva-review .high{border-left-color:#d9534f}.viva-review .low{border-left-color:var(--green)}
-.viva-review summary{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:16px 18px;list-style:none;color:var(--strong);font-size:16px;font-weight:600;line-height:1.45}
+.viva-review summary{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:16px 18px 16px 6px;list-style:none;color:var(--strong);font-size:16px;font-weight:600;line-height:1.45}
 .viva-review summary::-webkit-details-marker{display:none}
 .viva-review summary:hover span{color:var(--accent)}
 .viva-review b{flex:none;padding:3px 10px;border-radius:7px;font-size:12px;font-weight:700;line-height:1.6}
-.viva-review dl{margin:0;padding:0 18px 18px;display:grid;gap:12px;font-size:15px;line-height:1.6}
-.viva-review dl>div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px}
+.viva-review dl{margin:0;padding:0 18px 18px 6px;display:grid;gap:12px;font-size:15px;line-height:1.6}
+.viva-review dl>div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px}
+.viva-review dt{line-height:1.45!important;padding-top:2px}
 .viva-review dt{font-weight:700;font-size:14px;line-height:1.7;color:var(--secondary)}
 .viva-review dd{margin:0;color:var(--text);overflow-wrap:anywhere}
+
+.viva-topics{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:10px;margin-top:16px}
+.viva-topics>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:15px 17px 16px;border:1px solid var(--line);border-radius:14px;background:var(--paper)}
+.viva-topics strong{font-size:15.5px;line-height:1.4;color:var(--strong);overflow-wrap:anywhere}
+.viva-topics small{grid-column:1;font-size:13.5px;color:var(--secondary)}
+.viva-topics .viva-percent{grid-area:1/2/3/3;align-self:center}
+.viva-topics .ready-bar{grid-column:1/-1;display:block;height:5px;margin-top:10px;order:0}
+.viva-topics .partly{background:#d9982b}.viva-topics .weak{background:#d9534f}.viva-topics .viva-percent{background:none}
+.viva-list .viva-main>.viva-good{margin-bottom:26px}
+.viva-list .viva-good ul{list-style:none;display:grid;gap:8px;margin:10px 0 0;padding:0}
+.viva-list .viva-good li{display:flex;gap:11px;font-size:15px;line-height:1.5;color:var(--text)}
+.viva-list .viva-good svg{flex:none;width:17px;height:17px;margin-top:3px;color:var(--green)}
+.viva-list .viva-tags{justify-content:center}
 
 /* The conversation */
 .viva-state{display:grid;gap:10px}
@@ -546,10 +601,12 @@ html[data-theme=dark] .viva .viva-percent.weak{color:#ff9d99}
 @media(max-width:1020px){
 .viva-card{grid-template-columns:minmax(0,1fr)!important;padding:14px 14px 20px!important}
 .viva .viva-face svg{width:150px}
-.viva-choose .viva-card,.viva-seat{grid-template-columns:92px minmax(0,1fr)!important;align-items:center;padding:12px!important}
-.viva-choose .viva-face svg,.viva-seat .viva-face svg{width:84%;margin-top:8px}
+.viva-choose .viva-card,.viva-setup .viva-card,.viva-seat{grid-template-columns:92px minmax(0,1fr)!important;align-items:center;padding:12px!important}
+.viva-setup .viva-face svg,.viva-choose .viva-face svg,.viva-seat .viva-face svg{width:84%;margin-top:8px}
 .viva .viva-quote{padding:0;text-align:left}
 .viva-seat{gap:12px}
+.viva-chosen{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;padding-top:10px}
+.viva-setup .viva-card .ready-clear{grid-column:1/-1}
 .viva-tools{grid-column:1/-1;padding-top:12px}
 .viva-score .viva-ring{width:150px}
 .viva-room .viva-main{max-width:none}
@@ -564,8 +621,18 @@ html[data-theme=dark] .viva .viva-percent.weak{color:#ff9d99}
 .viva-choose .plan-row{display:grid;justify-items:center;gap:14px}
 .viva-choose .btn-primary{width:100%}
 .viva-review dl>div{grid-template-columns:minmax(0,1fr);gap:0}
-.viva-review summary{padding:14px 15px;font-size:15.5px}
-.viva-review dl{padding:0 15px 15px}
+.viva-review summary{padding:15px 14px 15px 4px;font-size:15.5px}
+.viva-review dl{padding:0 15px 15px 4px}
+.viva-tabs{display:flex}
+.viva-tabs button{flex:1;padding:8px}
+.viva-way li{grid-template-columns:minmax(0,1fr);padding-bottom:12px}
+.viva-way li:not(:last-child)::before{display:none}
+.viva-way .viva-sign{position:absolute;right:14px;top:14px;width:36px;height:36px;border-radius:11px}
+.viva-way .viva-sign svg{width:17px;height:17px}
+.viva-way h3{padding-right:46px}
+.viva-way li>div{padding:16px}
+.viva-ways>*{flex:1}
+.viva-main>.ready-clear{margin-left:0}
 .viva-check,.viva-marks,.viva-item{padding:18px 16px}
 .viva-check .btn-primary{width:100%}
 .viva-talk p{max-width:94%}
